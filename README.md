@@ -45,6 +45,45 @@ Cada aula mostra dois ícones: o de capelo abre a aula no Gran Cursos (precisa d
 
 Para colocar os links do Gran: preencha `"url": "https://..."` no item, rode o `atualizar-dados.bat` e recarregue a página.
 
+## Aba Questões (100% gratuita)
+O botão **📝 Questões**, no topo, abre uma tela para praticar: filtros combináveis (disciplina, tema, banca, ano, órgão, tipo, status, origem e busca por texto), resposta com gabarito na hora, favoritas, anotações, caderno de erros, **simulado** com cronômetro e relatório por tema, **estatísticas** por disciplina e por dia, e backup do histórico em JSON.
+
+**Custo zero:** tudo roda no navegador. Não há API paga, chave, servidor nem função serverless. As questões ficam em arquivos JSON do próprio site, e o histórico fica no IndexedDB do seu aparelho. O site só conversa com o próprio endereço.
+
+- **Funciona só no site publicado** (ou num servidor local, como `npx serve`). Abrindo o `index.html` por duplo clique, o cronograma funciona, mas a aba Questões não consegue ler os arquivos.
+- **Endereço direto:** `#questoes` abre a aba; `#questoes?disciplina=TI&texto=docker` já abre filtrada.
+- **Seu histórico** (respostas, favoritas, anotações) fica só neste navegador. Use **Exportar** em Estatísticas de vez em quando.
+
+### De onde vêm as questões
+| Arquivo | Conteúdo | Licença |
+|---|---|---|
+| `data/questoes.json` | ~1.370 questões abertas: MMMLU PT-BR (computação, lógica, filosofia, ética) e ENEM 2022-2024 (Português e Humanas) | MIT e Apache-2.0 |
+| `data/questoes-ia.json` | questões suas ou escritas com IA (começa vazio) | sua |
+
+Nenhuma é questão de concurso. As do MMMLU são provas universitárias traduzidas, sem comentário.
+
+### Importar de novo os datasets abertos
+Só é preciso se quiser atualizar o banco. Precisa do Node 18 ou mais novo, sem instalar nada:
+```
+node scripts/importar-questoes.js
+```
+Ele baixa os dados do Hugging Face e reescreve `data/questoes.json`. Para usar arquivos já baixados: `node scripts/importar-questoes.js --mmmlu mmlu_PT-BR.csv --enem 2022.jsonl,2023.jsonl,2024.jsonl`.
+
+### Adicionar uma fonte nova
+1. Copie `js/questoes/adapters/enem.js` para `js/questoes/adapters/minha-fonte.js` e ajuste `normalizar()` para devolver o formato único (`id, enunciado, alternativas, gabarito, comentario, tipo, banca, ano, orgao, cargo, disciplina, assunto, tags, dificuldade, fonte, urlOriginal, geradaPorIA`).
+2. Registre a fonte em `scripts/importar-questoes.js` e rode o script. A interface não muda.
+
+### Adicionar questões à mão
+Escreva em `data/questoes-ia.json` (troque `versao` a cada edição, para os aparelhos atualizarem o cache):
+```json
+{ "versao": "2", "questoes": [ {
+  "id": "ia-lgpd-001", "enunciado": "Segundo a LGPD, ...",
+  "alternativas": [ {"letra":"A","texto":"..."}, {"letra":"B","texto":"..."} ],
+  "gabarito": "B", "comentario": "Por que B está certa...",
+  "disciplina": "TI", "assunto": "LGPD", "geradaPorIA": true } ] }
+```
+Questões com `"geradaPorIA": true` ganham o selo "Gerada por IA: confira com o material oficial".
+
 ## Outros ajustes
-- Cores e visual: `css/style.css` (variáveis no topo).
-- Comportamento: `js/app.js` (comentado).
+- Cores e visual: `css/style.css` e `css/questoes.css` (variáveis no topo).
+- Comportamento: `js/app.js` (cronograma) e `js/questoes/` (aba Questões), ambos comentados.

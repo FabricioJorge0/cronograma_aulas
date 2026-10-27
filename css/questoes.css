@@ -1,0 +1,152 @@
+/* Estilo da tela de Questões e da barra que troca entre Cronograma e Questões.
+ * Reaproveita as cores definidas em style.css (claro e escuro automáticos). */
+:root {
+  --erro: #e03131;
+  --erro-bg: #ffe3e3;
+  --ok-bg: #d3f9d8;
+  --amarelo: #f59f00;
+  --amarelo-bg: #fff3bf;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --erro: #ff6b6b; --erro-bg: #4d1f1f; --ok-bg: #173d27; --amarelo: #fcc419; --amarelo-bg: #47390f; }
+}
+[hidden] { display: none !important; }
+
+/* ===== Barra de telas (Cronograma | Questões) ===== */
+.vistas {
+  position: sticky; top: 0; z-index: 20; display: flex; gap: .4rem; height: 2.9rem; align-items: center;
+  padding: 0 1rem; background: var(--bg); border-bottom: 1px solid var(--borda);
+  max-width: 760px; margin: 0 auto;
+}
+.vistas button {
+  flex: 1; font-weight: 600; background: var(--card); border: 1px solid var(--borda); border-radius: 10px; padding: .35rem .6rem; cursor: pointer;
+}
+.vistas button[aria-selected="true"] { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+
+/* ===== Base da tela de questões ===== */
+.q-vista { max-width: 760px; margin: 0 auto; padding: .75rem 1rem 3rem; }
+.q-vista button, .q-vista select, .q-vista input, .q-vista textarea { font: inherit; color: inherit; }
+.q-vista button { cursor: pointer; }
+.q-vista button:disabled { cursor: default; }
+.q-carregando, .q-vazio, .q-fim { text-align: center; color: var(--suave); padding: 1.5rem 0; }
+.q-aviso { background: var(--amarelo-bg); border: 1px solid var(--amarelo); border-radius: 10px; padding: .5rem .7rem; margin: .5rem 0; font-size: .88rem; }
+.q-erro-carga { background: var(--card); border: 1px solid var(--borda); border-radius: var(--raio); padding: 1rem; }
+.q-sub { color: var(--suave); font-size: .88rem; margin: .2rem 0 .6rem; }
+
+/* abas internas */
+.q-abas { display: flex; gap: .35rem; margin-bottom: .5rem; }
+.q-abas button { flex: 1; background: var(--card); border: 1px solid var(--borda); border-radius: 999px; padding: .4rem .3rem; font-weight: 600; font-size: .9rem; }
+.q-abas button[aria-selected="true"] { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+
+/* ===== Filtros ===== */
+.q-filtros { background: var(--card); border: 1px solid var(--borda); border-radius: var(--raio); padding: .6rem .75rem; margin-bottom: .8rem; }
+.q-filtros summary { cursor: pointer; font-weight: 600; }
+.q-badge { background: var(--destaque); color: #fff; border-radius: 999px; padding: 0 .5rem; font-size: .75rem; margin-left: .3rem; }
+.q-badge:empty { display: none; }
+.q-grade-filtros { display: grid; grid-template-columns: 1fr; gap: .5rem; margin-top: .6rem; }
+@media (min-width: 520px) { .q-grade-filtros { grid-template-columns: 1fr 1fr; } }
+.q-campo { display: grid; gap: .15rem; font-size: .82rem; color: var(--suave); }
+.q-campo select, .q-campo input[type="search"], .q-campo input[type="number"] {
+  background: var(--bg); border: 1px solid var(--borda); border-radius: 10px; padding: .45rem .6rem; color: var(--texto); width: 100%; min-width: 0;
+}
+.q-largo { grid-column: 1 / -1; }
+.q-chk { display: flex; align-items: center; gap: .5rem; flex-direction: row; }
+.q-chk span { color: var(--texto); font-size: .9rem; }
+.q-atalhos { display: flex; flex-wrap: wrap; gap: .35rem; margin: .6rem 0 .3rem; }
+.q-atalho { background: var(--bg); border: 1px solid var(--borda); border-radius: 999px; padding: .25rem .65rem; font-size: .82rem; }
+.q-atalho.on { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+.q-resumo { display: flex; justify-content: space-between; align-items: center; gap: .5rem; flex-wrap: wrap; margin-top: .4rem; }
+.q-botoes { display: flex; flex-wrap: wrap; gap: .4rem; }
+.q-botoes button, .q-mais, .q-sim-nav button, .q-refazer, .q-btn-fim {
+  background: var(--card); border: 1px solid var(--borda); border-radius: 10px; padding: .4rem .75rem;
+}
+.q-botoes button:hover, .q-mais:hover, .q-refazer:hover { border-color: var(--destaque); }
+.q-primario { background: var(--destaque) !important; border-color: var(--destaque) !important; color: #fff !important; font-weight: 600; }
+.q-perigo { color: var(--erro) !important; }
+.q-mais { display: block; margin: .8rem auto; }
+
+/* ===== Cartão de questão ===== */
+.q-card { background: var(--card); border: 1px solid var(--borda); border-radius: var(--raio); padding: .8rem; margin-bottom: .8rem; }
+.q-cab { display: flex; justify-content: space-between; gap: .5rem; align-items: flex-start; }
+.q-chips { display: flex; flex-wrap: wrap; gap: .3rem; }
+.q-chip { background: var(--bg); border: 1px solid var(--borda); border-radius: 999px; padding: .05rem .55rem; font-size: .74rem; color: var(--suave); }
+.q-chip.disc { background: var(--ti-bg); color: var(--ti-fg); border-color: transparent; font-weight: 600; }
+.q-chip.ia { background: var(--resumo-bg); color: var(--resumo-fg); border: 1px dashed var(--resumo-fg); }
+.q-acoes-topo { display: flex; gap: .2rem; flex: none; }
+.q-ico { background: none; border: none; font-size: 1.25rem; line-height: 1; padding: .2rem .3rem; color: var(--suave); }
+.q-ico.on { color: var(--amarelo); }
+.q-enun { margin: .7rem 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; }
+.q-alts { display: grid; gap: .4rem; }
+.q-alt {
+  display: flex; gap: .6rem; align-items: flex-start; width: 100%; text-align: left;
+  background: var(--bg); border: 1px solid var(--borda); border-radius: 10px; padding: .55rem .65rem;
+}
+.q-alt:not(:disabled):hover { border-color: var(--destaque); }
+.q-letra { flex: none; width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .85rem; background: var(--card); border: 1px solid var(--borda); }
+.q-txt { overflow-wrap: anywhere; padding-top: .1rem; }
+.q-alt.marcada { border-color: var(--destaque); background: color-mix(in srgb, var(--destaque) 14%, var(--bg)); }
+.q-alt.marcada .q-letra { background: var(--destaque); color: #fff; border-color: var(--destaque); }
+.q-alt.certa { border-color: var(--ok); background: var(--ok-bg); }
+.q-alt.certa .q-letra { background: var(--ok); color: #fff; border-color: var(--ok); }
+.q-alt.errada { border-color: var(--erro); background: var(--erro-bg); }
+.q-alt.errada .q-letra { background: var(--erro); color: #fff; border-color: var(--erro); }
+.q-alt:disabled { opacity: 1; color: var(--texto); }
+.q-fb { margin-top: .7rem; padding: .6rem .7rem; border-radius: 10px; border: 1px solid var(--borda); }
+.q-fb.ok { background: var(--ok-bg); border-color: var(--ok); }
+.q-fb.erro { background: var(--erro-bg); border-color: var(--erro); }
+.q-veredito { margin: 0; font-weight: 600; }
+.q-coment { margin-top: .4rem; }
+.q-coment p { margin: .2rem 0 0; white-space: pre-wrap; }
+.q-sem-coment { margin: .3rem 0 0; color: var(--suave); font-size: .85rem; }
+.q-nota-box { margin-top: .6rem; font-size: .9rem; }
+.q-nota-box summary { cursor: pointer; color: var(--suave); }
+.q-nota { width: 100%; margin-top: .4rem; background: var(--bg); border: 1px solid var(--borda); border-radius: 10px; padding: .5rem; resize: vertical; }
+.q-rodape { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-top: .6rem; flex-wrap: wrap; }
+.q-fonte { font-size: .74rem; color: var(--suave); }
+.q-fonte a { color: var(--destaque); }
+
+/* ===== Painéis (simulado, estatísticas) ===== */
+.q-painel { background: var(--card); border: 1px solid var(--borda); border-radius: var(--raio); padding: .8rem; margin-bottom: .8rem; }
+.q-painel h3, .q-painel h4 { margin: 0 0 .4rem; }
+.q-painel details { margin-top: .6rem; }
+.q-painel summary { cursor: pointer; color: var(--suave); }
+.q-titulo-sec { margin: 1rem 0 .5rem; }
+.q-nota-final { font-size: 1.1rem; margin: .2rem 0 .6rem; }
+.q-certas { margin-top: 1rem; }
+.q-certas summary { cursor: pointer; color: var(--suave); margin-bottom: .6rem; }
+
+.q-linha { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto; gap: .5rem; align-items: center; margin: .35rem 0; font-size: .85rem; }
+.q-nome { overflow-wrap: anywhere; }
+.q-trilho { height: .6rem; background: var(--borda); border-radius: 999px; overflow: hidden; }
+.q-preench, .q-barra { background: var(--ok); }
+.q-preench { height: 100%; border-radius: 999px; }
+.q-preench.medio, .q-barra.medio { background: var(--amarelo); }
+.q-preench.baixo, .q-barra.baixo { background: var(--erro); }
+.q-valor { color: var(--suave); white-space: nowrap; }
+
+.q-cartoes { display: grid; grid-template-columns: repeat(2, 1fr); gap: .5rem; }
+@media (min-width: 520px) { .q-cartoes { grid-template-columns: repeat(4, 1fr); } }
+.q-cartoes div { background: var(--bg); border: 1px solid var(--borda); border-radius: 10px; padding: .5rem; text-align: center; display: grid; }
+.q-cartoes b { font-size: 1.4rem; }
+.q-cartoes span { font-size: .75rem; color: var(--suave); }
+
+.q-dias { display: flex; gap: .2rem; align-items: flex-end; height: 7.5rem; }
+.q-dia { flex: 1; display: grid; grid-template-rows: auto 1fr auto; justify-items: center; height: 100%; min-width: 0; }
+.q-coluna { width: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.q-barra { width: 70%; border-radius: 4px 4px 0 0; min-height: 2px; }
+.q-barra.zero { background: var(--borda); }
+.q-num { font-size: .7rem; color: var(--suave); min-height: 1rem; }
+.q-rot { font-size: .7rem; color: var(--suave); }
+
+/* ===== Simulado em andamento ===== */
+.q-sim-topo { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-bottom: .5rem; font-weight: 600; }
+.q-tempo { font-variant-numeric: tabular-nums; }
+.q-btn-fim { color: var(--erro); }
+.q-sim-grade { display: flex; flex-wrap: wrap; gap: .3rem; margin-bottom: .7rem; }
+.q-sim-grade button { width: 2.1rem; height: 2.1rem; border-radius: 8px; border: 1px solid var(--borda); background: var(--card); font-size: .8rem; }
+.q-sim-grade button.feita { background: color-mix(in srgb, var(--destaque) 20%, var(--card)); }
+.q-sim-grade button.atual { outline: 2px solid var(--destaque); }
+.q-sim-nav { display: flex; justify-content: space-between; gap: .5rem; margin-top: .4rem; }
+.q-sim-nav button:disabled { opacity: .4; }
+
+@media print { #vistas, #vista-questoes { display: none !important; } }

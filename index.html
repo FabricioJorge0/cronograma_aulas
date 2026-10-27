@@ -6,8 +6,16 @@
   <meta name="color-scheme" content="light dark">
   <title>Cronograma SEMA-MT</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/questoes.css">
 </head>
 <body>
+  <!-- Troca entre as duas telas: Cronograma e Questões -->
+  <nav id="vistas" class="vistas" aria-label="Telas do site">
+    <button type="button" data-vista="cronograma" aria-selected="true">📅 Cronograma</button>
+    <button type="button" data-vista="questoes" aria-selected="false">📝 Questões</button>
+  </nav>
+
+  <div id="vista-cronograma">
   <header class="topo">
     <div class="topo-linha">
       <div>
@@ -42,9 +50,23 @@
   <nav class="abas" id="abas" aria-label="Meses"></nav>
   <main id="conteudo"></main>
   <p class="rodape">Progresso salvo neste navegador. Use Exportar para guardar uma cópia.</p>
+  </div>
+
+  <!-- Tela de Questões (carregada só na primeira vez que você abre) -->
+  <section id="vista-questoes" class="q-vista" hidden></section>
 
   <!-- Cópia do JSON para funcionar ao abrir com duplo clique (file://). Ver README. -->
   <script src="data/cronograma.js"></script>
   <script src="js/app.js"></script>
+
+  <!-- Aba Questões: adaptador, armazenamento (IndexedDB), banco, filtros, estatísticas, simulado e interface -->
+  <script src="js/questoes/adapters/manual.js"></script>
+  <script src="js/questoes/armazenamento.js"></script>
+  <script src="js/questoes/banco.js"></script>
+  <script src="js/questoes/filtro.js"></script>
+  <script src="js/questoes/estatisticas.js"></script>
+  <script src="js/questoes/simulado.js"></script>
+  <script src="js/questoes/interface.js"></script>
+  <script src="js/questoes/iniciar.js"></script>
 </body>
 </html>
