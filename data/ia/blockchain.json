@@ -1,0 +1,122 @@
+{
+ "disciplina": "TI",
+ "assunto": "Blockchain",
+ "prefixo": "blockchain",
+ "tags": [
+  "blockchain",
+  "criptoativos",
+  "ledger"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Uma blockchain pode ser descrita como:",
+   "certa": "um registro distribuído em blocos encadeados pelo hash do bloco anterior",
+   "erradas": [
+    "um banco de dados relacional centralizado, administrado por uma única autoridade",
+    "um protocolo de e-mail criptografado entre servidores de uma mesma organização",
+    "uma técnica de compressão de dados usada em redes de longa distância",
+    "um sistema de arquivos em que os blocos são sobrescritos sempre que há atualização"
+   ],
+   "explicacao": "Na blockchain, transações são agrupadas em blocos ligados pelo hash do bloco anterior e replicados entre os nós da rede, o que forma um livro-razão distribuído difícil de adulterar.",
+   "porques": [
+    "A blockchain é distribuída, sem autoridade central única, e não é um banco relacional tradicional.",
+    "Não é protocolo de e-mail.",
+    "Não é técnica de compressão de dados.",
+    "Os blocos são acrescentados, e os anteriores não são sobrescritos."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "ledger distribuído",
+    "hash"
+   ]
+  },
+  {
+   "enunciado": "Em uma blockchain, a adulteração de uma transação de um bloco antigo é considerada muito difícil porque:",
+   "certa": "exigiria refazer os hashes de todos os blocos seguintes e vencer o consenso da rede",
+   "erradas": [
+    "os dados são armazenados somente em um servidor protegido por firewall",
+    "as transações antigas são apagadas automaticamente depois de confirmadas",
+    "cada bloco é criptografado com a senha pessoal do administrador da rede",
+    "o hash do bloco é secreto e conhecido apenas pelo primeiro nó da rede"
+   ],
+   "explicacao": "Como cada bloco inclui o hash do anterior, qualquer alteração invalida a cadeia a partir dali. Para que a mudança fosse aceita, o atacante teria de refazer o trabalho de todos os blocos seguintes e dominar o consenso da rede.",
+   "porques": [
+    "A blockchain é replicada em muitos nós, e não guardada em um único servidor.",
+    "As transações não são apagadas; permanecem no registro.",
+    "Não há administrador com senha pessoal que proteja cada bloco.",
+    "Os hashes são públicos e verificáveis por qualquer nó, e não secretos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "imutabilidade",
+    "hash"
+   ]
+  },
+  {
+   "enunciado": "Sobre os mecanismos de consenso em blockchains, é correto afirmar que:",
+   "certa": "na prova de participação, os validadores são escolhidos pelo valor que mantêm em garantia",
+   "erradas": [
+    "a prova de trabalho (proof of work) escolhe os validadores por sorteio, sem exigir poder computacional",
+    "a prova de participação exige que os validadores resolvam enigmas computacionais cada vez mais difíceis",
+    "os mecanismos de consenso dispensam a verificação das transações pelos nós",
+    "o consenso só é possível em redes com um único nó validador"
+   ],
+   "explicacao": "Na prova de trabalho (PoW), os mineradores competem resolvendo problemas computacionais, o que consome muita energia. Na prova de participação (PoS), os validadores são escolhidos com base nos ativos que depositam como garantia.",
+   "porques": [
+    "Na PoW, o direito de propor o bloco depende de poder computacional gasto na resolução do enigma.",
+    "Resolver enigmas computacionais caracteriza a PoW, e não a PoS.",
+    "O consenso existe justamente para que os nós validem e concordem sobre as transações.",
+    "O consenso é necessário em redes com vários nós, que precisam concordar sem uma autoridade central."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "consenso",
+    "proof of work",
+    "proof of stake"
+   ]
+  },
+  {
+   "enunciado": "Os contratos inteligentes (smart contracts) em plataformas blockchain são:",
+   "certa": "programas na blockchain que executam automaticamente regras previamente acordadas",
+   "erradas": [
+    "contratos em papel digitalizados e guardados em um serviço de armazenamento em nuvem",
+    "assinaturas eletrônicas que dispensam qualquer validação pelos nós da rede",
+    "ferramentas de análise de dados que substituem a necessidade de transações",
+    "documentos jurídicos que só têm validade se registrados em cartório"
+   ],
+   "explicacao": "Smart contracts são códigos executados de forma determinística pela rede, que aplicam regras (por exemplo, liberar um pagamento quando uma condição ocorre), sem intermediário.",
+   "porques": [
+    "Não são documentos digitalizados; são programas executáveis.",
+    "A execução e o resultado são verificados pelos nós da rede.",
+    "Eles são executados por meio de transações e não as substituem.",
+    "Sua execução ocorre automaticamente na rede, independentemente de registro em cartório."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "smart contract"
+   ]
+  },
+  {
+   "enunciado": "Em relação aos tipos de blockchain, é correto afirmar que uma blockchain permissionada (privada):",
+   "certa": "restringe a participação e a validação a membros previamente autorizados",
+   "erradas": [
+    "permite que qualquer pessoa leia, escreva e valide transações sem nenhuma autorização",
+    "não utiliza criptografia nem registros encadeados de blocos",
+    "não permite a existência de mais de um participante na rede",
+    "é a única forma de blockchain compatível com criptomoedas como o Bitcoin"
+   ],
+   "explicacao": "Em redes permissionadas, o acesso é controlado: somente participantes autorizados podem ler ou validar. Redes públicas (como Bitcoin e Ethereum) são abertas à participação de qualquer um.",
+   "porques": [
+    "Isso descreve uma blockchain pública, não permissionada.",
+    "As redes permissionadas também usam criptografia e blocos encadeados.",
+    "Elas têm vários participantes, normalmente organizações de um consórcio.",
+    "O Bitcoin utiliza uma blockchain pública, e não permissionada."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "blockchain pública",
+    "permissionada"
+   ]
+  }
+ ]
+}

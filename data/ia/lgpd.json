@@ -1,0 +1,275 @@
+{
+ "disciplina": "TI",
+ "assunto": "LGPD",
+ "prefixo": "lgpd",
+ "tags": [
+  "lgpd",
+  "proteção de dados",
+  "dados pessoais"
+ ],
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), é considerado dado pessoal sensível:",
+   "certa": "dado referente à saúde do titular",
+   "erradas": [
+    "o número do CPF do titular",
+    "o endereço residencial do titular",
+    "o endereço de e-mail do titular",
+    "a data de nascimento do titular"
+   ],
+   "explicacao": "O art. 5º, II, lista como sensíveis: origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização religiosa, filosófica ou política, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural.",
+   "porques": [
+    "O CPF é dado pessoal identificador, mas não consta na lista de dados sensíveis.",
+    "O endereço é dado pessoal comum, não sensível.",
+    "O e-mail é dado pessoal comum, não sensível.",
+    "A data de nascimento é dado pessoal comum, não sensível."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "dado sensível"
+   ]
+  },
+  {
+   "enunciado": "O princípio da finalidade, previsto na LGPD, determina que o tratamento de dados pessoais deve ocorrer:",
+   "certa": "para propósitos legítimos, específicos, explícitos e informados, sem tratamento incompatível",
+   "erradas": [
+    "limitado ao mínimo necessário para atingir seus objetivos, com dados pertinentes e não excessivos",
+    "com garantia aos titulares de consulta facilitada e gratuita sobre a forma e a duração do tratamento",
+    "com a adoção de medidas técnicas e administrativas aptas a proteger os dados de acessos não autorizados",
+    "sem possibilidade de realização para fins discriminatórios ilícitos ou abusivos"
+   ],
+   "explicacao": "A finalidade (art. 6º, I) exige propósito legítimo, específico, explícito e informado, vedando tratamento posterior incompatível.",
+   "porques": [
+    "Descreve o princípio da necessidade (art. 6º, III).",
+    "Descreve o princípio do livre acesso (art. 6º, IV).",
+    "Descreve o princípio da segurança (art. 6º, VII).",
+    "Descreve o princípio da não discriminação (art. 6º, IX)."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "princípios",
+    "finalidade"
+   ]
+  },
+  {
+   "enunciado": "Segundo a LGPD, o princípio da necessidade estabelece que:",
+   "certa": "o tratamento se limite ao mínimo necessário, com dados pertinentes e não excessivos",
+   "erradas": [
+    "os titulares tenham informações claras, precisas e facilmente acessíveis sobre o tratamento e seus agentes",
+    "o agente demonstre a adoção de medidas eficazes e capazes de comprovar o cumprimento das normas",
+    "os dados sejam exatos, claros, relevantes e atualizados, conforme a necessidade e a finalidade",
+    "sejam adotadas medidas para prevenir a ocorrência de danos em virtude do tratamento"
+   ],
+   "explicacao": "A necessidade (art. 6º, III) manda limitar o tratamento ao mínimo indispensável, evitando coletar dados em excesso.",
+   "porques": [
+    "Descreve o princípio da transparência.",
+    "Descreve o princípio da responsabilização e prestação de contas.",
+    "Descreve o princípio da qualidade dos dados.",
+    "Descreve o princípio da prevenção."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "princípios",
+    "necessidade"
+   ]
+  },
+  {
+   "enunciado": "Na LGPD, as figuras do controlador e do operador diferem porque:",
+   "certa": "o controlador decide sobre o tratamento, e o operador o realiza em nome do controlador",
+   "erradas": [
+    "o operador toma as decisões sobre o tratamento, e o controlador apenas executa as ordens recebidas",
+    "o controlador é o titular dos dados, e o operador é a empresa que os coletou",
+    "o operador é o órgão que fiscaliza e aplica sanções, e o controlador é o encarregado",
+    "o controlador é sempre pessoa natural, e o operador é sempre pessoa jurídica"
+   ],
+   "explicacao": "Art. 5º, VI e VII: controlador é a pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões sobre o tratamento; operador é quem realiza o tratamento em nome do controlador.",
+   "porques": [
+    "Está invertido: quem decide é o controlador.",
+    "O titular é a pessoa a quem se referem os dados, não o controlador.",
+    "Quem fiscaliza e sanciona é a ANPD; o encarregado é o canal de comunicação.",
+    "Ambos podem ser pessoa natural ou jurídica, de direito público ou privado."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "controlador",
+    "operador"
+   ]
+  },
+  {
+   "enunciado": "De acordo com a LGPD, o encarregado pelo tratamento de dados pessoais é a pessoa indicada para:",
+   "certa": "atuar como canal de comunicação entre o controlador, os titulares e a ANPD",
+   "erradas": [
+    "aplicar multas e demais sanções administrativas aos agentes de tratamento",
+    "decidir sobre as finalidades e os meios do tratamento de dados pessoais",
+    "realizar sozinha todo o tratamento de dados em nome do controlador",
+    "fiscalizar, em todo o território nacional, o cumprimento da lei por qualquer organização"
+   ],
+   "explicacao": "O encarregado (art. 5º, VIII, popularmente chamado de DPO) é o canal de comunicação entre controlador, titulares e ANPD, e orienta funcionários e contratados sobre as práticas de proteção de dados.",
+   "porques": [
+    "Aplicar sanções é competência da ANPD.",
+    "Decidir finalidades e meios é atribuição do controlador.",
+    "A execução do tratamento cabe ao operador, em nome do controlador.",
+    "A fiscalização nacional é atribuição da ANPD."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "encarregado",
+    "dpo"
+   ]
+  },
+  {
+   "enunciado": "Para a LGPD, o consentimento do titular é:",
+   "certa": "a manifestação livre, informada e inequívoca do titular, para finalidade determinada",
+   "erradas": [
+    "a autorização genérica, para finalidades indeterminadas, dada uma única vez",
+    "o aceite tácito, presumido pelo silêncio do titular diante de um aviso do controlador",
+    "um documento que precisa ser obrigatoriamente assinado em cartório",
+    "a comunicação unilateral do controlador informando que passará a tratar os dados"
+   ],
+   "explicacao": "Conforme o art. 5º, XII, o consentimento deve ser livre, informado e inequívoco, para finalidade determinada. Autorizações genéricas são nulas (art. 8º, § 4º).",
+   "porques": [
+    "Autorizações genéricas são nulas; o consentimento exige finalidade determinada.",
+    "O silêncio não equivale a manifestação inequívoca de vontade.",
+    "A lei não exige cartório; o consentimento pode ser escrito ou por outro meio que demonstre a vontade do titular.",
+    "O consentimento é manifestação do titular, e não comunicação do controlador."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "consentimento",
+    "base legal"
+   ]
+  },
+  {
+   "enunciado": "Entre os direitos do titular de dados pessoais previstos na LGPD, inclui-se:",
+   "certa": "a portabilidade dos dados a outro fornecedor de serviço ou produto, mediante requisição expressa",
+   "erradas": [
+    "a eliminação imediata de qualquer dado, mesmo quando o controlador tiver obrigação legal de conservá-lo",
+    "o acesso irrestrito aos dados pessoais de outros titulares mantidos pelo controlador",
+    "a escolha do sistema operacional e da linguagem de programação usados pelo controlador",
+    "a cobrança de remuneração do controlador por cada acesso do titular aos seus próprios dados"
+   ],
+   "explicacao": "O art. 18 prevê, entre outros: confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários, portabilidade, informação sobre compartilhamento e revogação do consentimento.",
+   "porques": [
+    "O art. 16 permite a conservação de dados para cumprimento de obrigação legal ou regulatória.",
+    "O titular só tem direito aos seus próprios dados.",
+    "A lei não confere ao titular o poder de escolher tecnologias do controlador.",
+    "O acesso do titular aos seus dados deve ser facilitado e gratuito (art. 9º)."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "direitos do titular",
+    "portabilidade"
+   ]
+  },
+  {
+   "enunciado": "Sobre os dados anonimizados, a LGPD estabelece que eles:",
+   "certa": "não são dados pessoais, salvo se a anonimização puder ser revertida com esforços razoáveis",
+   "erradas": [
+    "são sempre considerados dados pessoais, ainda que irreversivelmente anonimizados",
+    "só deixam de ser dados pessoais após autorização expressa e prévia da ANPD",
+    "passam a ser considerados dados pessoais sensíveis depois de anonimizados",
+    "ficam fora da lei mesmo quando podem ser facilmente reidentificados"
+   ],
+   "explicacao": "Art. 12: dados anonimizados não são considerados dados pessoais, salvo se o processo for revertido com meios próprios ou se puder ser revertido com esforços razoáveis.",
+   "porques": [
+    "Quando a anonimização é efetiva, o dado deixa de ser pessoal para os fins da lei.",
+    "A lei não exige autorização da ANPD para que o dado anonimizado deixe de ser pessoal.",
+    "A anonimização não transforma o dado em sensível.",
+    "Se a reidentificação é possível com esforços razoáveis, o dado volta a ser tratado como pessoal."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "anonimização"
+   ]
+  },
+  {
+   "enunciado": "Uma das sanções administrativas previstas na LGPD, aplicável pela ANPD, é:",
+   "certa": "a multa simples de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração",
+   "erradas": [
+    "a pena de reclusão para o controlador, aplicada diretamente pela ANPD",
+    "a perda automática do CNPJ da organização infratora, aplicada pela ANPD",
+    "a multa de 50% do patrimônio líquido do controlador, sem limite por infração",
+    "a multa fixa de R$ 1.000,00 por titular afetado, sem considerar a gravidade"
+   ],
+   "explicacao": "O art. 52 prevê advertência, multa simples (até 2% do faturamento, limitada a R$ 50 milhões por infração), multa diária, publicização da infração, bloqueio e eliminação dos dados, entre outras.",
+   "porques": [
+    "A ANPD aplica sanções administrativas; não impõe pena de reclusão.",
+    "Não há perda automática de CNPJ entre as sanções do art. 52.",
+    "O teto é de 2% do faturamento e R$ 50 milhões por infração, não 50% do patrimônio.",
+    "A lei não fixa valor por titular; a multa considera gravidade, boa-fé, vantagem e outros critérios."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "sanções",
+    "anpd",
+    "multa"
+   ]
+  },
+  {
+   "enunciado": "Na LGPD, o relatório de impacto à proteção de dados pessoais (RIPD) é:",
+   "certa": "a documentação do controlador sobre tratamentos de risco e as medidas para mitigá-lo",
+   "erradas": [
+    "o termo de consentimento assinado por todos os titulares antes do tratamento",
+    "o contrato de compartilhamento de dados pessoais entre dois controladores distintos",
+    "o registro de todos os acessos físicos às instalações do data center da empresa",
+    "o certificado emitido por auditoria externa atestando a ausência de vulnerabilidades"
+   ],
+   "explicacao": "Art. 5º, XVII: o RIPD descreve processos de tratamento com potencial de risco, além de medidas, salvaguardas e mecanismos de mitigação. A ANPD pode solicitá-lo ao controlador.",
+   "porques": [
+    "O consentimento é outro instrumento, ligado a uma das bases legais.",
+    "Contratos de compartilhamento não substituem a avaliação de risco do RIPD.",
+    "O controle de acesso físico é medida de segurança, não o RIPD.",
+    "O RIPD não é certificação de ausência de vulnerabilidades."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ripd",
+    "relatório de impacto"
+   ]
+  },
+  {
+   "enunciado": "Quanto ao alcance territorial, a LGPD aplica-se a qualquer operação de tratamento de dados pessoais, independentemente do meio ou do país da sede do agente, desde que:",
+   "certa": "o tratamento ocorra no Brasil ou os dados tenham sido coletados no Brasil",
+   "erradas": [
+    "o agente de tratamento tenha sede no Brasil, mesmo que os dados sejam coletados no exterior",
+    "o tratamento seja feito exclusivamente por meios digitais conectados à internet",
+    "o controlador seja uma empresa privada, pois o poder público é excluído da lei",
+    "o titular seja maior de dezoito anos, já que crianças e adolescentes são excluídos"
+   ],
+   "explicacao": "Art. 3º: a lei vale para operações realizadas no Brasil, para as que visem oferta de bens ou serviços (ou tratamento de dados de pessoas) localizadas no Brasil e para dados coletados aqui, independentemente do meio ou do país da sede.",
+   "porques": [
+    "O critério da sede não é decisivo; a lei vale para operação no Brasil ou dados coletados no Brasil.",
+    "A lei vale independentemente do meio, inclusive o físico.",
+    "O poder público também se submete à LGPD (Capítulo IV).",
+    "A lei protege também crianças e adolescentes, com regras específicas (art. 14)."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "aplicação",
+    "território"
+   ]
+  },
+  {
+   "enunciado": "A LGPD NÃO se aplica ao tratamento de dados pessoais realizado:",
+   "certa": "por pessoa natural para fins exclusivamente particulares e não econômicos",
+   "erradas": [
+    "por empresas privadas para ações de marketing direcionado",
+    "pelo poder público na prestação de serviços públicos ao cidadão",
+    "por instituições financeiras em seus sistemas digitais de cadastro",
+    "por organizações sem fins lucrativos que mantêm cadastro de doadores"
+   ],
+   "explicacao": "O art. 4º, I, exclui da lei o tratamento por pessoa natural para fins exclusivamente particulares e não econômicos. As demais situações são tratamentos abrangidos pela lei.",
+   "porques": [
+    "Marketing é finalidade econômica e está sujeito à lei.",
+    "O poder público se submete à LGPD ao prestar serviços públicos.",
+    "Instituições financeiras tratam dados pessoais e estão sujeitas à lei.",
+    "Cadastros de doadores são dados pessoais tratados por pessoa jurídica, abrangidos pela lei."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "aplicação",
+    "exceções"
+   ]
+  }
+ ]
+}

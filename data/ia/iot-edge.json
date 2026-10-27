@@ -1,0 +1,122 @@
+{
+ "disciplina": "TI",
+ "assunto": "IoT e Edge",
+ "prefixo": "iot",
+ "tags": [
+  "iot",
+  "internet das coisas",
+  "edge"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Em uma arquitetura típica de Internet das Coisas (IoT), o fluxo de dados costuma seguir a sequência:",
+   "certa": "sensores e atuadores, gateway e, então, nuvem e aplicações",
+   "erradas": [
+    "nuvem, gateway e, então, sensores e atuadores, sem comunicação de volta",
+    "aplicações, banco de dados relacional e, então, sensores, em rede exclusivamente cabeada",
+    "gateway, sensores e, então, impressoras de rede, sem uso da internet",
+    "atuadores, backup em fita e, então, aplicações de planilha eletrônica"
+   ],
+   "explicacao": "Dispositivos (sensores coletam dados; atuadores executam ações) conectam-se a um gateway, que agrega e encaminha as informações à nuvem, onde são armazenadas, analisadas e usadas por aplicações.",
+   "porques": [
+    "A coleta nasce nos sensores; além disso, a nuvem também envia comandos de volta, mas a sequência de coleta não começa nela.",
+    "Não há exigência de rede cabeada, e o fluxo não começa nas aplicações.",
+    "O fluxo típico não passa por impressoras e envolve conexão com a internet.",
+    "Fita de backup e planilhas não compõem o fluxo típico de IoT."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "arquitetura",
+    "gateway",
+    "sensores"
+   ]
+  },
+  {
+   "enunciado": "O protocolo MQTT, muito utilizado em IoT, caracteriza-se por:",
+   "certa": "ser leve e baseado em publicação/assinatura por meio de um broker",
+   "erradas": [
+    "ser um protocolo pesado de transferência de arquivos, voltado a servidores de grande porte",
+    "exigir comunicação direta e síncrona entre cada sensor e cada aplicação",
+    "ser um protocolo de e-mail para envio de alertas aos administradores",
+    "ser um formato de banco de dados relacional para armazenar leituras de sensores"
+   ],
+   "explicacao": "No MQTT, dispositivos publicam mensagens em tópicos e os assinantes recebem as mensagens por meio de um broker. O cabeçalho reduzido e o baixo consumo de banda o tornam apropriado para dispositivos limitados e redes instáveis.",
+   "porques": [
+    "O MQTT é leve e voltado a mensagens curtas, e não a transferência de arquivos.",
+    "O modelo é desacoplado: publicadores e assinantes não se comunicam diretamente.",
+    "Não é protocolo de e-mail.",
+    "O MQTT é protocolo de mensageria, e não formato de banco de dados."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "mqtt",
+    "publish/subscribe"
+   ]
+  },
+  {
+   "enunciado": "O CoAP (Constrained Application Protocol) é um protocolo utilizado em IoT que:",
+   "certa": "é semelhante ao HTTP, leve e geralmente baseado em UDP, para dispositivos restritos",
+   "erradas": [
+    "substitui o protocolo IP, definindo o endereçamento de todos os dispositivos da rede",
+    "é um protocolo de camada física para comunicação por radiofrequência de longo alcance",
+    "só pode ser usado em redes corporativas com grande largura de banda",
+    "exige uma conexão TCP persistente e criptografada para cada sensor"
+   ],
+   "explicacao": "O CoAP é um protocolo de aplicação leve, RESTful, que usa métodos como GET e POST, voltado a dispositivos restritos, geralmente sobre UDP.",
+   "porques": [
+    "O CoAP é protocolo de aplicação, e não substitui o IP.",
+    "O CoAP atua na camada de aplicação; protocolos como LoRa são de camada física/enlace.",
+    "O CoAP foi projetado justamente para redes e dispositivos restritos.",
+    "Em geral usa UDP, sem exigir conexão TCP persistente."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "coap"
+   ]
+  },
+  {
+   "enunciado": "A computação de borda (edge computing) consiste em:",
+   "certa": "processar dados perto de onde são gerados, reduzindo latência e tráfego para a nuvem",
+   "erradas": [
+    "enviar todos os dados brutos a um data center distante antes de qualquer processamento",
+    "transferir toda a computação para a nuvem para eliminar os dispositivos locais",
+    "armazenar dados somente em mídias removíveis, sem conexão com redes",
+    "limitar o processamento aos servidores do provedor de nuvem, longe dos usuários"
+   ],
+   "explicacao": "Na borda, o processamento ocorre em dispositivos ou gateways próximos da fonte, o que reduz atrasos, economiza banda e permite decisões em tempo quase real, mesmo com conexão limitada.",
+   "porques": [
+    "Isso é o oposto da computação de borda.",
+    "A borda aproxima, e não elimina, o processamento local.",
+    "Não tem relação com ausência de conexão em rede.",
+    "A borda aproxima o processamento dos dados, e não o afasta."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "edge computing",
+    "borda",
+    "latência"
+   ]
+  },
+  {
+   "enunciado": "Em uma solução IoT, o gateway tem como função principal:",
+   "certa": "intermediar dispositivos e nuvem, agregando dados e traduzindo protocolos",
+   "erradas": [
+    "gerar as leituras físicas, como temperatura e umidade, no ambiente monitorado",
+    "armazenar de forma definitiva todos os dados históricos da organização",
+    "substituir a necessidade de qualquer mecanismo de segurança na rede",
+    "projetar a interface gráfica das aplicações de usuário final"
+   ],
+   "explicacao": "O gateway conecta redes locais de dispositivos (com protocolos como ZigBee ou BLE) à internet, podendo filtrar, agregar e pré-processar dados antes de enviá-los.",
+   "porques": [
+    "Quem mede as grandezas físicas são os sensores.",
+    "O armazenamento histórico em larga escala é tipicamente feito na nuvem.",
+    "O gateway é ponto sensível e precisa de segurança, não a dispensa.",
+    "A interface gráfica é tarefa das aplicações."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "gateway"
+   ]
+  }
+ ]
+}

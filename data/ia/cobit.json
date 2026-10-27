@@ -1,0 +1,202 @@
+{
+ "disciplina": "TI",
+ "assunto": "COBIT e governança de TI",
+ "prefixo": "cobit",
+ "tags": [
+  "cobit",
+  "governança",
+  "governança de ti"
+ ],
+ "questoes": [
+  {
+   "enunciado": "No COBIT 2019, o domínio de governança é composto pelos objetivos do grupo EDM, cujo significado é:",
+   "certa": "Avaliar, Dirigir e Monitorar (Evaluate, Direct and Monitor)",
+   "erradas": [
+    "Alinhar, Planejar e Organizar (Align, Plan and Organize)",
+    "Construir, Adquirir e Implementar (Build, Acquire and Implement)",
+    "Entregar, Servir e Suportar (Deliver, Service and Support)",
+    "Monitorar, Avaliar e Analisar (Monitor, Evaluate and Assess)"
+   ],
+   "explicacao": "A governança tem um único domínio, EDM: o órgão de governança avalia as opções estratégicas, dirige a gestão por meio de decisões e monitora o desempenho e a conformidade.",
+   "porques": [
+    "APO é um domínio de gestão (Align, Plan and Organize).",
+    "BAI é um domínio de gestão (Build, Acquire and Implement).",
+    "DSS é um domínio de gestão (Deliver, Service and Support).",
+    "MEA é um domínio de gestão (Monitor, Evaluate and Assess)."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "edm"
+   ]
+  },
+  {
+   "enunciado": "De acordo com o COBIT 2019, a diferença entre governança e gestão é que:",
+   "certa": "a governança avalia, dirige e monitora, e a gestão planeja, constrói, executa e monitora",
+   "erradas": [
+    "a governança executa as atividades diárias de TI, e a gestão define a direção estratégica",
+    "ambas são sinônimas e executadas pelas mesmas estruturas, sem distinção de responsabilidades",
+    "a governança trata apenas de segurança da informação, e a gestão trata apenas de contratos",
+    "a gestão é exercida pelo conselho de administração, e a governança, pelas equipes operacionais"
+   ],
+   "explicacao": "Um dos princípios do COBIT 2019 é distinguir governança de gestão: a primeira é responsabilidade do conselho e da alta direção (EDM); a segunda, dos executivos e gestores (APO, BAI, DSS e MEA).",
+   "porques": [
+    "Está invertido: a direção estratégica é responsabilidade da governança.",
+    "O COBIT diferencia as duas disciplinas, com objetivos e estruturas distintos.",
+    "Governança e gestão de TI abrangem toda a TI da organização, e não só segurança ou contratos.",
+    "Está invertido: governança cabe ao conselho e à alta direção; gestão, aos executivos e gestores."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "governança",
+    "gestão"
+   ]
+  },
+  {
+   "enunciado": "No COBIT 2019, os objetivos de gestão do domínio DSS (Deliver, Service and Support) tratam de:",
+   "certa": "entrega e suporte de serviços, como incidentes e problemas",
+   "erradas": [
+    "definição da estratégia de TI e do orçamento da organização",
+    "aquisição, desenvolvimento e implantação de novas soluções",
+    "avaliação do desempenho e da conformidade do sistema de governança",
+    "decisões do conselho sobre otimização de riscos e recursos"
+   ],
+   "explicacao": "O DSS cobre a entrega operacional e o suporte aos serviços de TI: operações, solicitações e incidentes, problemas, continuidade, serviços de segurança e controles de processos de negócio.",
+   "porques": [
+    "Estratégia e orçamento estão no domínio APO (Align, Plan and Organize).",
+    "Aquisição e implantação de soluções estão no domínio BAI.",
+    "Monitoramento de desempenho e conformidade está no domínio MEA.",
+    "Decisões do conselho pertencem ao domínio de governança (EDM)."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "dss"
+   ]
+  },
+  {
+   "enunciado": "No COBIT 2019, o domínio MEA (Monitor, Evaluate and Assess) tem como foco:",
+   "certa": "monitorar o desempenho e a conformidade da TI",
+   "erradas": [
+    "adquirir e implantar novas soluções tecnológicas",
+    "definir a estratégia e a arquitetura corporativa de TI",
+    "operar diariamente os serviços e atender usuários",
+    "estabelecer as políticas de remuneração das equipes"
+   ],
+   "explicacao": "O MEA verifica se o desempenho e a conformidade da TI estão de acordo com as metas e requisitos, fornecendo informação para a governança decidir e corrigir rumos.",
+   "porques": [
+    "Esse é o foco do domínio BAI.",
+    "Esse é o foco do domínio APO.",
+    "Esse é o foco do domínio DSS.",
+    "Remuneração não é tema do domínio MEA."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "mea"
+   ]
+  },
+  {
+   "enunciado": "Na cascata de objetivos do COBIT 2019, a ordem correta de desdobramento é:",
+   "certa": "motivadores e necessidades das partes interessadas → objetivos corporativos → objetivos de alinhamento → objetivos de governança e gestão",
+   "erradas": [
+    "objetivos de governança e gestão → objetivos de alinhamento → objetivos corporativos → necessidades das partes interessadas",
+    "objetivos de alinhamento → necessidades das partes interessadas → objetivos de governança e gestão → objetivos corporativos",
+    "objetivos corporativos → objetivos de governança e gestão → necessidades das partes interessadas → objetivos de alinhamento",
+    "necessidades das partes interessadas → objetivos de governança e gestão → objetivos de alinhamento → objetivos corporativos"
+   ],
+   "explicacao": "A cascata traduz as necessidades das partes interessadas em objetivos corporativos, depois em objetivos de alinhamento de TI e, por fim, em objetivos de governança e gestão priorizados.",
+   "porques": [
+    "Está na ordem inversa da cascata.",
+    "A sequência mistura as etapas e começa pelos objetivos de alinhamento.",
+    "A sequência coloca os objetivos de governança e gestão antes dos objetivos de alinhamento.",
+    "Os objetivos de governança e gestão vêm por último, e não antes dos objetivos de alinhamento e corporativos."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "cascata de objetivos"
+   ]
+  },
+  {
+   "enunciado": "No COBIT 2019, os níveis de capacidade de um processo variam de:",
+   "certa": "0 a 5, sendo 0 um processo incompleto e 5 otimizado",
+   "erradas": [
+    "1 a 3, sendo 1 um processo inicial e 3 um processo gerenciado",
+    "0 a 10, sendo 10 um processo com capacidade máxima",
+    "1 a 7, sendo 7 um processo certificado",
+    "A a E, sendo A o nível de processo inexistente"
+   ],
+   "explicacao": "O modelo de capacidade do COBIT 2019 (baseado no CMMI) usa os níveis 0 a 5 para avaliar processos, do incompleto ao otimizado.",
+   "porques": [
+    "O modelo possui seis níveis, de 0 a 5.",
+    "A escala não vai até 10.",
+    "Não há escala de 1 a 7 nem nível de certificado.",
+    "A escala é numérica, e não por letras."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "níveis de capacidade"
+   ]
+  },
+  {
+   "enunciado": "O COBIT 2019 define um conjunto de objetivos de governança e gestão. Esse conjunto totaliza:",
+   "certa": "40 objetivos: 5 de governança (EDM) e 35 de gestão",
+   "erradas": [
+    "37 objetivos, todos de gestão, sem objetivos de governança",
+    "20 objetivos, distribuídos igualmente entre governança e gestão",
+    "64 objetivos, sendo 32 de governança e 32 de gestão",
+    "12 objetivos, um para cada mês do ano fiscal"
+   ],
+   "explicacao": "O COBIT 2019 tem 40 objetivos: EDM (5), APO (14), BAI (11), DSS (6) e MEA (4).",
+   "porques": [
+    "O COBIT 2019 inclui objetivos de governança (domínio EDM).",
+    "O total não é 20, e a distribuição não é igualitária.",
+    "O total não é 64, e a divisão entre governança e gestão não é 32 e 32.",
+    "A quantidade não tem relação com meses do ano fiscal."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "objetivos de governança e gestão"
+   ]
+  },
+  {
+   "enunciado": "Entre os componentes do sistema de governança do COBIT 2019 está:",
+   "certa": "cultura, ética e comportamento",
+   "erradas": [
+    "plano de marketing",
+    "cadeia de suprimentos física",
+    "contratos de licenciamento de hardware",
+    "modelo de precificação de serviços"
+   ],
+   "explicacao": "Os componentes do sistema de governança são: processos; estruturas organizacionais; princípios, políticas e procedimentos; informação; cultura, ética e comportamento; pessoas, habilidades e competências; e serviços, infraestrutura e aplicações.",
+   "porques": [
+    "Plano de marketing não é componente do sistema de governança do COBIT.",
+    "A cadeia de suprimentos física não é componente do sistema de governança do COBIT.",
+    "Contratos de licenciamento não são componentes do sistema de governança do COBIT.",
+    "Precificação de serviços não é componente do sistema de governança do COBIT."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "componentes de governança"
+   ]
+  },
+  {
+   "enunciado": "O alinhamento estratégico entre a TI e o negócio tem por objetivo:",
+   "certa": "assegurar que a TI apoie os objetivos estratégicos da organização e gere valor",
+   "erradas": [
+    "permitir que a área de TI defina sozinha as metas estratégicas da organização",
+    "reduzir o orçamento de TI a zero, terceirizando todas as funções",
+    "restringir a TI às atividades de suporte técnico, sem participação nas decisões",
+    "priorizar projetos pela tecnologia mais recente, independentemente das necessidades do negócio"
+   ],
+   "explicacao": "Alinhar TI e negócio significa que as prioridades de TI derivem da estratégia da organização, com comunicação entre as áreas, métricas comuns e entrega de valor. O COBIT apoia isso, por exemplo, pela cascata de objetivos.",
+   "porques": [
+    "As metas estratégicas são da organização; a TI contribui, mas não as define sozinha.",
+    "O alinhamento não implica zerar o orçamento nem terceirizar tudo.",
+    "O alinhamento exige que a TI participe do planejamento estratégico, e não apenas dê suporte.",
+    "Escolher tecnologia por modismo contraria o alinhamento com as necessidades do negócio."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "alinhamento estratégico"
+   ]
+  }
+ ]
+}

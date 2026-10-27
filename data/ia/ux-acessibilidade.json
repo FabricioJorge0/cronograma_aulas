@@ -1,0 +1,122 @@
+{
+ "disciplina": "TI",
+ "assunto": "UX e Acessibilidade",
+ "prefixo": "ux",
+ "tags": [
+  "ux",
+  "usabilidade",
+  "acessibilidade"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O Design Centrado no Usuário (UCD) é uma abordagem que:",
+   "certa": "envolve os usuários desde o início e em todo o projeto, por pesquisa e testes",
+   "erradas": [
+    "define o produto apenas a partir das preferências da equipe técnica, consultando os usuários só ao final",
+    "dispensa testes de usabilidade, pois o design segue modelos padronizados",
+    "prioriza a tecnologia mais recente em detrimento das necessidades dos usuários",
+    "restringe a participação dos usuários à fase de manutenção do sistema"
+   ],
+   "explicacao": "No UCD, o processo é iterativo: entender o contexto de uso, especificar requisitos, projetar soluções e avaliá-las com usuários, repetindo o ciclo até atender às necessidades.",
+   "porques": [
+    "No UCD, os usuários participam desde o início, e não apenas no final.",
+    "A avaliação com usuários é parte essencial do UCD.",
+    "O UCD parte das necessidades dos usuários, e não da tecnologia.",
+    "A participação dos usuários ocorre ao longo de todo o processo, e não só na manutenção."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "ucd",
+    "design centrado no usuário"
+   ]
+  },
+  {
+   "enunciado": "Entre as heurísticas de usabilidade de Nielsen, a «visibilidade do status do sistema» orienta que:",
+   "certa": "o sistema informe ao usuário o que está acontecendo, com feedback rápido",
+   "erradas": [
+    "o sistema esconda mensagens de erro para evitar confundir o usuário",
+    "o usuário memorize os comandos, sem apoio de menus ou ícones",
+    "o sistema use a terminologia técnica interna da equipe de desenvolvimento",
+    "o sistema impeça que o usuário desfaça ações já realizadas"
+   ],
+   "explicacao": "A primeira heurística de Nielsen pede feedback contínuo e claro: indicadores de progresso, confirmações e mensagens que informam o estado atual do sistema.",
+   "porques": [
+    "Informar erros e estados é justamente o que a heurística recomenda.",
+    "Reconhecer é melhor que lembrar (outra heurística); exigir memorização prejudica a usabilidade.",
+    "A terminologia deve ser a do usuário (correspondência com o mundo real), e não a técnica.",
+    "Dar controle e liberdade ao usuário inclui permitir desfazer ações."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "nielsen",
+    "heurísticas"
+   ]
+  },
+  {
+   "enunciado": "As diretrizes de acessibilidade WCAG (Web Content Accessibility Guidelines) organizam-se em quatro princípios, representados pelo acrônimo POUR. São eles:",
+   "certa": "Perceptível, Operável, Compreensível e Robusto",
+   "erradas": [
+    "Prático, Objetivo, Útil e Rápido",
+    "Privado, Original, Único e Replicável",
+    "Portável, Open source, Universal e Responsivo",
+    "Preciso, Organizado, Uniforme e Reutilizável"
+   ],
+   "explicacao": "O conteúdo deve ser perceptível (apresentado de formas que o usuário possa perceber), operável (interface utilizável por diferentes meios), compreensível (informação e operação claras) e robusto (compatível com tecnologias assistivas).",
+   "porques": [
+    "Não correspondem aos princípios da WCAG.",
+    "Não correspondem aos princípios da WCAG.",
+    "Não correspondem aos princípios da WCAG.",
+    "Não correspondem aos princípios da WCAG."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "wcag",
+    "pour"
+   ]
+  },
+  {
+   "enunciado": "O eMAG (Modelo de Acessibilidade em Governo Eletrônico) é:",
+   "certa": "recomendações de acessibilidade para portais do governo brasileiro",
+   "erradas": [
+    "uma norma internacional de segurança da informação para órgãos públicos",
+    "um protocolo de comunicação para integração entre sistemas do governo",
+    "uma linguagem de programação adotada em portais da administração pública",
+    "um padrão de desenho de bancos de dados usado em órgãos federais"
+   ],
+   "explicacao": "O eMAG orienta a implementação de acessibilidade em sítios e portais do governo federal, para que pessoas com deficiência possam acessar os serviços públicos digitais, e se baseia na WCAG.",
+   "porques": [
+    "Segurança da informação é tratada por normas como a ISO/IEC 27001, e não pelo eMAG.",
+    "O eMAG não é protocolo de comunicação entre sistemas.",
+    "O eMAG não é linguagem de programação.",
+    "O eMAG não trata de modelagem de bancos de dados."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "emag",
+    "governo eletrônico"
+   ]
+  },
+  {
+   "enunciado": "Na prototipação de interfaces, um protótipo de baixa fidelidade, como um wireframe ou um esboço em papel, é útil porque:",
+   "certa": "permite validar rapidamente a estrutura e a navegação com baixo custo",
+   "erradas": [
+    "substitui totalmente os testes com usuários na versão final do produto",
+    "só pode ser usado depois que o sistema estiver implementado e em produção",
+    "exige o uso de linguagem de programação e de servidores de aplicação",
+    "garante a aprovação do produto, dispensando qualquer ajuste posterior"
+   ],
+   "explicacao": "Protótipos de baixa fidelidade são rápidos e baratos de criar e alterar, o que incentiva explorar alternativas e coletar feedback cedo no processo de design.",
+   "porques": [
+    "Os testes com usuários continuam necessários nas versões mais avançadas.",
+    "Eles são usados nas fases iniciais, antes da implementação.",
+    "Wireframes e esboços não exigem programação.",
+    "Nenhum protótipo garante aprovação; eles servem para aprender e ajustar."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "prototipação",
+    "wireframe"
+   ]
+  }
+ ]
+}

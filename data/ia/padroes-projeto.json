@@ -1,0 +1,145 @@
+{
+ "disciplina": "TI",
+ "assunto": "Padrões de Projeto",
+ "prefixo": "padroes",
+ "tags": [
+  "padrão de projeto",
+  "design patterns",
+  "gof"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O padrão de projeto Singleton tem como objetivo:",
+   "certa": "garantir que uma classe tenha uma única instância e um ponto global de acesso",
+   "erradas": [
+    "converter a interface de uma classe na interface esperada pelos clientes",
+    "definir uma dependência um-para-muitos entre objetos, notificando-os de mudanças de estado",
+    "oferecer uma interface simplificada para um conjunto de interfaces de um subsistema",
+    "separar a criação de um objeto complexo de sua representação, em etapas"
+   ],
+   "explicacao": "O Singleton (criacional) restringe a instanciação a um único objeto e provê acesso global a ele, útil para recursos compartilhados como configuração e pool de conexões.",
+   "porques": [
+    "Descreve o Adapter.",
+    "Descreve o Observer.",
+    "Descreve o Facade.",
+    "Descreve o Builder."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "singleton",
+    "criacional"
+   ]
+  },
+  {
+   "enunciado": "O padrão Adapter é utilizado quando se deseja:",
+   "certa": "converter a interface de uma classe na interface esperada pelos clientes",
+   "erradas": [
+    "garantir uma única instância de uma classe em toda a aplicação",
+    "permitir que subclasses decidam qual classe concreta será instanciada",
+    "adicionar responsabilidades a um objeto dinamicamente, sem alterar sua classe",
+    "encapsular uma requisição como objeto, permitindo desfazer operações"
+   ],
+   "explicacao": "O Adapter (estrutural) funciona como tradutor entre interfaces incompatíveis, reaproveitando classes existentes sem modificá-las.",
+   "porques": [
+    "Descreve o Singleton.",
+    "Descreve o Factory Method.",
+    "Descreve o Decorator.",
+    "Descreve o Command."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "adapter",
+    "estrutural"
+   ]
+  },
+  {
+   "enunciado": "No padrão Observer, quando o estado de um objeto observado (subject) é alterado:",
+   "certa": "todos os objetos que o observam são notificados e atualizados automaticamente",
+   "erradas": [
+    "apenas o primeiro observador registrado é notificado, e os demais ignoram a mudança",
+    "o objeto observado é destruído e recriado com o novo estado",
+    "os observadores consultam o estado apenas ao final da execução do programa, sem notificação",
+    "o objeto observado herda o estado de cada um dos observadores"
+   ],
+   "explicacao": "O Observer (comportamental) define dependência um-para-muitos: ao mudar de estado, o subject notifica todos os observadores registrados, mantendo-os consistentes com baixo acoplamento.",
+   "porques": [
+    "Todos os observadores registrados são notificados.",
+    "A mudança de estado não destrói o objeto observado.",
+    "No Observer, a notificação ocorre quando há mudança, não só ao final do programa.",
+    "O fluxo é do subject para os observadores, e não há herança de estado nesse sentido."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "observer",
+    "comportamental"
+   ]
+  },
+  {
+   "enunciado": "O padrão Factory Method define:",
+   "certa": "uma interface de criação cuja classe concreta é escolhida pelas subclasses",
+   "erradas": [
+    "uma única instância compartilhada de uma classe para toda a aplicação",
+    "uma família de algoritmos intercambiáveis, cada um encapsulado em uma classe",
+    "uma interface simplificada que esconde a complexidade de um subsistema",
+    "uma estrutura em árvore que trata objetos individuais e composições de modo uniforme"
+   ],
+   "explicacao": "O Factory Method (criacional) delega às subclasses a escolha da classe do objeto criado, desacoplando o código cliente das classes concretas.",
+   "porques": [
+    "Descreve o Singleton.",
+    "Descreve o Strategy.",
+    "Descreve o Facade.",
+    "Descreve o Composite."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "factory method",
+    "criacional"
+   ]
+  },
+  {
+   "enunciado": "O padrão de projeto Facade tem como finalidade:",
+   "certa": "fornecer uma interface simplificada para as interfaces de um subsistema",
+   "erradas": [
+    "permitir que um objeto altere seu comportamento quando seu estado interno muda",
+    "criar cópias de objetos existentes sem depender de suas classes concretas",
+    "controlar o acesso a um objeto, atuando como seu substituto",
+    "permitir percorrer os elementos de uma coleção sem expor sua representação interna"
+   ],
+   "explicacao": "O Facade (estrutural) reduz o acoplamento entre cliente e subsistema, oferecendo um ponto de entrada mais simples para as funcionalidades mais usadas.",
+   "porques": [
+    "Descreve o State.",
+    "Descreve o Prototype.",
+    "Descreve o Proxy.",
+    "Descreve o Iterator."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "facade",
+    "estrutural"
+   ]
+  },
+  {
+   "enunciado": "Na classificação dos padrões de projeto do GoF, o padrão Strategy pertence à categoria dos padrões:",
+   "certa": "comportamentais, pois encapsula algoritmos intercambiáveis",
+   "erradas": [
+    "criacionais, pois controla como e quando os objetos são instanciados",
+    "estruturais, pois organiza classes e objetos em estruturas maiores",
+    "arquiteturais, pois define a divisão do sistema em camadas físicas",
+    "de concorrência, pois coordena a execução de múltiplas threads"
+   ],
+   "explicacao": "Os padrões do GoF dividem-se em criacionais (Singleton, Factory Method, Builder), estruturais (Adapter, Facade, Decorator) e comportamentais (Strategy, Observer, Command).",
+   "porques": [
+    "Os padrões criacionais tratam da criação de objetos; o Strategy trata de algoritmos.",
+    "Os estruturais tratam da composição de classes e objetos; o Strategy trata de comportamento.",
+    "O GoF não utiliza a categoria arquitetural; Strategy é um padrão de projeto.",
+    "O GoF não tem categoria de concorrência; Strategy é comportamental."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "strategy",
+    "gof",
+    "classificação"
+   ]
+  }
+ ]
+}

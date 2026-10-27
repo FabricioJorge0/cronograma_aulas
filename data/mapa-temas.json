@@ -1,6 +1,6 @@
 {
- "versao": "943944e83f",
- "geradoEm": "2026-10-27T13:59:04.331Z",
+ "versao": "b761778959",
+ "geradoEm": "2026-10-27T14:21:23.560Z",
  "itens": {
   "1027-b1-1": {
    "rotulo": "Segurança da Informação: Conceitos 1",
@@ -68,8 +68,8 @@
     "integração contínua",
     "entrega contínua"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 19
   },
   "1028-b3-1": {
    "rotulo": "Legislação: LC 112/02 aula 2",
@@ -95,8 +95,8 @@
     "integração contínua",
     "pipeline"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 3
   },
   "1029-b2-1": {
    "rotulo": "Docker 1",
@@ -107,8 +107,8 @@
     "container",
     "imagem"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 6
   },
   "1029-b3-1-v2": {
    "rotulo": "História de MT 10 (Economia pós-guerra)",
@@ -150,8 +150,8 @@
     "cluster",
     "orquestração"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 6
   },
   "1030-b3-1": {
    "rotulo": "História de MT 11 (Economia pós-guerra II)",
@@ -194,8 +194,8 @@
     "disciplina": "TI",
     "assunto": "Segurança da Informação"
    },
-   "nivel": "proximo",
-   "qtd": 100
+   "nivel": "exato",
+   "qtd": 12
   },
   "1102-b2-1": {
    "rotulo": "Criptografia, hash, certificados digitais e PKI",
@@ -471,7 +471,7 @@
    "rotulo": "30 questões de TI",
    "disciplina": "TI",
    "nivel": "exato",
-   "qtd": 538
+   "qtd": 638
   },
   "1109-b1-1": {
    "rotulo": "LGPD 3",
@@ -487,8 +487,8 @@
     "disciplina": "TI",
     "assunto": "Segurança da Informação"
    },
-   "nivel": "proximo",
-   "qtd": 100
+   "nivel": "exato",
+   "qtd": 12
   },
   "1109-b2-1": {
    "rotulo": "Zero Trust, GDPR, Firewall, IDS/IPS e WAF",
@@ -578,8 +578,8 @@
     "container",
     "imagem"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 6
   },
   "1111-b2-1": {
    "rotulo": "JSON e API REST 1",
@@ -592,8 +592,8 @@
     "rest",
     "web service"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1111-b3-1": {
    "rotulo": "Português: Sintaxe 13",
@@ -706,7 +706,7 @@
    "rotulo": "35 questões de TI",
    "disciplina": "TI",
    "nivel": "exato",
-   "qtd": 538
+   "qtd": 638
   },
   "1116-b1-1": {
    "rotulo": "Big Data: Vs 4",
@@ -724,8 +724,8 @@
     "disciplina": "TI",
     "assunto": "Banco de Dados"
    },
-   "nivel": "proximo",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 9
   },
   "1116-b2-1": {
    "rotulo": "Hadoop 12",
@@ -743,8 +743,8 @@
     "disciplina": "TI",
     "assunto": "Banco de Dados"
    },
-   "nivel": "proximo",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 9
   },
   "1116-b3-1": {
    "rotulo": "Português: Sujeito 14",
@@ -777,8 +777,8 @@
     "disciplina": "TI",
     "assunto": "Banco de Dados"
    },
-   "nivel": "proximo",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 9
   },
   "1117-b2-1": {
    "rotulo": "BI: ETL 5",
@@ -796,8 +796,8 @@
     "disciplina": "TI",
     "assunto": "Banco de Dados"
    },
-   "nivel": "proximo",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 9
   },
   "1117-b3-1-v2": {
    "rotulo": "Português: Compreensão e Interpretação",
@@ -826,8 +826,8 @@
     "disciplina": "TI",
     "assunto": "Banco de Dados"
    },
-   "nivel": "proximo",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 9
   },
   "1118-b2-1": {
    "rotulo": "SQL 17",
@@ -960,7 +960,7 @@
    "rotulo": "35 questões (IA, Dados, SO, SQL)",
    "disciplina": "TI",
    "nivel": "exato",
-   "qtd": 538
+   "qtd": 638
   },
   "1123-b1-1": {
    "rotulo": "SO: Sistema de Arquivos 15",
@@ -1010,8 +1010,8 @@
     "edge",
     "sensor"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 5
   },
   "1124-b1-2": {
    "rotulo": "Edge Computing",
@@ -1023,8 +1023,8 @@
     "edge",
     "sensor"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 5
   },
   "1124-b2-1": {
    "rotulo": "Blockchain 1",
@@ -1035,8 +1035,8 @@
     "bitcoin",
     "consenso"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 5
   },
   "1124-b3-1-v2-v3": {
    "rotulo": "Legislação: LC 04/90 aula 2",
@@ -1063,8 +1063,8 @@
     "problema",
     "serviço"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1125-b1-2": {
    "rotulo": "Blockchain II",
@@ -1075,8 +1075,8 @@
     "bitcoin",
     "consenso"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 5
   },
   "1125-b2-1": {
    "rotulo": "ITIL 4 Sistema de Valor 3",
@@ -1088,8 +1088,8 @@
     "problema",
     "serviço"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1125-b3-1-v2": {
    "rotulo": "Português: Regência",
@@ -1116,8 +1116,8 @@
     "problema",
     "serviço"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1126-b2-1": {
    "rotulo": "ITIL Práticas 7 (incidentes, problemas, mudanças, configuração)",
@@ -1129,8 +1129,8 @@
     "problema",
     "serviço"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1126-b3-1": {
    "rotulo": "Legislação: LC 38/95 aula 1",
@@ -1155,8 +1155,8 @@
     "cobit",
     "governança"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1127-b2-1": {
    "rotulo": "COBIT 4",
@@ -1166,8 +1166,8 @@
     "cobit",
     "governança"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1127-b3-1-v2": {
    "rotulo": "Português: Crase",
@@ -1188,7 +1188,7 @@
    "rotulo": "40 questões (ITIL, COBIT, IoT, Blockchain, SO)",
    "disciplina": "TI",
    "nivel": "exato",
-   "qtd": 538
+   "qtd": 638
   },
   "1130-b1-1": {
    "rotulo": "COBIT 7",
@@ -1198,8 +1198,8 @@
     "cobit",
     "governança"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1130-b1-2": {
    "rotulo": "Alinhamento estratégico TI-negócio",
@@ -1209,8 +1209,8 @@
     "cobit",
     "governança"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1130-b2-1": {
    "rotulo": "Scrum 27",
@@ -1221,8 +1221,8 @@
     "sprint",
     "product owner"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 12
   },
   "1130-b3-1": {
    "rotulo": "Legislação: LC 38/95 aula 2",
@@ -1248,8 +1248,8 @@
     "xp",
     "refatoração"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 12
   },
   "1201-b1-2": {
    "rotulo": "Kanban 35",
@@ -1259,8 +1259,8 @@
     "kanban",
     "wip"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 12
   },
   "1201-b2-1": {
    "rotulo": "Padrões de Projeto 6 e 7",
@@ -1276,8 +1276,8 @@
     "disciplina": "TI",
     "assunto": "Programação"
    },
-   "nivel": "proximo",
-   "qtd": 24
+   "nivel": "exato",
+   "qtd": 6
   },
   "1201-b3-1": {
    "rotulo": "História de MT 17 (Divisão do Estado)",
@@ -1309,8 +1309,8 @@
     "rest",
     "web service"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1202-b1-2": {
    "rotulo": "SOA (Interoperabilidade 1)",
@@ -1323,8 +1323,8 @@
     "rest",
     "web service"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1202-b2-1": {
    "rotulo": "SOAP 2",
@@ -1337,8 +1337,8 @@
     "rest",
     "web service"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1202-b3-1-v2": {
    "rotulo": "Português: Colocação Pronominal",
@@ -1468,8 +1468,8 @@
     "wcag",
     "emag"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 5
   },
   "1204-b3-2": {
    "rotulo": "WCAG/eMAG 1",
@@ -1481,8 +1481,8 @@
     "wcag",
     "emag"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 5
   },
   "1204-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -1535,8 +1535,8 @@
    "rotulo": "Revisão de DevOps e Arquitetura (resumos)",
    "disciplina": "TI",
    "assunto": "DevOps",
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 19
   },
   "1208-b3-1": {
    "rotulo": "Refazer questões erradas de Segurança, DevOps e Arquitetura",
@@ -1554,8 +1554,8 @@
    "rotulo": "Revisão de Emergentes e Gestão: ITIL e COBIT (resumos)",
    "disciplina": "TI",
    "assunto": "ITIL",
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 9
   },
   "1209-b3-1": {
    "rotulo": "Refazer questões erradas de IA, Dados e Gestão",

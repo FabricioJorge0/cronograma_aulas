@@ -1,0 +1,434 @@
+{
+ "disciplina": "TI",
+ "assunto": "DevOps",
+ "prefixo": "devops",
+ "tags": [
+  "devops"
+ ],
+ "questoes": [
+  {
+   "enunciado": "No movimento DevOps, o acrônimo CAMS resume os pilares da abordagem. Esses pilares são:",
+   "certa": "Cultura, Automação, Medição e Compartilhamento",
+   "erradas": [
+    "Código, Arquitetura, Manutenção e Suporte",
+    "Colaboração, Disponibilidade, Mobilidade e Escalabilidade",
+    "Controle, Auditoria, Monitoramento e Segurança",
+    "Criação, Aprovação, Monitoramento e Substituição"
+   ],
+   "explicacao": "CAMS descreve DevOps: Cultura (colaboração entre desenvolvimento e operações), Automação (build, testes, infraestrutura e entrega), Medição (métricas de desempenho e qualidade) e Compartilhamento (conhecimento e feedback entre as equipes).",
+   "porques": [
+    "Esses termos não formam o acrônimo CAMS; descrevem fases genéricas de manutenção de software.",
+    "São atributos não funcionais de sistemas, não os pilares do DevOps.",
+    "Controle e auditoria são temas de governança; o C de CAMS é Cultura e o S é Sharing (compartilhamento).",
+    "Não é o significado do acrônimo; não há 'substituição' como pilar do DevOps."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "cams",
+    "cultura"
+   ]
+  },
+  {
+   "enunciado": "Qual das alternativas descreve melhor o principal objetivo da cultura DevOps?",
+   "certa": "Integrar desenvolvimento e operações, automatizando a entrega até a produção",
+   "erradas": [
+    "Substituir a equipe de operações por scripts, eliminando administradores de sistemas",
+    "Restringir o acesso à produção exclusivamente aos desenvolvedores do projeto",
+    "Adotar o modelo em cascata, com cada fase só começando após a anterior terminar",
+    "Eliminar os testes, já que a automação da entrega garante a qualidade do código"
+   ],
+   "explicacao": "DevOps busca colaboração entre desenvolvimento e operações e automação do ciclo de entrega, com entregas frequentes, rápidas e confiáveis.",
+   "porques": [
+    "DevOps automatiza tarefas, mas não elimina o papel de operações: ele integra as equipes.",
+    "O objetivo é colaboração e responsabilidade compartilhada, não restringir acesso a um único grupo.",
+    "O modelo em cascata é sequencial e oposto à entrega contínua e iterativa defendida por DevOps.",
+    "Testes automatizados fazem parte do pipeline; a automação não dispensa a qualidade, ela a reforça."
+   ],
+   "dificuldade": "facil"
+  },
+  {
+   "enunciado": "A integração contínua (CI) é uma prática central em DevOps. Ela consiste em:",
+   "certa": "integrar o código com frequência ao repositório, com build e testes automáticos",
+   "erradas": [
+    "implantar automaticamente em produção toda alteração aprovada, sem intervenção humana",
+    "reunir as alterações de todo o projeto e integrá-las apenas na véspera da entrega final",
+    "executar os testes de aceitação manualmente ao término de cada fase de desenvolvimento",
+    "armazenar apenas os binários compilados, descartando o código-fonte após cada build"
+   ],
+   "explicacao": "Na CI, os desenvolvedores integram o código frequentemente (várias vezes ao dia) e cada integração dispara compilação e testes automatizados, detectando conflitos e defeitos cedo.",
+   "porques": [
+    "Isso descreve a implantação contínua (continuous deployment), que é uma etapa posterior à CI.",
+    "Integrar só no fim é o oposto da CI e gera conflitos grandes e difíceis de resolver.",
+    "A CI automatiza os testes a cada integração; testes manuais ao fim de cada fase não caracterizam CI.",
+    "A CI versiona o código-fonte; descartá-lo impediria reconstruir e auditar o software."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "ci/cd",
+    "integração contínua"
+   ]
+  },
+  {
+   "enunciado": "Sobre entrega contínua (continuous delivery) e implantação contínua (continuous deployment), é correto afirmar que:",
+   "certa": "a entrega contínua deixa o software pronto para produção, e a implantação contínua o publica sozinha",
+   "erradas": [
+    "os dois termos são sinônimos e não há diferença entre eles no processo de liberação",
+    "na entrega contínua não há testes automatizados, que só existem na implantação contínua",
+    "na implantação contínua toda liberação depende de aprovação manual do gerente do projeto",
+    "na entrega contínua o código só é integrado ao repositório depois de implantado em produção"
+   ],
+   "explicacao": "A diferença está no último passo: a entrega contínua mantém o artefato sempre implantável, com decisão humana de liberar; a implantação contínua elimina essa decisão e publica automaticamente o que passa no pipeline.",
+   "porques": [
+    "Embora parecidos, diferem justamente na automação (ou não) da liberação em produção.",
+    "Ambas dependem de testes automatizados no pipeline; a diferença é o último passo.",
+    "É o contrário: na implantação contínua não há aprovação manual; ela é automática.",
+    "O código é integrado antes (CI); a implantação em produção ocorre ao final do pipeline."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ci/cd",
+    "entrega contínua",
+    "implantação contínua"
+   ]
+  },
+  {
+   "enunciado": "Em um pipeline típico de CI/CD, a etapa que costuma vir imediatamente após a compilação (build) do código é a:",
+   "certa": "execução dos testes automatizados",
+   "erradas": [
+    "implantação direta em produção",
+    "aprovação formal do contrato pelo cliente",
+    "monitoramento do ambiente de produção",
+    "elaboração do planejamento da próxima sprint"
+   ],
+   "explicacao": "Depois do build, o pipeline executa testes automatizados (unitários, de integração etc.) para validar o artefato antes de empacotá-lo e implantá-lo.",
+   "porques": [
+    "A implantação em produção só vem depois dos testes e das validações do pipeline.",
+    "A aprovação contratual não é etapa técnica do pipeline.",
+    "O monitoramento ocorre depois da implantação, com a aplicação em execução.",
+    "Planejamento de sprint é atividade de gestão do trabalho, fora do pipeline."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "pipeline",
+    "ci/cd"
+   ]
+  },
+  {
+   "enunciado": "No Git, a diferença entre os comandos git fetch e git pull é que:",
+   "certa": "o fetch só baixa as novidades do remoto, e o pull baixa e integra ao branch atual",
+   "erradas": [
+    "o fetch envia os commits locais ao remoto, e o pull apenas lista os branches existentes",
+    "o fetch apaga o histórico local, e o pull o preserva",
+    "o pull só funciona em repositórios vazios, e o fetch em repositórios com histórico",
+    "o fetch cria um novo repositório, e o pull altera as permissões do repositório"
+   ],
+   "explicacao": "git pull equivale a git fetch seguido de git merge (ou rebase). O fetch apenas atualiza as referências remotas locais, sem mexer no seu branch de trabalho.",
+   "porques": [
+    "Enviar commits ao remoto é função do git push.",
+    "Nenhum dos dois apaga o histórico local.",
+    "O pull é usado justamente em repositórios com histórico, para atualizar o branch.",
+    "Criar repositório é função de git init ou git clone; permissões não são alteradas por esses comandos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "git",
+    "fetch",
+    "pull"
+   ]
+  },
+  {
+   "enunciado": "Em um branch compartilhado por toda a equipe, um commit já publicado introduziu um erro. A forma mais segura de desfazê-lo, preservando o histórico, é usar:",
+   "certa": "git revert, que cria um novo commit desfazendo as alterações",
+   "erradas": [
+    "git reset --hard seguido de push forçado, que reescreve o histórico já publicado",
+    "git stash, que apaga definitivamente o commit do repositório remoto",
+    "git init, que recria o repositório sem o commit problemático",
+    "git clone, que sobrescreve o histórico do remoto com a cópia local"
+   ],
+   "explicacao": "O git revert não reescreve o histórico: registra um novo commit que inverte as mudanças do anterior, o que é seguro em branches compartilhados.",
+   "porques": [
+    "Reescrever histórico publicado com reset e push forçado prejudica quem já baseou trabalho nele; não é a forma segura.",
+    "O git stash guarda alterações não commitadas temporariamente e não apaga commits do remoto.",
+    "O git init inicia um repositório novo; não remove commits de um repositório existente.",
+    "O git clone copia um repositório; não sobrescreve o histórico do remoto."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "git",
+    "revert",
+    "reset"
+   ]
+  },
+  {
+   "enunciado": "No Git, o arquivo .gitignore serve para:",
+   "certa": "indicar arquivos e diretórios que não devem ser rastreados pelo Git",
+   "erradas": [
+    "listar os usuários que não têm permissão de escrita no repositório",
+    "armazenar as senhas utilizadas na autenticação com o servidor remoto",
+    "registrar os commits que foram descartados após um reset",
+    "definir quais branches não podem receber merge"
+   ],
+   "explicacao": "O .gitignore contém padrões de arquivos e pastas (por exemplo, binários gerados, dependências e arquivos de configuração local) que o Git deve ignorar.",
+   "porques": [
+    "Permissões de escrita são controladas no servidor de hospedagem, não pelo .gitignore.",
+    "Credenciais não devem ser guardadas no repositório, e o .gitignore não é usado para isso.",
+    "Commits descartados podem ser recuperados pelo reflog, não pelo .gitignore.",
+    "Regras de proteção de branches são configuradas na plataforma de hospedagem."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "git"
+   ]
+  },
+  {
+   "enunciado": "Ao integrar um branch de funcionalidade ao principal no Git, é correto afirmar que:",
+   "certa": "o merge preserva o histórico com um commit de integração, e o rebase o reaplica de forma linear",
+   "erradas": [
+    "o merge reaplica os commits um a um sobre a nova base, e o rebase cria sempre um commit de integração",
+    "tanto o merge quanto o rebase apagam o branch de origem do repositório remoto",
+    "o rebase só pode ser usado em repositórios que ainda não possuem nenhum commit",
+    "o merge impede a existência de conflitos, que só ocorrem quando se usa rebase"
+   ],
+   "explicacao": "O merge une as linhas de desenvolvimento (geralmente com um commit de merge); o rebase reescreve os commits do branch sobre a ponta do outro, deixando o histórico linear. Por reescrever commits, não se deve usar rebase em histórico já compartilhado.",
+   "porques": [
+    "Está invertido: quem reaplica commits sobre outra base é o rebase.",
+    "Nenhum dos comandos apaga branches remotos automaticamente.",
+    "O rebase atua sobre commits existentes; não é restrito a repositórios vazios.",
+    "Conflitos podem ocorrer em ambos os casos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "git",
+    "merge",
+    "rebase"
+   ]
+  },
+  {
+   "enunciado": "Em Docker, a relação entre imagem e contêiner é a seguinte:",
+   "certa": "a imagem é um modelo em camadas, e o contêiner é a instância em execução dela",
+   "erradas": [
+    "a imagem é uma instância em execução, e o contêiner é o arquivo que a descreve",
+    "a imagem é o hipervisor, e o contêiner é a máquina virtual criada sobre ele",
+    "a imagem armazena apenas dados, e o contêiner contém apenas o sistema operacional do host",
+    "a imagem só passa a existir depois que o contêiner é encerrado e removido"
+   ],
+   "explicacao": "A imagem empacota aplicação e dependências em camadas imutáveis; o contêiner é a execução dessa imagem, com uma camada gravável por cima.",
+   "porques": [
+    "Está invertido: o contêiner é a instância em execução.",
+    "Imagem não é hipervisor, e contêiner não é máquina virtual.",
+    "A imagem inclui aplicação, bibliotecas e configurações; o contêiner usa o kernel do host.",
+    "A imagem precisa existir antes: é a partir dela que o contêiner é criado."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "docker",
+    "imagem",
+    "contêiner"
+   ]
+  },
+  {
+   "enunciado": "Comparando contêineres e máquinas virtuais, é correto afirmar que os contêineres:",
+   "certa": "compartilham o kernel do host, sendo em geral mais leves que as máquinas virtuais",
+   "erradas": [
+    "executam um sistema operacional convidado completo cada um, o que os torna mais pesados que VMs",
+    "exigem obrigatoriamente um hipervisor tipo 1 para cada contêiner iniciado",
+    "não podem ser isolados do host, pois não utilizam recursos como namespaces",
+    "só funcionam em nuvem pública, não sendo possível executá-los em servidores locais"
+   ],
+   "explicacao": "Contêineres isolam processos usando recursos do kernel (namespaces e cgroups) e compartilham o kernel do host, por isso consomem menos recursos e iniciam mais rápido que VMs, que carregam um SO convidado inteiro.",
+   "porques": [
+    "Quem executa um SO convidado completo é a máquina virtual, não o contêiner.",
+    "Contêineres não dependem de hipervisor por contêiner; usam o kernel do host.",
+    "O isolamento é feito justamente por namespaces e cgroups.",
+    "Contêineres rodam em qualquer ambiente que suporte o runtime, local ou em nuvem."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "docker",
+    "contêiner",
+    "máquina virtual"
+   ]
+  },
+  {
+   "enunciado": "Em Docker, o Dockerfile é:",
+   "certa": "um arquivo de texto com instruções para construir uma imagem",
+   "erradas": [
+    "um contêiner em execução que serve de repositório de imagens públicas",
+    "um arquivo binário com o estado da memória de um contêiner em execução",
+    "uma ferramenta para orquestrar centenas de contêineres em vários servidores",
+    "um volume que guarda os dados persistentes das aplicações"
+   ],
+   "explicacao": "O Dockerfile descreve, passo a passo, como montar a imagem (imagem base, arquivos copiados, comandos executados, porta exposta, comando de inicialização).",
+   "porques": [
+    "Repositórios de imagens são registries (como o Docker Hub), não o Dockerfile.",
+    "O Dockerfile é texto e não guarda o estado da memória de um contêiner.",
+    "Orquestração é papel de ferramentas como Kubernetes ou Docker Swarm.",
+    "Volumes são um recurso separado, usado para persistir dados."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "docker",
+    "dockerfile"
+   ]
+  },
+  {
+   "enunciado": "Para que os dados gerados por um contêiner Docker sobrevivam à remoção desse contêiner, a prática recomendada é utilizar:",
+   "certa": "volumes (ou bind mounts), que guardam os dados fora da camada gravável do contêiner",
+   "erradas": [
+    "a camada gravável do próprio contêiner, que é mantida mesmo após a remoção dele",
+    "variáveis de ambiente, que persistem os dados de forma permanente no disco do host",
+    "a instrução FROM do Dockerfile, que guarda o conteúdo das pastas entre as execuções",
+    "o comando docker ps, que salva em disco o estado atual dos contêineres"
+   ],
+   "explicacao": "A camada gravável do contêiner é descartada quando ele é removido. Volumes e bind mounts mantêm os dados no host (ou em armazenamento externo), independentemente do ciclo de vida do contêiner.",
+   "porques": [
+    "A camada gravável some junto com o contêiner.",
+    "Variáveis de ambiente servem para configuração e não persistem dados.",
+    "FROM define a imagem base; não armazena dados.",
+    "O docker ps só lista contêineres; não grava estado."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "docker",
+    "volume"
+   ]
+  },
+  {
+   "enunciado": "No Kubernetes, o Pod é:",
+   "certa": "a menor unidade implantável, com contêineres que compartilham rede e armazenamento",
+   "erradas": [
+    "o componente que armazena o estado de todo o cluster em formato chave-valor",
+    "a máquina física ou virtual em que o control plane é obrigatoriamente instalado",
+    "o objeto que expõe um conjunto de contêineres sob um IP e um nome DNS estáveis",
+    "o arquivo de definição que descreve como construir a imagem de um contêiner"
+   ],
+   "explicacao": "O Pod é a unidade básica de execução do Kubernetes: seus contêineres compartilham o mesmo endereço IP, namespace de rede e volumes.",
+   "porques": [
+    "Quem guarda o estado do cluster é o etcd.",
+    "Essa é a ideia de nó (node), e o control plane não precisa ser instalado em um nó específico por definição do Pod.",
+    "Isso descreve o Service, que dá um ponto de acesso estável a um conjunto de Pods.",
+    "A construção de imagens é feita pelo Dockerfile (ou ferramentas de build), não pelo Pod."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "kubernetes",
+    "pod"
+   ]
+  },
+  {
+   "enunciado": "Entre os componentes do control plane do Kubernetes, o responsável por armazenar de forma consistente o estado do cluster, em um repositório chave-valor, é o:",
+   "certa": "etcd",
+   "erradas": [
+    "kubelet",
+    "kube-proxy",
+    "kube-scheduler",
+    "container runtime"
+   ],
+   "explicacao": "O etcd é o repositório chave-valor consistente e distribuído onde o Kubernetes mantém toda a configuração e o estado do cluster.",
+   "porques": [
+    "O kubelet é o agente que roda em cada nó e garante que os contêineres dos Pods estejam em execução.",
+    "O kube-proxy mantém regras de rede nos nós para viabilizar os Services.",
+    "O kube-scheduler decide em qual nó cada novo Pod será executado.",
+    "O container runtime (como containerd) executa os contêineres nos nós."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "kubernetes",
+    "etcd",
+    "control plane"
+   ]
+  },
+  {
+   "enunciado": "No Kubernetes, o objeto Deployment é usado para:",
+   "certa": "declarar o estado desejado de Pods e gerenciar rolling updates e rollbacks",
+   "erradas": [
+    "guardar dados confidenciais, como senhas, de forma codificada, para uso pelos Pods",
+    "definir regras de rede que bloqueiam o tráfego entre namespaces",
+    "reservar volumes físicos de armazenamento para todo o cluster",
+    "executar uma única vez uma tarefa e encerrar o Pod em seguida"
+   ],
+   "explicacao": "O Deployment gerencia ReplicaSets e mantém o número desejado de réplicas de Pods, permitindo atualizar a versão gradualmente e voltar à versão anterior (rollback).",
+   "porques": [
+    "Isso descreve o Secret.",
+    "Regras de bloqueio de tráfego são feitas por NetworkPolicy.",
+    "Armazenamento é provisionado por PersistentVolumes e StorageClasses.",
+    "Tarefas que rodam até terminar são representadas por Jobs."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "kubernetes",
+    "deployment"
+   ]
+  },
+  {
+   "enunciado": "Em DevSecOps, a expressão «shift left» refere-se a:",
+   "certa": "antecipar a segurança para as fases iniciais do desenvolvimento",
+   "erradas": [
+    "concentrar os testes de segurança apenas após a implantação em produção",
+    "afastar a equipe de segurança do processo, deixando a responsabilidade só com as operações",
+    "migrar as aplicações de ambientes de nuvem para servidores locais",
+    "reduzir a frequência das entregas para facilitar auditorias anuais"
+   ],
+   "explicacao": "Shift left significa tratar segurança desde o início (design, codificação, build), integrando ao pipeline verificações como SAST, análise de dependências e testes, em vez de deixá-la para o final.",
+   "porques": [
+    "Deixar a segurança para depois da produção é o oposto de deslocar para a esquerda (para o início).",
+    "DevSecOps defende responsabilidade compartilhada, incluindo segurança em todo o ciclo.",
+    "A expressão nada tem a ver com a localização da infraestrutura.",
+    "DevSecOps preserva entregas frequentes, automatizando a segurança, em vez de reduzi-las."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "devsecops",
+    "shift left",
+    "segurança"
+   ]
+  },
+  {
+   "enunciado": "A prática de Infraestrutura como Código (IaC), com ferramentas como Terraform e Ansible, consiste em:",
+   "certa": "descrever e provisionar a infraestrutura por arquivos de definição versionáveis",
+   "erradas": [
+    "configurar manualmente cada servidor por interfaces gráficas, documentando em planilhas",
+    "escrever o código da aplicação diretamente nos servidores de produção, sem repositório",
+    "substituir o controle de versão por cópias de segurança mensais da infraestrutura",
+    "limitar a automação à etapa de compilação, mantendo a infraestrutura configurada à mão"
+   ],
+   "explicacao": "Com IaC, servidores, redes e configurações são definidos em código declarativo ou script, versionados no repositório e aplicados de forma repetível e automática.",
+   "porques": [
+    "Configuração manual é o oposto de IaC e gera divergências entre ambientes.",
+    "IaC trata da infraestrutura e exige repositório; editar código direto em produção é má prática.",
+    "IaC usa controle de versão como base; cópias mensais não o substituem.",
+    "IaC automatiza justamente o provisionamento e a configuração da infraestrutura."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "iac",
+    "terraform",
+    "ansible",
+    "infraestrutura como código"
+   ]
+  },
+  {
+   "enunciado": "Na estratégia de implantação canary, a nova versão da aplicação é:",
+   "certa": "liberada primeiro para uma pequena parcela dos usuários, ampliando-se aos poucos",
+   "erradas": [
+    "liberada para todos os usuários ao mesmo tempo, sem possibilidade de retorno à versão anterior",
+    "mantida em dois ambientes completos, com a troca do tráfego entre eles feita só ao final",
+    "instalada somente em máquinas de desenvolvimento até que a versão antiga seja descontinuada",
+    "implantada primeiro nos dispositivos mais antigos, apenas para testar a compatibilidade"
+   ],
+   "explicacao": "No canary release, uma fração do tráfego ou dos usuários recebe a nova versão; se as métricas estiverem boas, o percentual cresce até a substituição completa. Isso limita o impacto de eventuais falhas.",
+   "porques": [
+    "Liberar para todos de uma vez é um big bang, o oposto do canary.",
+    "Dois ambientes completos com troca de tráfego descreve a estratégia blue/green.",
+    "O canary ocorre em produção, com usuários reais, e não só em máquinas de desenvolvimento.",
+    "O critério do canary é uma parcela do tráfego ou dos usuários, e não a idade dos dispositivos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "canary",
+    "deploy",
+    "implantação"
+   ]
+  }
+ ]
+}

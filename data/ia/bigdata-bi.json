@@ -1,0 +1,212 @@
+{
+ "disciplina": "TI",
+ "assunto": "Big Data e BI",
+ "prefixo": "bigdata",
+ "tags": [
+  "big data",
+  "bi",
+  "data warehouse"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Os três primeiros «Vs» tradicionalmente associados ao Big Data são:",
+   "certa": "volume, velocidade e variedade",
+   "erradas": [
+    "valor, validade e visibilidade",
+    "versão, vigência e verificação",
+    "visualização, virtualização e velocidade de rede",
+    "variância, vetorização e voltagem"
+   ],
+   "explicacao": "O Big Data é descrito pelos 3 Vs: Volume (grande quantidade de dados), Velocidade (rapidez de geração e processamento) e Variedade (diferentes formatos e fontes). Modelos ampliados acrescentam Veracidade e Valor.",
+   "porques": [
+    "Valor é um V acrescentado em modelos ampliados, mas validade e visibilidade não compõem o conjunto.",
+    "Esses termos não integram o modelo dos Vs do Big Data.",
+    "Visualização e virtualização não compõem os 3 Vs.",
+    "Esses termos não pertencem ao modelo dos Vs do Big Data."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "3 vs"
+   ]
+  },
+  {
+   "enunciado": "O ecossistema Apache Hadoop tem como núcleo:",
+   "certa": "o HDFS (armazenamento), o MapReduce (processamento) e o YARN (recursos do cluster)",
+   "erradas": [
+    "um banco de dados relacional transacional, uma linguagem de consulta e um servidor web",
+    "um sistema de arquivos local, um compilador e um gerenciador de e-mail",
+    "um mecanismo de busca na web, um navegador e um protocolo de transferência de hipertexto",
+    "uma planilha eletrônica, um editor de texto e um sistema de backup em fita"
+   ],
+   "explicacao": "O Hadoop distribui o armazenamento (HDFS) e o processamento (MapReduce) por clusters de máquinas comuns, com o YARN gerenciando os recursos do cluster.",
+   "porques": [
+    "O Hadoop não é um banco de dados relacional transacional.",
+    "Os componentes citados não formam o Hadoop.",
+    "Os componentes citados não formam o Hadoop.",
+    "Os componentes citados não formam o Hadoop."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "hadoop",
+    "hdfs",
+    "mapreduce"
+   ]
+  },
+  {
+   "enunciado": "No HDFS (Hadoop Distributed File System), a tolerância a falhas é obtida principalmente por meio de:",
+   "certa": "replicação dos blocos de dados em vários nós do cluster (por padrão, três cópias)",
+   "erradas": [
+    "armazenamento de todos os arquivos em um único servidor com discos de alta qualidade",
+    "compressão de cada arquivo em um único bloco indivisível",
+    "backup manual semanal feito pelo administrador em fitas",
+    "criptografia dos arquivos com uma chave guardada no nó mestre"
+   ],
+   "explicacao": "O HDFS divide os arquivos em blocos grandes e replica cada bloco em diferentes nós (fator de replicação padrão igual a três), de modo que a falha de um nó não causa perda de dados.",
+   "porques": [
+    "O HDFS é distribuído; um único servidor seria ponto único de falha.",
+    "Os arquivos são divididos em blocos distribuídos pelo cluster.",
+    "A replicação é automática, e não depende de backup manual.",
+    "Criptografia protege confidencialidade, e não tolera falhas de nós."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "hdfs",
+    "replicação"
+   ]
+  },
+  {
+   "enunciado": "Em bancos de dados NoSQL, a associação correta entre o tipo de banco e um exemplo é:",
+   "certa": "chave-valor: Redis; documentos: MongoDB; família de colunas: Cassandra; grafos: Neo4j",
+   "erradas": [
+    "chave-valor: Neo4j; documentos: Redis; família de colunas: MongoDB; grafos: Cassandra",
+    "chave-valor: MongoDB; documentos: Cassandra; família de colunas: Neo4j; grafos: Redis",
+    "chave-valor: Cassandra; documentos: Neo4j; família de colunas: Redis; grafos: MongoDB",
+    "todos os quatro são bancos de dados relacionais com suporte a SQL padrão"
+   ],
+   "explicacao": "O Redis armazena pares chave-valor; o MongoDB, documentos (JSON/BSON); o Cassandra, dados em famílias de colunas; e o Neo4j, grafos (nós e relacionamentos).",
+   "porques": [
+    "A associação está trocada: Neo4j é de grafos e Redis é chave-valor.",
+    "A associação está trocada: o MongoDB é de documentos.",
+    "A associação está trocada entre todos os exemplos.",
+    "Esses sistemas são NoSQL, e não relacionais com SQL padrão."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "nosql",
+    "redis",
+    "mongodb"
+   ]
+  },
+  {
+   "enunciado": "O acrônimo BASE, associado a muitos bancos NoSQL, significa:",
+   "certa": "Basically Available, Soft state e Eventually consistent",
+   "erradas": [
+    "Basic Atomic Secure Encrypted (atômico, seguro e criptografado)",
+    "Backup, Archive, Store e Export (cópia, arquivo, armazenamento e exportação)",
+    "Binary, Array, Set e Enumeration (tipos de dados primitivos)",
+    "Block, Access, Session e Execution (fases de execução de uma sessão)"
+   ],
+   "explicacao": "BASE contrasta com ACID: prioriza disponibilidade e escalabilidade, aceitando que o sistema esteja temporariamente inconsistente e se torne consistente com o tempo.",
+   "porques": [
+    "Não é o significado do acrônimo; atomicidade pertence ao ACID.",
+    "Não é o significado do acrônimo.",
+    "Não é o significado do acrônimo.",
+    "Não é o significado do acrônimo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "base",
+    "consistência eventual"
+   ]
+  },
+  {
+   "enunciado": "Em um processo ETL (Extract, Transform, Load), a etapa de transformação é responsável por:",
+   "certa": "limpar, padronizar e integrar os dados antes de carregá-los no DW",
+   "erradas": [
+    "copiar os dados originais sem nenhuma alteração para a área de destino",
+    "apagar definitivamente os dados das fontes depois da extração",
+    "criar os relatórios finais apresentados aos usuários de negócio",
+    "definir as permissões de acesso dos usuários ao sistema transacional"
+   ],
+   "explicacao": "A transformação aplica regras de qualidade e de negócio: remove duplicidades, corrige formatos, converte unidades e integra dados de várias fontes, preparando-os para o carregamento.",
+   "porques": [
+    "Cópia sem alterações é só a extração e o carregamento; a transformação trata os dados.",
+    "O ETL não apaga as fontes; elas continuam sendo usadas pelos sistemas operacionais.",
+    "Os relatórios são produzidos por ferramentas de BI, após o carregamento.",
+    "Permissões de acesso não são o objetivo da transformação."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "etl",
+    "transformação"
+   ]
+  },
+  {
+   "enunciado": "Na modelagem dimensional de um data warehouse, a diferença entre os esquemas estrela e floco de neve é que:",
+   "certa": "a estrela tem dimensões desnormalizadas, e o floco de neve, dimensões normalizadas",
+   "erradas": [
+    "na estrela as dimensões são normalizadas em subtabelas, e no floco de neve não há tabela fato",
+    "na estrela não existem dimensões, apenas tabelas fato",
+    "o floco de neve usa uma única tabela com todos os atributos, e a estrela usa mais de cem tabelas fato",
+    "ambos são idênticos e diferem apenas no nome dado pelos fornecedores"
+   ],
+   "explicacao": "A estrela privilegia a simplicidade e o desempenho das consultas, com dimensões achatadas; o floco de neve normaliza as dimensões em hierarquias de tabelas, economizando espaço e redundância, ao custo de mais junções.",
+   "porques": [
+    "Está invertido, e o floco de neve também tem tabela fato.",
+    "Ambos os esquemas têm tabelas fato e tabelas dimensão.",
+    "Não há a regra descrita; ambos têm tabela(s) fato e dimensões.",
+    "Eles diferem na normalização das dimensões."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "estrela",
+    "floco de neve",
+    "dimensional"
+   ]
+  },
+  {
+   "enunciado": "Segundo a definição clássica de data warehouse, ele é um repositório de dados:",
+   "certa": "orientado a assuntos, integrado, não volátil e variável no tempo, de apoio à tomada de decisão",
+   "erradas": [
+    "orientado a transações, volátil, restrito a um único sistema e voltado ao processamento diário",
+    "orientado a processos, desatualizado, sem integração entre as fontes e apagado a cada consulta",
+    "restrito a dados não estruturados, sem histórico e sem integração",
+    "idêntico ao banco de dados operacional, atualizado e sobrescrito a cada transação"
+   ],
+   "explicacao": "As características clássicas do data warehouse (Inmon) são: orientado a assunto, integrado, não volátil (dados históricos não são alterados) e variável no tempo (mantém histórico).",
+   "porques": [
+    "Descreve um sistema transacional (OLTP), e não um data warehouse.",
+    "Um DW integra fontes e mantém histórico, e não é apagado a cada consulta.",
+    "O DW trabalha tipicamente com dados estruturados integrados e mantém histórico.",
+    "O DW é separado do operacional e preserva histórico, sem sobrescrever a cada transação."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "data warehouse",
+    "inmon"
+   ]
+  },
+  {
+   "enunciado": "Em análises OLAP, a operação drill-down consiste em:",
+   "certa": "navegar de um nível mais agregado para um mais detalhado, como de ano para mês",
+   "erradas": [
+    "navegar de um nível mais detalhado para um mais agregado, como de mês para ano",
+    "excluir da análise todos os dados anteriores ao último exercício",
+    "converter os dados do cubo em tabelas relacionais normalizadas",
+    "duplicar o cubo para permitir a edição simultânea por vários usuários"
+   ],
+   "explicacao": "O drill-down detalha a informação (de ano para trimestre, mês e dia); o roll-up faz o caminho inverso, agregando. Slice e dice selecionam fatias e subcubos.",
+   "porques": [
+    "Descreve o roll-up, a operação inversa.",
+    "Drill-down não exclui dados.",
+    "Não converte o cubo em tabelas relacionais normalizadas.",
+    "Não duplica o cubo para edição simultânea."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "olap",
+    "drill-down"
+   ]
+  }
+ ]
+}

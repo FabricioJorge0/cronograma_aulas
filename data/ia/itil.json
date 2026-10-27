@@ -1,0 +1,205 @@
+{
+ "disciplina": "TI",
+ "assunto": "ITIL",
+ "prefixo": "itil",
+ "tags": [
+  "itil",
+  "itsm",
+  "serviço"
+ ],
+ "questoes": [
+  {
+   "enunciado": "No ITIL 4, o Sistema de Valor de Serviço (SVS) é composto por:",
+   "certa": "princípios orientadores, governança, cadeia de valor, práticas e melhoria contínua",
+   "erradas": [
+    "estratégia, desenho, transição, operação e melhoria contínua do serviço",
+    "planejar, desenvolver, testar, implantar e operar o serviço contratado",
+    "incidentes, problemas, mudanças, liberações e configurações dos serviços",
+    "pessoas, processos, produtos e parceiros, avaliados em ciclos anuais"
+   ],
+   "explicacao": "O SVS descreve como todos os componentes e atividades da organização trabalham juntos para criar valor: princípios orientadores, governança, cadeia de valor de serviço, práticas e melhoria contínua, alimentados por oportunidade e demanda e resultando em valor.",
+   "porques": [
+    "São os estágios do ciclo de vida de serviço do ITIL v3, não os componentes do SVS do ITIL 4.",
+    "São etapas genéricas de um ciclo de desenvolvimento, não componentes do SVS.",
+    "São exemplos de práticas de gerenciamento, e não os componentes do SVS.",
+    "Lembra os «4 Ps» do ITIL v3 (pessoas, processos, produtos e parceiros), que não são os componentes do SVS do ITIL 4."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "svs",
+    "sistema de valor"
+   ]
+  },
+  {
+   "enunciado": "As quatro dimensões do gerenciamento de serviços no ITIL 4 são:",
+   "certa": "organizações e pessoas; informação e tecnologia; parceiros e fornecedores; fluxos de valor e processos",
+   "erradas": [
+    "planejar, construir, executar e monitorar os serviços, em um ciclo contínuo de melhoria",
+    "estratégia, tática e operação dos serviços, com suporte em cada nível de decisão",
+    "clientes, finanças, processos internos e aprendizado e crescimento da organização",
+    "confidencialidade, integridade, disponibilidade e autenticidade das informações do serviço"
+   ],
+   "explicacao": "As quatro dimensões garantem uma abordagem holística: organizações e pessoas; informação e tecnologia; parceiros e fornecedores; fluxos de valor e processos.",
+   "porques": [
+    "São etapas do ciclo PDCA/gestão em geral, não as dimensões do ITIL 4.",
+    "São níveis de decisão organizacionais, não as dimensões do ITIL 4.",
+    "São as perspectivas do Balanced Scorecard.",
+    "São princípios da segurança da informação."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "quatro dimensões"
+   ]
+  },
+  {
+   "enunciado": "O princípio orientador do ITIL 4 «comece onde você está» recomenda:",
+   "certa": "avaliar o que já existe e reaproveitar o que for útil, em vez de recomeçar do zero",
+   "erradas": [
+    "descartar todos os processos atuais antes de iniciar qualquer melhoria",
+    "adotar imediatamente a prática mais recente do mercado, sem avaliar o contexto",
+    "iniciar as melhorias apenas depois de ter um projeto completo e totalmente aprovado",
+    "restringir a análise à tecnologia, ignorando pessoas e processos"
+   ],
+   "explicacao": "Antes de propor mudanças, é preciso observar e medir o estado atual para saber o que pode ser reutilizado, evitando desperdício e perda de conhecimento.",
+   "porques": [
+    "O princípio recomenda aproveitar o que funciona, e não descartar tudo.",
+    "Adotar práticas sem considerar o contexto contraria a ideia de partir da situação real.",
+    "O ITIL 4 incentiva progredir iterativamente com feedback, e não aguardar projetos totalmente definidos.",
+    "O princípio considera o estado atual de forma ampla, não apenas a tecnologia."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "princípios orientadores"
+   ]
+  },
+  {
+   "enunciado": "No ITIL 4, o objetivo da prática de gerenciamento de incidentes é:",
+   "certa": "minimizar o impacto dos incidentes, restaurando o serviço o mais rápido possível",
+   "erradas": [
+    "identificar e eliminar a causa raiz de todos os incidentes, mesmo que o serviço permaneça indisponível",
+    "maximizar o número de mudanças de TI bem-sucedidas, avaliando seus riscos",
+    "registrar e manter atualizadas as informações sobre os itens de configuração",
+    "atender os pedidos padronizados, como a concessão de acessos"
+   ],
+   "explicacao": "Incidente é uma interrupção não planejada ou redução da qualidade de um serviço. A prática busca restaurar o serviço rapidamente, mesmo que com solução de contorno.",
+   "porques": [
+    "Investigar a causa raiz é objetivo do gerenciamento de problemas; o de incidentes prioriza a restauração do serviço.",
+    "Descreve o gerenciamento (habilitação) de mudanças.",
+    "Descreve o gerenciamento de configuração de serviço.",
+    "Descreve a prática de gerenciamento de solicitações de serviço."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "incidente",
+    "gerenciamento de incidentes"
+   ]
+  },
+  {
+   "enunciado": "No ITIL 4, um problema é definido como:",
+   "certa": "a causa, real ou potencial, de um ou mais incidentes",
+   "erradas": [
+    "uma interrupção não planejada de um serviço de TI",
+    "uma solicitação de um usuário para iniciar uma ação de serviço já acordada",
+    "a modificação de qualquer componente que possa afetar os serviços de TI",
+    "um acordo formal entre o provedor e o cliente sobre os níveis de serviço"
+   ],
+   "explicacao": "O gerenciamento de problemas reduz a probabilidade e o impacto de incidentes identificando causas reais e potenciais e gerenciando erros conhecidos e soluções de contorno.",
+   "porques": [
+    "Descreve um incidente.",
+    "Descreve uma solicitação de serviço.",
+    "Descreve uma mudança.",
+    "Descreve um acordo de nível de serviço (SLA)."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "problema",
+    "gerenciamento de problemas"
+   ]
+  },
+  {
+   "enunciado": "O objetivo da prática de habilitação de mudanças (change enablement) do ITIL 4 é:",
+   "certa": "maximizar o número de mudanças bem-sucedidas, avaliando riscos e autorizando-as",
+   "erradas": [
+    "impedir toda e qualquer mudança nos serviços em produção para evitar incidentes",
+    "aprovar todas as mudanças por um único comitê, com o mesmo procedimento para qualquer risco",
+    "restaurar o serviço após uma falha o mais rápido possível, por meio de soluções de contorno",
+    "identificar as causas de incidentes recorrentes e criar um banco de erros conhecidos"
+   ],
+   "explicacao": "A prática equilibra velocidade e controle: mudanças de baixo risco (padrão) seguem fluxos ágeis, enquanto as de maior risco exigem avaliação e autorização adequadas.",
+   "porques": [
+    "O objetivo é permitir mudanças com risco controlado, e não impedi-las.",
+    "O ITIL 4 prevê tipos de mudança (padrão, normal, emergencial) com autorizações proporcionais ao risco.",
+    "Descreve o gerenciamento de incidentes.",
+    "Descreve o gerenciamento de problemas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "mudança",
+    "change enablement"
+   ]
+  },
+  {
+   "enunciado": "No ITIL 4, a função primária do service desk (central de serviços) é:",
+   "certa": "ser o ponto de contato que captura incidentes e solicitações dos usuários",
+   "erradas": [
+    "desenvolver, testar e implantar o código das aplicações do cliente",
+    "aprovar o orçamento anual de TI e definir a estratégia da organização",
+    "administrar exclusivamente os servidores e a rede do data center",
+    "auditar a conformidade legal dos contratos com todos os fornecedores"
+   ],
+   "explicacao": "O service desk é a interface entre o provedor e os usuários: registra e trata incidentes e solicitações, comunica status e direciona o atendimento a outras equipes.",
+   "porques": [
+    "O desenvolvimento de código não é função do service desk.",
+    "Orçamento e estratégia são decisões de governança.",
+    "A administração de servidores é de outras equipes de operação.",
+    "Auditorias de contratos não são a função primária do service desk."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "service desk"
+   ]
+  },
+  {
+   "enunciado": "Na cadeia de valor de serviço do ITIL 4, a atividade que visa assegurar o entendimento das necessidades das partes interessadas, com transparência e bom relacionamento, é:",
+   "certa": "engajar",
+   "erradas": [
+    "planejar",
+    "obter/construir",
+    "entregar e suportar",
+    "melhorar"
+   ],
+   "explicacao": "As seis atividades da cadeia de valor são: planejar, melhorar, engajar, projetar e fazer a transição, obter/construir e entregar e suportar. Engajar trata do entendimento das necessidades e do relacionamento com as partes interessadas.",
+   "porques": [
+    "Planejar garante entendimento compartilhado da visão, do status e da direção de melhoria.",
+    "Obter/construir garante que os componentes do serviço estejam disponíveis quando e onde necessários.",
+    "Entregar e suportar garante que os serviços sejam entregues e suportados conforme as especificações acordadas.",
+    "Melhorar garante a melhoria contínua de produtos, serviços e práticas."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "cadeia de valor"
+   ]
+  },
+  {
+   "enunciado": "Um usuário solicita a redefinição de sua senha de acesso, um pedido padronizado e previamente acordado. No ITIL 4, esse pedido deve ser tratado como:",
+   "certa": "uma solicitação de serviço",
+   "erradas": [
+    "um incidente crítico",
+    "um problema conhecido",
+    "uma mudança emergencial",
+    "um evento de monitoramento"
+   ],
+   "explicacao": "Solicitação de serviço é o pedido de um usuário para iniciar uma ação de serviço normal e previamente acordada, como redefinir uma senha ou instalar um software padrão.",
+   "porques": [
+    "Não há interrupção ou degradação do serviço; o usuário apenas pede uma ação padronizada.",
+    "Problema é a causa de incidentes, não um pedido de ação padrão.",
+    "Mudança emergencial é modificação urgente em um componente do serviço; não é o caso.",
+    "Eventos de monitoramento são alterações de estado detectadas, e não pedidos de usuários."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "solicitação de serviço"
+   ]
+  }
+ ]
+}

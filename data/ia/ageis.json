@@ -1,0 +1,276 @@
+{
+ "disciplina": "TI",
+ "assunto": "Metodologias Ágeis",
+ "prefixo": "ageis",
+ "tags": [
+  "ágil",
+  "scrum",
+  "xp",
+  "kanban"
+ ],
+ "questoes": [
+  {
+   "enunciado": "No Scrum, a pessoa responsável por maximizar o valor do produto resultante do trabalho do time e por gerenciar efetivamente o Product Backlog é o:",
+   "certa": "Product Owner",
+   "erradas": [
+    "Scrum Master",
+    "Gerente de Projeto tradicional",
+    "Desenvolvedor (Developer) mais experiente do time",
+    "Stakeholder principal indicado pela diretoria"
+   ],
+   "explicacao": "O Product Owner é responsável por maximizar o valor do produto e pela gestão efetiva do Product Backlog (definir, ordenar e comunicar os itens).",
+   "porques": [
+    "O Scrum Master cuida de estabelecer o Scrum e de ajudar o time e a organização a compreendê-lo e aplicá-lo.",
+    "O Scrum não prevê o papel de gerente de projeto tradicional.",
+    "Os Developers criam o incremento; não respondem pela gestão do backlog.",
+    "Stakeholders influenciam, mas não são o papel responsável pelo backlog."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "scrum",
+    "product owner"
+   ]
+  },
+  {
+   "enunciado": "No Scrum, o Scrum Master é responsável por:",
+   "certa": "promover e apoiar o Scrum, ajudando todos a entenderem sua teoria e prática",
+   "erradas": [
+    "definir a ordem dos itens do Product Backlog e aceitar ou rejeitar o incremento",
+    "atribuir tarefas individuais aos desenvolvedores e cobrar seus prazos",
+    "aprovar tecnicamente todas as decisões de arquitetura do produto",
+    "representar os clientes nas reuniões e decidir o orçamento do projeto"
+   ],
+   "explicacao": "O Scrum Master é um líder-servidor do time: estabelece o Scrum conforme o Guia, remove impedimentos e ajuda a organização a adotá-lo. Não gerencia o time no sentido tradicional.",
+   "porques": [
+    "Ordenar o backlog é responsabilidade do Product Owner.",
+    "No Scrum o time se autogerencia; o Scrum Master não distribui tarefas nem cobra prazos individualmente.",
+    "Decisões técnicas pertencem aos Developers, que se autogerenciam.",
+    "A representação do cliente e as decisões de valor cabem ao Product Owner."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "scrum",
+    "scrum master"
+   ]
+  },
+  {
+   "enunciado": "A Daily Scrum é um evento do Scrum que tem como propósito:",
+   "certa": "inspecionar o progresso rumo ao Sprint Goal e adaptar o Sprint Backlog, em 15 minutos",
+   "erradas": [
+    "apresentar o incremento aos stakeholders e coletar feedback para o Product Backlog",
+    "planejar melhorias no processo e nos relacionamentos do time para a próxima Sprint",
+    "estimar e ordenar todos os itens do Product Backlog para os próximos três meses",
+    "relatar ao Scrum Master, individualmente, o que cada pessoa fez no dia anterior"
+   ],
+   "explicacao": "A Daily Scrum é um evento de 15 minutos para os Developers: serve para inspecionar o progresso em direção ao Sprint Goal e adaptar o Sprint Backlog, melhorando a comunicação e identificando impedimentos.",
+   "porques": [
+    "Descreve a Sprint Review.",
+    "Descreve a Sprint Retrospective.",
+    "A Daily não estima nem ordena todo o backlog; trata da Sprint em curso.",
+    "A Daily não é reunião de status para o Scrum Master; é um evento dos Developers para se coordenarem."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "scrum",
+    "daily scrum"
+   ]
+  },
+  {
+   "enunciado": "Segundo o Guia do Scrum, uma Sprint:",
+   "certa": "tem duração fixa de um mês ou menos e é o contêiner dos demais eventos do Scrum",
+   "erradas": [
+    "pode ter a duração alterada a qualquer momento pelo Scrum Master, conforme o volume de trabalho",
+    "dura obrigatoriamente quatro semanas, sem possibilidade de ser menor",
+    "termina somente quando todos os itens do Product Backlog estiverem concluídos",
+    "é cancelada automaticamente se o Sprint Backlog for alterado durante sua execução"
+   ],
+   "explicacao": "A Sprint tem duração fixa de, no máximo, um mês, para manter a previsibilidade, e contém todo o trabalho necessário para atingir o Sprint Goal, incluindo os demais eventos.",
+   "porques": [
+    "A duração é fixa durante a Sprint; o Scrum Master não a altera livremente.",
+    "A regra é um mês ou menos; times podem usar Sprints de uma ou duas semanas.",
+    "O Product Backlog não precisa ser concluído; a Sprint entrega um incremento.",
+    "O Sprint Backlog pode ser renegociado com o Product Owner; só o Product Owner pode cancelar a Sprint."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "scrum",
+    "sprint"
+   ]
+  },
+  {
+   "enunciado": "A Sprint Retrospective tem como propósito:",
+   "certa": "planejar maneiras de aumentar a qualidade e a efetividade do time",
+   "erradas": [
+    "inspecionar o resultado da Sprint com os stakeholders e adaptar o Product Backlog",
+    "definir o que poderá ser entregue na Sprint e como o trabalho será realizado",
+    "avaliar individualmente o desempenho de cada desenvolvedor para fins de promoção",
+    "validar formalmente o cumprimento do contrato com o cliente"
+   ],
+   "explicacao": "A Retrospectiva é o momento de o time inspecionar como a Sprint transcorreu (pessoas, interações, processos, ferramentas e a Definição de Pronto) e identificar melhorias.",
+   "porques": [
+    "Descreve a Sprint Review.",
+    "Descreve a Sprint Planning.",
+    "A retrospectiva não é avaliação individual de desempenho.",
+    "Validação contratual não é objetivo da retrospectiva."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "scrum",
+    "retrospectiva"
+   ]
+  },
+  {
+   "enunciado": "No Scrum, a Definição de Pronto (Definition of Done) é:",
+   "certa": "uma descrição formal do estado do incremento que atende às medidas de qualidade exigidas",
+   "erradas": [
+    "uma lista de funcionalidades que o cliente deseja receber ao final do projeto",
+    "o objetivo único da Sprint, definido pelo Product Owner antes de seu início",
+    "o cronograma detalhado das tarefas de cada desenvolvedor durante a Sprint",
+    "o conjunto de riscos que podem impedir a entrega do produto ao cliente"
+   ],
+   "explicacao": "A Definição de Pronto cria transparência, pois todos compartilham o mesmo entendimento do que significa um item estar concluído (por exemplo, testado, revisado e documentado).",
+   "porques": [
+    "Essa lista corresponde ao Product Backlog.",
+    "O objetivo da Sprint é o Sprint Goal, e não a Definição de Pronto.",
+    "O Scrum não prevê cronograma detalhado por pessoa; o time se autogerencia.",
+    "Riscos não compõem a Definição de Pronto."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "scrum",
+    "definition of done"
+   ]
+  },
+  {
+   "enunciado": "A teoria empírica do Scrum se apoia em três pilares. São eles:",
+   "certa": "transparência, inspeção e adaptação",
+   "erradas": [
+    "planejamento, controle e documentação",
+    "comando, hierarquia e padronização",
+    "estimativa, contratação e auditoria",
+    "análise, projeto e implementação"
+   ],
+   "explicacao": "O Scrum se baseia no empirismo: o conhecimento vem da experiência, e as decisões são tomadas com base no que se observa. Os pilares são transparência, inspeção e adaptação.",
+   "porques": [
+    "São características de abordagens preditivas; não são os pilares do Scrum.",
+    "Hierarquia e padronização contrariam a autogestão do Scrum.",
+    "Não compõem os pilares empíricos do framework.",
+    "São fases de um processo sequencial, não pilares do Scrum."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "scrum",
+    "empirismo"
+   ]
+  },
+  {
+   "enunciado": "Na Programação Extrema (XP), a prática do desenvolvimento orientado a testes (TDD) consiste em:",
+   "certa": "escrever o teste automatizado antes do código que o fará passar, e depois refatorar",
+   "erradas": [
+    "escrever todos os testes manualmente após a conclusão do projeto",
+    "deixar os testes a cargo exclusivo de uma equipe independente, ao final de cada versão",
+    "dispensar os testes unitários quando o código for revisado em pares",
+    "executar os testes apenas na véspera da entrega ao cliente"
+   ],
+   "explicacao": "No TDD, o ciclo é: escrever um teste que falha, implementar o código mínimo para passar e refatorar. Isso guia o projeto e garante cobertura de testes.",
+   "porques": [
+    "O TDD escreve testes antes do código, e não depois do projeto.",
+    "No XP, os próprios desenvolvedores escrevem os testes continuamente.",
+    "Revisão em pares não substitui os testes unitários.",
+    "Testes rodam continuamente, não apenas no fim."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "xp",
+    "tdd"
+   ]
+  },
+  {
+   "enunciado": "Em XP, a refatoração é a prática de:",
+   "certa": "melhorar a estrutura interna do código sem mudar seu comportamento",
+   "erradas": [
+    "acrescentar novas funcionalidades ao sistema sem escrever testes",
+    "reescrever todo o sistema do zero a cada nova iteração",
+    "documentar o código em manuais extensos antes de implementá-lo",
+    "alterar o comportamento do sistema conforme novos pedidos do cliente"
+   ],
+   "explicacao": "Refatorar é reestruturar o código (eliminar duplicações, melhorar nomes e design) preservando o comportamento observável, apoiado por testes automatizados.",
+   "porques": [
+    "Acrescentar funcionalidade muda o comportamento; refatorar não.",
+    "Refatoração é feita em pequenos passos, não pela reescrita total do sistema.",
+    "O XP valoriza código simples e software funcionando mais que documentação extensa.",
+    "Mudar o comportamento atende a requisitos; refatoração mantém o comportamento."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "xp",
+    "refatoração"
+   ]
+  },
+  {
+   "enunciado": "No Kanban, a limitação do trabalho em progresso (WIP) tem como objetivo principal:",
+   "certa": "evitar sobrecarga e expor gargalos, favorecendo o fluxo contínuo",
+   "erradas": [
+    "aumentar a quantidade de tarefas iniciadas simultaneamente por pessoa",
+    "fixar em duas semanas a duração das iterações de desenvolvimento",
+    "atribuir a cada membro do time um papel fixo e permanente",
+    "eliminar a necessidade de acompanhar o tempo de ciclo das tarefas"
+   ],
+   "explicacao": "Limitar o WIP reduz o multitarefa, expõe gargalos e melhora o tempo de ciclo, pois o time só puxa novo trabalho quando há capacidade.",
+   "porques": [
+    "O limite de WIP reduz, e não aumenta, o número de tarefas simultâneas.",
+    "O Kanban não prescreve iterações de duração fixa.",
+    "O Kanban não define papéis obrigatórios.",
+    "As métricas de fluxo, como tempo de ciclo, continuam sendo acompanhadas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "kanban",
+    "wip"
+   ]
+  },
+  {
+   "enunciado": "Sobre as diferenças entre Scrum e Kanban, é correto afirmar que:",
+   "certa": "o Scrum trabalha em Sprints fixas, e o Kanban é baseado em fluxo contínuo, sem iterações",
+   "erradas": [
+    "o Kanban exige Sprints de duas semanas, e o Scrum trabalha em fluxo contínuo",
+    "ambos exigem os mesmos papéis: Product Owner, Scrum Master e Developers",
+    "o Scrum proíbe qualquer visualização do trabalho, e o Kanban a torna obrigatória",
+    "o Kanban só pode ser usado em projetos de hardware, e o Scrum só em software"
+   ],
+   "explicacao": "O Scrum é um framework com papéis, eventos e artefatos definidos, organizado em Sprints; o Kanban é um método de gestão de fluxo baseado em visualização, limite de WIP e melhoria contínua, sem prescrever iterações ou papéis.",
+   "porques": [
+    "Está invertido: o Scrum usa Sprints, e o Kanban não.",
+    "Os papéis do Scrum não são exigidos pelo Kanban.",
+    "O Scrum também visualiza o trabalho (por exemplo, quadro da Sprint); a afirmação é falsa.",
+    "Ambos são aplicados em diversos contextos; nenhum se restringe a hardware ou software."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "scrum",
+    "kanban"
+   ]
+  },
+  {
+   "enunciado": "Segundo o Manifesto Ágil, os valores devem ser entendidos de modo que, embora haja valor nos itens à direita, valorizam-se mais:",
+   "certa": "indivíduos e interações, software funcionando, colaboração com o cliente e respostas a mudanças",
+   "erradas": [
+    "processos e ferramentas, documentação abrangente, negociação de contratos e seguir um plano",
+    "hierarquia e controle, relatórios detalhados, contratos fechados e escopo imutável",
+    "padronização e auditoria, especificações completas, metas anuais e orçamento fixo",
+    "cargos e títulos, cronogramas rígidos, aprovação formal e planejamento de longo prazo"
+   ],
+   "explicacao": "O Manifesto Ágil valoriza indivíduos e interações mais que processos e ferramentas, software em funcionamento mais que documentação abrangente, colaboração com o cliente mais que negociação de contratos, e responder a mudanças mais que seguir um plano.",
+   "porques": [
+    "São justamente os itens que o Manifesto considera de menor ênfase (à direita).",
+    "Não correspondem aos valores do Manifesto Ágil.",
+    "Não correspondem aos valores do Manifesto Ágil.",
+    "Não correspondem aos valores do Manifesto Ágil."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "manifesto ágil"
+   ]
+  }
+ ]
+}

@@ -73,16 +73,27 @@ Ele baixa os dados do Hugging Face e reescreve `data/questoes.json`. Para usar a
 1. Copie `js/questoes/adapters/enem.js` para `js/questoes/adapters/minha-fonte.js` e ajuste `normalizar()` para devolver o formato único (`id, enunciado, alternativas, gabarito, comentario, tipo, banca, ano, orgao, cargo, disciplina, assunto, tags, dificuldade, fonte, urlOriginal, geradaPorIA`).
 2. Registre a fonte em `scripts/importar-questoes.js` e rode o script. A interface não muda.
 
-### Adicionar questões à mão
-Escreva em `data/questoes-ia.json` (troque `versao` a cada edição, para os aparelhos atualizarem o cache):
+### Questões do edital (escritas por IA, com conferência)
+Ficam em `data/ia/`, **um arquivo por tema** (`devops.json`, `lgpd.json`…), num formato enxuto: você escreve só a alternativa certa, as 4 erradas e o porquê de cada uma. O script monta o resto:
+```
+node scripts/montar-questoes-ia.js
+node scripts/gerar-mapa-temas.js      # atualiza os botões do cronograma
+```
+- **Valida** (5 alternativas diferentes, 4 "porques", sem "todas as anteriores"), **sorteia as letras** de forma sempre igual para a mesma questão e **monta o comentário** de cada alternativa. Também mostra se a certa está ficando sempre a mais longa ou sempre na mesma letra, vício que deixaria o treino enganoso.
+- Formato de cada tema: `{ "disciplina": "TI", "assunto": "LGPD", "prefixo": "lgpd", "tags": [...], "questoes": [ { "enunciado", "certa", "erradas": [4], "explicacao", "porques": [4], "dificuldade" } ] }`. O `assunto` deve ser o mesmo nome usado em `data/mapa-temas.json` para o botão da aula achar as questões.
+- **Acrescente sempre no fim** do arquivo e não reordene: o id (`ia-lgpd-003`) guarda o seu histórico.
+- Todas ganham o selo "Gerada por IA: confira com o material oficial". Use ⚑ para marcar as que parecerem erradas.
+- `node scripts/montar-questoes-ia.js --cego prova.json` exporta as questões **sem gabarito**, para alguém (ou outra IA) responder às cegas e você comparar.
+
+### Adicionar questões à mão (formato completo)
+Se preferir, escreva direto em `data/questoes-ia.json` (troque `versao` a cada edição). O script acima sobrescreve esse arquivo, então use um ou outro caminho:
 ```json
 { "versao": "2", "questoes": [ {
-  "id": "ia-lgpd-001", "enunciado": "Segundo a LGPD, ...",
+  "id": "manual-lgpd-001", "enunciado": "Segundo a LGPD, ...",
   "alternativas": [ {"letra":"A","texto":"..."}, {"letra":"B","texto":"..."} ],
   "gabarito": "B", "comentario": "Por que B está certa...",
-  "disciplina": "TI", "assunto": "LGPD", "geradaPorIA": true } ] }
+  "disciplina": "TI", "assunto": "LGPD", "geradaPorIA": false } ] }
 ```
-Questões com `"geradaPorIA": true` ganham o selo "Gerada por IA: confira com o material oficial".
 
 ### Botões nas aulas do cronograma
 - **📝 Praticar questões (N):** abre a aba Questões já filtrada pelo tema da aula, com uma faixa "Tema da aula". O número é quantas questões existem.

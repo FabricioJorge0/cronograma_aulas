@@ -1,0 +1,213 @@
+{
+ "disciplina": "TI",
+ "assunto": "Arquitetura de Software",
+ "prefixo": "arq",
+ "tags": [
+  "arquitetura",
+  "microsserviços",
+  "soa",
+  "soap",
+  "rest"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Uma arquitetura monolítica caracteriza-se por:",
+   "certa": "ser uma unidade única de implantação, com módulos no mesmo processo e na mesma base de código",
+   "erradas": [
+    "ser composta por serviços independentes, cada um com seu próprio ciclo de implantação",
+    "executar cada função sob demanda em um provedor de nuvem, sem servidores gerenciados pelo desenvolvedor",
+    "exigir que todos os módulos se comuniquem exclusivamente por filas de mensagens",
+    "dividir o sistema apenas entre as camadas de visão, controle e modelo"
+   ],
+   "explicacao": "No monólito, a aplicação é empacotada e implantada como um todo, e seus módulos rodam no mesmo processo. É simples de desenvolver e implantar no início, mas dificulta a escalabilidade e a evolução independentes das partes.",
+   "porques": [
+    "Descreve a arquitetura de microsserviços.",
+    "Descreve o modelo serverless (funções como serviço).",
+    "A comunicação entre módulos de um monólito ocorre por chamadas internas, não obrigatoriamente por filas.",
+    "MVC é um padrão de organização de código e não define, por si só, o monólito."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "monolito"
+   ]
+  },
+  {
+   "enunciado": "Na arquitetura de microsserviços, a aplicação é construída como:",
+   "certa": "serviços pequenos e autônomos, implantáveis e escaláveis de forma independente",
+   "erradas": [
+    "um único processo com todos os módulos compartilhando o mesmo banco de dados e o mesmo ciclo de release",
+    "camadas que só podem ser implantadas em conjunto, em um mesmo servidor de aplicação",
+    "uma versão simplificada do SOA, que dispensa contratos de comunicação entre os serviços",
+    "um programa único que delega todo o processamento a um servidor central de mensagens"
+   ],
+   "explicacao": "Microsserviços favorecem autonomia das equipes, implantação independente, escalabilidade seletiva e liberdade tecnológica, em troca de maior complexidade distribuída.",
+   "porques": [
+    "Descreve um monólito.",
+    "Camadas implantadas juntas caracterizam uma aplicação monolítica em camadas.",
+    "Microsserviços exigem contratos (APIs) bem definidos entre os serviços.",
+    "A arquitetura não se baseia em um servidor central que concentra todo o processamento."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "microsserviços"
+   ]
+  },
+  {
+   "enunciado": "Um desafio típico da adoção de microsserviços, em comparação a um monólito, é:",
+   "certa": "a complexidade operacional maior, com latência, consistência eventual e observabilidade",
+   "erradas": [
+    "a impossibilidade de usar tecnologias diferentes em serviços distintos",
+    "a necessidade de reimplantar a aplicação inteira a cada pequena alteração",
+    "o acoplamento forte entre todos os módulos por compartilharem a memória do mesmo processo",
+    "a impossibilidade de escalar apenas as partes do sistema que têm maior demanda"
+   ],
+   "explicacao": "Ao distribuir o sistema em muitos serviços, surgem desafios de rede, monitoramento, tracing, versionamento de APIs e gerenciamento de dados distribuídos, que exigem automação e maturidade operacional.",
+   "porques": [
+    "Microsserviços permitem tecnologias diferentes por serviço; essa é uma vantagem.",
+    "A implantação independente é um benefício dos microsserviços; reimplantar tudo é característica do monólito.",
+    "Esse acoplamento é típico do monólito; microsserviços rodam em processos separados.",
+    "A escalabilidade seletiva é uma vantagem dos microsserviços."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "microsserviços",
+    "monolito"
+   ]
+  },
+  {
+   "enunciado": "A arquitetura orientada a serviços (SOA) caracteriza-se por:",
+   "certa": "expor funcionalidades como serviços reutilizáveis, fracamente acoplados e com contratos definidos",
+   "erradas": [
+    "exigir que todos os serviços sejam escritos na mesma linguagem e executem no mesmo servidor",
+    "permitir que cada aplicação acesse diretamente o banco de dados das demais",
+    "proibir a comunicação entre sistemas pela rede, restringindo-a a chamadas locais",
+    "definir um conjunto de padrões de criação de objetos em linguagens orientadas a objetos"
+   ],
+   "explicacao": "Na SOA, serviços independentes de plataforma expõem funções de negócio por interfaces padronizadas (como SOAP/WSDL ou REST), possibilitando reuso e integração entre sistemas heterogêneos.",
+   "porques": [
+    "A SOA busca interoperabilidade entre plataformas e linguagens diferentes.",
+    "O acesso direto ao banco de outras aplicações gera acoplamento; na SOA, a integração ocorre pelos serviços.",
+    "A SOA é voltada à comunicação entre sistemas em rede.",
+    "Padrões de criação de objetos são padrões de projeto, não SOA."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "soa",
+    "serviços"
+   ]
+  },
+  {
+   "enunciado": "Sobre o protocolo SOAP, é correto afirmar que ele:",
+   "certa": "troca mensagens em XML, em um envelope, e tem contrato normalmente descrito em WSDL",
+   "erradas": [
+    "é um estilo arquitetural que utiliza exclusivamente JSON e os verbos HTTP, sem contrato formal",
+    "é um protocolo de transferência de arquivos criptografado, alternativa ao FTP",
+    "é uma linguagem de consulta a bancos de dados relacionais",
+    "é um formato binário proprietário, utilizado apenas em redes locais"
+   ],
+   "explicacao": "O SOAP define um envelope XML (cabeçalho e corpo) para troca de mensagens entre serviços web, geralmente sobre HTTP, e o WSDL descreve as operações e mensagens do serviço.",
+   "porques": [
+    "Descreve o estilo REST, não o SOAP.",
+    "O SOAP não é protocolo de transferência de arquivos.",
+    "A linguagem de consulta a bancos relacionais é o SQL.",
+    "O SOAP é baseado em XML (texto), padronizado e utilizável na internet."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "soap",
+    "wsdl",
+    "xml"
+   ]
+  },
+  {
+   "enunciado": "Na arquitetura REST, a restrição de ausência de estado (stateless) significa que:",
+   "certa": "cada requisição deve ser autocontida, e o servidor não guarda estado de sessão do cliente",
+   "erradas": [
+    "o servidor deve guardar o estado da sessão de cada cliente entre as requisições",
+    "as requisições só podem ser feitas por meio de conexões persistentes dedicadas a cada cliente",
+    "os recursos devem ser acessados por operações nomeadas livremente, sem uso de URIs",
+    "as respostas do servidor nunca podem ser armazenadas em cache"
+   ],
+   "explicacao": "No REST, a comunicação é sem estado no servidor: cada requisição é autocontida (por exemplo, trazendo o token de autenticação). Isso facilita a escalabilidade horizontal, pois qualquer instância pode atender qualquer requisição.",
+   "porques": [
+    "Está invertido: o servidor não guarda estado de sessão do cliente.",
+    "O REST não exige conexões persistentes dedicadas a cada cliente.",
+    "No REST, os recursos são identificados por URIs.",
+    "O REST permite (e incentiva) o cache de respostas quando marcadas como cacheáveis."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "rest",
+    "stateless"
+   ]
+  },
+  {
+   "enunciado": "Em uma API REST sobre HTTP, a idempotência de uma operação significa que:",
+   "certa": "repetir a requisição mantém o mesmo efeito no recurso que enviá-la uma vez (ex.: PUT)",
+   "erradas": [
+    "a requisição é criptografada de ponta a ponta antes de ser enviada ao servidor",
+    "o método POST sempre produz o mesmo resultado, por definição, ao ser repetido",
+    "a requisição altera o estado do recurso a cada nova chamada, como o método GET",
+    "a resposta do servidor é sempre armazenada em cache pelo cliente"
+   ],
+   "explicacao": "Métodos como GET, PUT e DELETE são idempotentes: chamadas repetidas deixam o recurso no mesmo estado. O POST, em geral, não é idempotente (repetir pode criar vários recursos).",
+   "porques": [
+    "Idempotência não tem relação com criptografia.",
+    "O POST não é idempotente por definição: repeti-lo pode criar recursos duplicados.",
+    "O GET é seguro e não deve alterar o estado do recurso.",
+    "Idempotência não implica cache de resposta."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "rest",
+    "http",
+    "idempotência"
+   ]
+  },
+  {
+   "enunciado": "Em uma arquitetura de microsserviços, o API Gateway tem como função:",
+   "certa": "ser ponto único de entrada, roteando requisições e centralizando a autenticação",
+   "erradas": [
+    "armazenar o estado de todas as sessões de usuário, substituindo o banco de dados dos serviços",
+    "compilar o código-fonte de cada serviço antes de sua implantação",
+    "substituir os contratos de API entre os serviços internos por acesso direto ao banco",
+    "executar a lógica de negócio de todos os serviços em um único processo"
+   ],
+   "explicacao": "O API Gateway esconde a topologia interna dos serviços, agrega e roteia chamadas e centraliza preocupações transversais, como segurança, cache e controle de tráfego.",
+   "porques": [
+    "O gateway não é repositório de estado de sessão dos serviços.",
+    "A compilação ocorre no pipeline de build, não no gateway.",
+    "O gateway não substitui contratos de API nem leva ao acesso direto ao banco.",
+    "Executar toda a lógica em um processo seria característica de um monólito."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "api gateway",
+    "microsserviços"
+   ]
+  },
+  {
+   "enunciado": "Em serviços web, o WSDL (Web Services Description Language) é utilizado para:",
+   "certa": "descrever, em XML, as operações, as mensagens e o endereço de um serviço",
+   "erradas": [
+    "criptografar as mensagens trocadas entre o cliente e o servidor",
+    "armazenar os dados persistentes das aplicações em formato relacional",
+    "definir o estilo visual das páginas exibidas ao usuário",
+    "compactar as respostas do servidor para reduzir o tráfego de rede"
+   ],
+   "explicacao": "O WSDL é a descrição formal e legível por máquina do contrato de um serviço web (geralmente SOAP): quais operações existem, quais mensagens recebem e devolvem e onde o serviço está disponível.",
+   "porques": [
+    "A segurança de mensagens usa outros padrões, como WS-Security e TLS.",
+    "O WSDL descreve serviços, não armazena dados.",
+    "O estilo visual é papel do CSS.",
+    "O WSDL não compacta respostas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "wsdl",
+    "soap",
+    "serviços web"
+   ]
+  }
+ ]
+}
