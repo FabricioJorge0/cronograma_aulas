@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Cronograma SEMA-MT</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-linha">
+      <div>
+        <h1>Cronograma SEMA-MT</h1>
+        <p class="cargo">Analista em Tecnologia da Informação</p>
+      </div>
+      <div class="contagem" id="contagem" aria-live="polite"></div>
+    </div>
+
+    <div class="geral">
+      <div class="barra"><div class="barra-fill" id="geral-fill"></div></div>
+      <p class="geral-txt" id="geral-txt"></p>
+    </div>
+
+    <div class="acoes">
+      <button id="btn-imprimir" type="button">🖨️ Imprimir</button>
+      <button id="btn-exportar" type="button">⬇️ Exportar</button>
+      <button id="btn-importar" type="button">⬆️ Importar</button>
+      <button id="btn-reset" type="button" class="perigo">Resetar</button>
+      <input type="file" id="arquivo" accept="application/json,.json" hidden>
+    </div>
+
+    <div class="filtros">
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+      <div class="filtros-linha">
+        <select id="sel-sub" aria-label="Filtrar por subárea"></select>
+        <label class="pend"><input type="checkbox" id="chk-pend"> Mostrar só pendentes</label>
+      </div>
+    </div>
+  </header>
+
+  <nav class="abas" id="abas" aria-label="Meses"></nav>
+  <main id="conteudo"></main>
+  <p class="rodape">Progresso salvo neste navegador. Use Exportar para guardar uma cópia.</p>
+
+  <!-- Cópia do JSON para funcionar ao abrir com duplo clique (file://). Ver README. -->
+  <script src="data/cronograma.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
