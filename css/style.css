@@ -143,6 +143,17 @@ main { max-width: 760px; margin: 0 auto; padding: .75rem 1rem; }
 .meta { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; margin-top: .25rem; font-size: .8rem; color: var(--suave); }
 .obs { font-size: .8rem; color: var(--suave); font-style: italic; margin-top: .2rem; }
 
+/* Ícones de link por aula: Gran Cursos e YouTube */
+.links { display: flex; gap: .35rem; flex: none; margin-left: auto; }
+.lk {
+  width: 2.2rem; height: 2.2rem; border-radius: 10px; display: grid; place-items: center;
+  border: 1px solid var(--borda); background: var(--bg); text-decoration: none;
+}
+.lk svg { width: 1.3rem; height: 1.3rem; }
+.lk:hover, .lk:focus-visible { border-color: var(--destaque); outline: none; }
+.lk-gran { color: var(--destaque); }
+.lk-yt { color: #e62117; }
+
 /* ===== Selos de categoria ===== */
 .selo { border-radius: 999px; padding: .05rem .55rem; font-size: .75rem; font-weight: 600; white-space: nowrap; }
 .selo.ti { background: var(--ti-bg); color: var(--ti-fg); }

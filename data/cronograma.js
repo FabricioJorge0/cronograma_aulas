@@ -25,7 +25,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Segurança",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/aYgqd8nud9o%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/aYgqd8nud9o%3D",
+         "youtube": "https://www.youtube.com/watch?v=e18wdmal8W0"
         }
        ]
       },
@@ -39,7 +40,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Sistemas Operacionais",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/QARgIMASmiA%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/QARgIMASmiA%3D",
+         "youtube": "https://www.youtube.com/watch?v=C6qMnRDKOBc"
         }
        ]
       },
@@ -53,7 +55,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/l4tQ9VwMu4w%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/l4tQ9VwMu4w%3D",
+         "youtube": "https://www.youtube.com/watch?v=ZHROkmmDp_Q"
         }
        ]
       },
@@ -87,7 +90,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Segurança",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/J09ZtzqRBu8%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/J09ZtzqRBu8%3D",
+         "youtube": "https://www.youtube.com/watch?v=lg56iIs-OEc"
         }
        ]
       },
@@ -101,7 +105,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "DevOps",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/YdFFk4EctI4%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/YdFFk4EctI4%3D",
+         "youtube": "https://www.youtube.com/watch?v=PnZmFnOrTv8"
         }
        ]
       },
@@ -115,7 +120,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "Legislação",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/MFATS2m4RaM%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/MFATS2m4RaM%3D",
+         "youtube": "https://www.youtube.com/watch?v=eUfMCt87ybQ"
         }
        ]
       },
@@ -149,7 +155,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "DevOps",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/ZKG6s2Q28R4%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/ZKG6s2Q28R4%3D",
+         "youtube": "https://www.youtube.com/watch?v=XO-bAWsH_98"
         }
        ]
       },
@@ -163,7 +170,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "DevOps",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/R4WrTzLpMVY%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/R4WrTzLpMVY%3D",
+         "youtube": "https://www.youtube.com/watch?v=AK6QiLJz_1U"
         }
        ]
       },
@@ -177,7 +185,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 30,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/XxiHDndNjIM%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/XxiHDndNjIM%3D",
+         "youtube": "https://www.youtube.com/watch?v=jhSR8U7XFG8"
         }
        ]
       },
@@ -211,7 +220,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "Ética e Filosofia",
          "duracaoMin": 32,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/HmvhbH5WC8g%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/HmvhbH5WC8g%3D",
+         "youtube": "https://www.youtube.com/watch?v=PNQ9lGIXjyg"
         }
        ]
       },
@@ -225,7 +235,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "DevOps",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/PC7BCfLAetM%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/PC7BCfLAetM%3D",
+         "youtube": "https://www.youtube.com/watch?v=_CgQJYEN0Y8"
         }
        ]
       },
@@ -239,7 +250,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/1enBm5IUvu0%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/1enBm5IUvu0%3D",
+         "youtube": "https://www.youtube.com/watch?v=jhSR8U7XFG8"
         }
        ]
       },
@@ -274,7 +286,8 @@ window.CRONOGRAMA = {
          "subarea": "",
          "duracaoMin": 32,
          "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/ECGn5B9%2BRg8%3D",
-         "obs": "Substitui a aula 1, que você já assistiu."
+         "obs": "Substitui a aula 1, que você já assistiu.",
+         "youtube": "https://www.youtube.com/watch?v=tDwcYr_-j0g"
         }
        ]
       },
@@ -334,7 +347,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Segurança",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/Tndd96iV7V4%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/Tndd96iV7V4%3D",
+         "youtube": "https://www.youtube.com/watch?v=xCZmQQydPiU"
         }
        ]
       },
@@ -363,7 +377,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 28,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/mxHPeu1bvqY%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/mxHPeu1bvqY%3D",
+         "youtube": "https://www.youtube.com/watch?v=ltrzPijgKi4"
         }
        ]
       },
@@ -397,7 +412,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Segurança",
          "duracaoMin": 17,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/y7DYorH2eBE%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/y7DYorH2eBE%3D",
+         "youtube": "https://www.youtube.com/watch?v=hPy0DHjpqQk"
         },
         {
          "id": "1103-b1-2",
@@ -405,7 +421,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Segurança",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8v5InKKJfOQ%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8v5InKKJfOQ%3D",
+         "youtube": "https://www.youtube.com/watch?v=_6C7TMCKnrE"
         }
        ]
       },
@@ -419,7 +436,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Segurança",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/RGfeHPJMkLw%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/RGfeHPJMkLw%3D",
+         "youtube": "https://www.youtube.com/watch?v=ph0GFsuCLy4"
         }
        ]
       },
@@ -433,7 +451,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "Geografia de MT",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/ph%2BGV3M5Cj4%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/ph%2BGV3M5Cj4%3D",
+         "youtube": "https://www.youtube.com/watch?v=x_7bzt37Xwg"
         }
        ]
       },
@@ -467,7 +486,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/bpdpEhtKXFA%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/bpdpEhtKXFA%3D",
+         "youtube": "https://www.youtube.com/watch?v=m9CRo7LQLQo"
         }
        ]
       },
@@ -481,7 +501,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/tLGGiRbTfZQ%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/tLGGiRbTfZQ%3D",
+         "youtube": "https://www.youtube.com/watch?v=7dtqzQYQdHo"
         }
        ]
       },
@@ -495,7 +516,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 14,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/x60QlMzGHe4%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/x60QlMzGHe4%3D",
+         "youtube": "https://www.youtube.com/watch?v=Wxu92rbwbsU"
         },
         {
          "id": "1104-b3-2",
@@ -503,7 +525,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 21,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/ZJN6wMODxSM%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/ZJN6wMODxSM%3D",
+         "youtube": "https://www.youtube.com/watch?v=Taib7Slv3HY"
         }
        ]
       },
@@ -537,7 +560,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 20,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/skbxieEmAvk%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/skbxieEmAvk%3D",
+         "youtube": "https://www.youtube.com/watch?v=eq6c3jr652M"
         },
         {
          "id": "1105-b1-2",
@@ -545,7 +569,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Segurança",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/v27aOatUwZ0%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/v27aOatUwZ0%3D",
+         "youtube": "https://www.youtube.com/watch?v=foy_ZbuBz68"
         }
        ]
       },
@@ -559,7 +584,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8S2DudJyOhE%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8S2DudJyOhE%3D",
+         "youtube": "https://www.youtube.com/watch?v=5TIxUEqWc2A"
         }
        ]
       },
@@ -573,7 +599,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 28,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/DnbdRyRh%2FMk%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/DnbdRyRh%2FMk%3D",
+         "youtube": "https://www.youtube.com/watch?v=ltrzPijgKi4"
         }
        ]
       },
@@ -607,7 +634,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Banco de Dados",
          "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/knlyOjV2A8A%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/knlyOjV2A8A%3D",
+         "youtube": "https://www.youtube.com/watch?v=jJx9xj3cwiw"
         },
         {
          "id": "1106-b1-2",
@@ -615,7 +643,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Banco de Dados",
          "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/Q4JMr506vaM%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/Q4JMr506vaM%3D",
+         "youtube": "https://www.youtube.com/watch?v=IpFn-KsWPW0"
         }
        ]
       },
@@ -629,7 +658,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Banco de Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/MdSzJUKtc0o%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/MdSzJUKtc0o%3D",
+         "youtube": "https://www.youtube.com/watch?v=L0bFVAejgnw"
         }
        ]
       },
@@ -643,7 +673,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 29,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/m1nInbCYzP8%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/m1nInbCYzP8%3D",
+         "youtube": "https://www.youtube.com/watch?v=ltrzPijgKi4"
         }
        ]
       },
@@ -677,7 +708,8 @@ window.CRONOGRAMA = {
          "categoria": "Redação",
          "subarea": "",
          "duracaoMin": 20,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/kjKqEHRKL6c%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/kjKqEHRKL6c%3D",
+         "youtube": "https://www.youtube.com/watch?v=poPjvW2QmAg"
         },
         {
          "id": "1107-b1-2",
@@ -685,7 +717,8 @@ window.CRONOGRAMA = {
          "categoria": "Redação",
          "subarea": "",
          "duracaoMin": 20,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/8vYkaBRo6Rw%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/8vYkaBRo6Rw%3D",
+         "youtube": "https://www.youtube.com/watch?v=nEImAvz96EI"
         }
        ]
       },
@@ -745,7 +778,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Segurança",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/SSKYM4CevLE%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/SSKYM4CevLE%3D",
+         "youtube": "https://www.youtube.com/watch?v=xCZmQQydPiU"
         }
        ]
       },
@@ -774,7 +808,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 38,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/B9Dm%2FP10wKk%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/B9Dm%2FP10wKk%3D",
+         "youtube": "https://www.youtube.com/watch?v=K10AY0v4MR4"
         }
        ]
       },
@@ -808,7 +843,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/7ky0SXCzYt8%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/7ky0SXCzYt8%3D",
+         "youtube": "https://www.youtube.com/watch?v=xGShRYE55uM"
         }
        ]
       },
@@ -822,7 +858,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/NNb00WxaPV0%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/NNb00WxaPV0%3D",
+         "youtube": "https://www.youtube.com/watch?v=gOQfV0suFCQ"
         }
        ]
       },
@@ -836,7 +873,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "Geografia de MT",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/%2FN%2BZWAtIlfM%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/%2FN%2BZWAtIlfM%3D",
+         "youtube": "https://www.youtube.com/watch?v=lW86haGTbn4"
         }
        ]
       },
@@ -870,7 +908,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "DevOps",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/pGWSg0SEUi0%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/pGWSg0SEUi0%3D",
+         "youtube": "https://www.youtube.com/watch?v=AK6QiLJz_1U"
         }
        ]
       },
@@ -884,7 +923,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/kFJTo%2BDYCHE%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/kFJTo%2BDYCHE%3D",
+         "youtube": "https://www.youtube.com/watch?v=umaXYEbd5vA"
         }
        ]
       },
@@ -898,7 +938,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/6p7HEcOMEYE%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/6p7HEcOMEYE%3D",
+         "youtube": "https://www.youtube.com/watch?v=eoXafkgqzNw"
         }
        ]
       },
@@ -932,7 +973,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/QwKDWf2lY94%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/QwKDWf2lY94%3D",
+         "youtube": "https://www.youtube.com/watch?v=KPl901_PdV8"
         }
        ]
       },
@@ -946,7 +988,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/CrmSnqgm3rY%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/CrmSnqgm3rY%3D",
+         "youtube": "https://www.youtube.com/watch?v=RSkbjZZb-1c"
         }
        ]
       },
@@ -960,7 +1003,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/9bfANhiMsKI%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/9bfANhiMsKI%3D",
+         "youtube": "https://www.youtube.com/watch?v=3NW17jjFJl0"
         }
        ]
       },
@@ -994,7 +1038,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Banco de Dados",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8xGc%2Bd1%2BuIQ%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8xGc%2Bd1%2BuIQ%3D",
+         "youtube": "https://www.youtube.com/watch?v=jsx3NlYq8Fo"
         }
        ]
       },
@@ -1008,7 +1053,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Banco de Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/AnnX8ainBIM%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/AnnX8ainBIM%3D",
+         "youtube": "https://www.youtube.com/watch?v=-HSyOYvksVw"
         }
        ]
       },
@@ -1022,7 +1068,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "Legislação",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/DpP88mqIQAY%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/DpP88mqIQAY%3D",
+         "youtube": "https://www.youtube.com/watch?v=Rsma6srK3K8"
         }
        ]
       },
@@ -1056,7 +1103,8 @@ window.CRONOGRAMA = {
          "categoria": "Redação",
          "subarea": "",
          "duracaoMin": 20,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/bxr0r05KqvU%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/bxr0r05KqvU%3D",
+         "youtube": "https://www.youtube.com/watch?v=WfP2bl5xb5E"
         },
         {
          "id": "1114-b1-2",
@@ -1125,7 +1173,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/KXtf%2B0p9aIk%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/KXtf%2B0p9aIk%3D",
+         "youtube": "https://www.youtube.com/watch?v=IBHOJI2hR2A"
         }
        ]
       },
@@ -1139,7 +1188,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/XT6pnPmdknA%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/XT6pnPmdknA%3D",
+         "youtube": "https://www.youtube.com/watch?v=uFwiBT01Kzg"
         }
        ]
       },
@@ -1153,7 +1203,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/XcLM1ZPLB9o%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/XcLM1ZPLB9o%3D",
+         "youtube": "https://www.youtube.com/watch?v=6whEKhxh7n8"
         }
        ]
       },
@@ -1187,7 +1238,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Banco de Dados",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/RaLD97aDmdQ%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/RaLD97aDmdQ%3D",
+         "youtube": "https://www.youtube.com/watch?v=CGhG34159DU"
         }
        ]
       },
@@ -1201,7 +1253,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/y04QsQKgR70%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/y04QsQKgR70%3D",
+         "youtube": "https://www.youtube.com/watch?v=abf6Chx6uKg"
         }
        ]
       },
@@ -1215,7 +1268,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 30,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/T54UQAbA%2BDk%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/T54UQAbA%2BDk%3D",
+         "youtube": "https://www.youtube.com/watch?v=XsN0e_xPyNI"
         }
        ]
       },
@@ -1249,7 +1303,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/BWdcaKqOwCI%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/BWdcaKqOwCI%3D",
+         "youtube": "https://www.youtube.com/watch?v=lptq0Otlgsk"
         }
        ]
       },
@@ -1263,7 +1318,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Banco de Dados",
          "duracaoMin": 20,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/IyTfXUCDI18%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/IyTfXUCDI18%3D",
+         "youtube": "https://www.youtube.com/watch?v=-HSyOYvksVw"
         },
         {
          "id": "1118-b2-2",
@@ -1271,7 +1327,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Banco de Dados",
          "duracaoMin": 20,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/6gvqFuCJG4c%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/6gvqFuCJG4c%3D",
+         "youtube": "https://www.youtube.com/watch?v=ANUnMUJUx4A"
         }
        ]
       },
@@ -1285,7 +1342,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "Geografia de MT",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/uRGwFEiLqEI%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/uRGwFEiLqEI%3D",
+         "youtube": "https://www.youtube.com/watch?v=x_7bzt37Xwg"
         }
        ]
       },
@@ -1319,7 +1377,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Sistemas Operacionais",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/re%2BrCNpVagI%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/re%2BrCNpVagI%3D",
+         "youtube": "https://www.youtube.com/watch?v=44P_feaO1EU"
         }
        ]
       },
@@ -1333,7 +1392,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Sistemas Operacionais",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/lBJtgwvCGXo%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/lBJtgwvCGXo%3D",
+         "youtube": "https://www.youtube.com/watch?v=wQCRBh8Du6Q"
         }
        ]
       },
@@ -1347,7 +1407,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/xbOZzhWdxEo%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/xbOZzhWdxEo%3D",
+         "youtube": "https://www.youtube.com/watch?v=Hg0SC80PcoU"
         }
        ]
       },
@@ -1381,7 +1442,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Sistemas Operacionais",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/1Yx1HPLzFbs%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/1Yx1HPLzFbs%3D",
+         "youtube": "https://www.youtube.com/watch?v=Km77pBdt-9Y"
         }
        ]
       },
@@ -1395,7 +1457,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Sistemas Operacionais",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/jJ6NOXmuQKQ%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/jJ6NOXmuQKQ%3D",
+         "youtube": "https://www.youtube.com/watch?v=u1ecWh_nHsY"
         }
        ]
       },
@@ -1409,7 +1472,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 30,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/k7DZ9vtdw4U%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/k7DZ9vtdw4U%3D",
+         "youtube": "https://www.youtube.com/watch?v=S8e7QpzsLHw"
         }
        ]
       },
@@ -1504,7 +1568,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Sistemas Operacionais",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/i7oHPyuddSs%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/i7oHPyuddSs%3D",
+         "youtube": "https://www.youtube.com/watch?v=lWMkLx3Di7Y"
         }
        ]
       },
@@ -1518,7 +1583,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Sistemas Operacionais",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/T5bQujaV4as%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/T5bQujaV4as%3D",
+         "youtube": "https://www.youtube.com/watch?v=oGwgVaXETec"
         }
        ]
       },
@@ -1532,7 +1598,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/DMrE76I5Huw%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/DMrE76I5Huw%3D",
+         "youtube": "https://www.youtube.com/watch?v=KD2TAJyZECc"
         }
        ]
       },
@@ -1566,7 +1633,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
          "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/ViC%2FQUfOpgc%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/ViC%2FQUfOpgc%3D",
+         "youtube": "https://www.youtube.com/watch?v=TqI8y1OYGsY"
         },
         {
          "id": "1124-b1-2",
@@ -1588,7 +1656,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/QzsRAvqy1sE%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/QzsRAvqy1sE%3D",
+         "youtube": "https://www.youtube.com/watch?v=IAY0s4RWI4s"
         }
        ]
       },
@@ -1602,7 +1671,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "Legislação",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/K76GjhYX%2Fp0%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/K76GjhYX%2Fp0%3D",
+         "youtube": "https://www.youtube.com/watch?v=vJE1B9IF9Y0"
         }
        ]
       },
@@ -1636,7 +1706,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
          "duracaoMin": 32,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/chQx7r%2FgKkU%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/chQx7r%2FgKkU%3D",
+         "youtube": "https://www.youtube.com/watch?v=CKsad86FbCM"
         },
         {
          "id": "1125-b1-2",
@@ -1644,7 +1715,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
          "duracaoMin": 28,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/VbmNPXAtUrg%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/VbmNPXAtUrg%3D",
+         "youtube": "https://www.youtube.com/watch?v=IAY0s4RWI4s"
         }
        ]
       },
@@ -1658,7 +1730,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/pOuGJxuTp6s%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/pOuGJxuTp6s%3D",
+         "youtube": "https://www.youtube.com/watch?v=Pev8ExAzcPA"
         }
        ]
       },
@@ -1672,7 +1745,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 27,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/6lxnigQKJi8%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/6lxnigQKJi8%3D",
+         "youtube": "https://www.youtube.com/watch?v=1IRO-p95oo0"
         }
        ]
       },
@@ -1706,7 +1780,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/mCLLCJ3lpq0%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/mCLLCJ3lpq0%3D",
+         "youtube": "https://www.youtube.com/watch?v=ioAOrQLN86A"
         }
        ]
       },
@@ -1720,7 +1795,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/sH8syvKAcrI%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/sH8syvKAcrI%3D",
+         "youtube": "https://www.youtube.com/watch?v=CmRyPUKDo-g"
         }
        ]
       },
@@ -1734,7 +1810,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "Legislação",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/yQhH7thVGaA%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/yQhH7thVGaA%3D",
+         "youtube": "https://www.youtube.com/watch?v=OpMg0MPXxbA"
         }
        ]
       },
@@ -1768,7 +1845,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/91uPpyKE5xE%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/91uPpyKE5xE%3D",
+         "youtube": "https://www.youtube.com/watch?v=30VQm9sEOdA"
         }
        ]
       },
@@ -1782,7 +1860,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/pO3NBiVbx44%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/pO3NBiVbx44%3D",
+         "youtube": "https://www.youtube.com/watch?v=30VQm9sEOdA"
         }
        ]
       },
@@ -1796,7 +1875,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 22,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/90HOAQgOMGY%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/90HOAQgOMGY%3D",
+         "youtube": "https://www.youtube.com/watch?v=TxZTrg2FDTU"
         }
        ]
       },
@@ -1891,7 +1971,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
          "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/mV%2Fj2fTVwaU%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/mV%2Fj2fTVwaU%3D",
+         "youtube": "https://www.youtube.com/watch?v=vDTw3q8M7IM"
         },
         {
          "id": "1130-b1-2",
@@ -1913,7 +1994,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/2Tmjl%2Ft1HkA%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/2Tmjl%2Ft1HkA%3D",
+         "youtube": "https://www.youtube.com/watch?v=KaBPJDPRLAo"
         }
        ]
       },
@@ -1927,7 +2009,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "Legislação",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/k4Ky4U1w%2BK0%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/k4Ky4U1w%2BK0%3D",
+         "youtube": "https://www.youtube.com/watch?v=OpMg0MPXxbA"
         }
        ]
       },
@@ -1961,7 +2044,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
          "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/e%2FrI7Hzjklg%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/e%2FrI7Hzjklg%3D",
+         "youtube": "https://www.youtube.com/watch?v=TtaKvi9LyNs"
         },
         {
          "id": "1201-b1-2",
@@ -1969,7 +2053,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
          "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8XNcGcf0yy8%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8XNcGcf0yy8%3D",
+         "youtube": "https://www.youtube.com/watch?v=8MaJUWhvDUw"
         }
        ]
       },
@@ -1983,7 +2068,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/oMKQfvOwucM%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/oMKQfvOwucM%3D",
+         "youtube": "https://www.youtube.com/watch?v=PUfuNRNgieo"
         }
        ]
       },
@@ -1997,7 +2083,8 @@ window.CRONOGRAMA = {
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/4pMhnkAcass%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/4pMhnkAcass%3D",
+         "youtube": "https://www.youtube.com/watch?v=qPp9ZRylzC0"
         }
        ]
       },
@@ -2031,7 +2118,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
          "duracaoMin": 24,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/wNJ2brufhxs%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/wNJ2brufhxs%3D",
+         "youtube": "https://www.youtube.com/watch?v=_Oyy5PFOIcU"
         },
         {
          "id": "1202-b1-2",
@@ -2039,7 +2127,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
          "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/h2ZnvZHUwJk%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/h2ZnvZHUwJk%3D",
+         "youtube": "https://www.youtube.com/watch?v=eJ7giVunBkg"
         }
        ]
       },
@@ -2053,7 +2142,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/kA7wFwGJ%2F6M%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/kA7wFwGJ%2F6M%3D",
+         "youtube": "https://www.youtube.com/watch?v=uBJDUqRcm0A"
         }
        ]
       },
@@ -2067,7 +2157,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/LXLz%2F6NQrdI%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/LXLz%2F6NQrdI%3D",
+         "youtube": "https://www.youtube.com/watch?v=6zsVwix7Uh0"
         }
        ]
       },
@@ -2110,7 +2201,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Segurança",
          "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/CqmxkI0fY3Y%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/CqmxkI0fY3Y%3D",
+         "youtube": "https://www.youtube.com/watch?v=qdAlHsKI0kY"
         }
        ]
       },
@@ -2133,7 +2225,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Sistemas Operacionais",
          "duracaoMin": 20,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/i4v9bDH4Tr4%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/i4v9bDH4Tr4%3D",
+         "youtube": "https://www.youtube.com/watch?v=MORMbCKX_eI"
         }
        ]
       },
@@ -2147,7 +2240,8 @@ window.CRONOGRAMA = {
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/y8IxFcMa%2Fqg%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/y8IxFcMa%2Fqg%3D",
+         "youtube": "https://www.youtube.com/watch?v=jdqhnVUvqOc"
         }
        ]
       },
@@ -2189,7 +2283,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Programação e Estrutura de Dados",
          "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/PnMVoV2Ud38%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/PnMVoV2Ud38%3D",
+         "youtube": "https://www.youtube.com/watch?v=zXBaLEGv0iM"
         }
        ]
       },
@@ -2203,7 +2298,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "Programação e Estrutura de Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/ayHgSPBYLbo%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/ayHgSPBYLbo%3D",
+         "youtube": "https://www.youtube.com/watch?v=BQsv_BkoBCU"
         }
        ]
       },
@@ -2226,7 +2322,8 @@ window.CRONOGRAMA = {
          "categoria": "TI",
          "subarea": "UX",
          "duracaoMin": 17,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/mw%2FCFdegBIM%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/mw%2FCFdegBIM%3D",
+         "youtube": "https://www.youtube.com/watch?v=u-zz7dqjvH4"
         }
        ]
       },

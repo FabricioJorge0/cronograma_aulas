@@ -64,6 +64,21 @@
     (!filtro.pend || !feitos[i.id]);
 
   // ---------- HTML ----------
+  // Dois ícones por aula: Gran Cursos (campo "url") e YouTube (campo "youtube").
+  // O YouTube é uma aula relacionada ao tema, não a mesma aula do Gran (que é conteúdo pago).
+  const ICONE_GRAN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2v3.6c0 1.7 3.1 3.2 7 3.2s7-1.5 7-3.2v-3.6l-7 3.8-7-3.8z"/></svg>';
+  const ICONE_YT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9.1.5 12 .5 12s0 2.9.5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.8.5-4.8s0-2.9-.5-4.8zM9.8 15.2V8.8l5.6 3.2-5.6 3.2z"/></svg>';
+  function htmlLinks(i) {
+    const gran = /^https?:\/\//i.test(i.url || '');
+    const yt = /^https?:\/\//i.test(i.youtube || '');
+    if (!gran && !yt) return '';
+    const ehBusca = yt && i.youtube.includes('/results');
+    return `<div class="links">
+      ${gran ? `<a class="lk lk-gran" href="${esc(i.url)}" target="_blank" rel="noopener" title="Abrir a aula no Gran Cursos (precisa de acesso ao curso)" aria-label="Abrir a aula no Gran Cursos">${ICONE_GRAN}</a>` : ''}
+      ${yt ? `<a class="lk lk-yt" href="${esc(i.youtube)}" target="_blank" rel="noopener" title="${ehBusca ? 'Buscar esta aula no YouTube' : 'Ver aula relacionada no YouTube'}" aria-label="${ehBusca ? 'Buscar esta aula no YouTube' : 'Ver aula relacionada no YouTube'}">${ICONE_YT}</a>` : ''}
+    </div>`;
+  }
+
   function htmlItem(i) {
     const c = CATS[i.categoria] || { css: '', icone: '', rotulo: i.categoria };
     const ok = /^https?:\/\//i.test(i.url || '');
@@ -80,7 +95,8 @@
           ${i.duracaoMin ? `<span>~${i.duracaoMin} min</span>` : ''}
         </div>
         ${i.obs ? `<div class="obs">${esc(i.obs)}</div>` : ''}
-      </div></li>`;
+      </div>
+      ${htmlLinks(i)}</li>`;
   }
 
   function htmlDia(dia) {

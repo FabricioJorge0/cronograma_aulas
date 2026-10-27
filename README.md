@@ -38,7 +38,10 @@ Estrutura de `data/cronograma.json`: `semanas > dias > blocos > itens`. Cada ite
 | `subarea` | ex.: `Segurança`, `DevOps`, `História de MT` (pode ficar `""`) |
 | `duracaoMin` | duração estimada em minutos |
 | `url` | link da aula (vazio = texto simples; preenchido = link em nova aba) |
+| `youtube` | link de uma aula **relacionada** no YouTube (não é a aula do Gran, que é conteúdo pago). Opcional |
 | `obs` | observação opcional |
+
+Cada aula mostra dois ícones: o de capelo abre a aula no Gran Cursos (precisa de acesso ao curso) e o do YouTube abre o vídeo do campo `youtube`. Para trocar o vídeo de uma aula, edite esse campo e rode o `atualizar-dados.bat`.
 
 Para colocar os links do Gran: preencha `"url": "https://..."` no item, rode o `atualizar-dados.bat` e recarregue a página.
 
