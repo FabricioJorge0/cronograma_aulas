@@ -1,0 +1,168 @@
+{
+ "disciplina": "TI",
+ "assunto": "Sistemas Operacionais",
+ "prefixo": "sof",
+ "tags": [
+  "sistema operacional",
+  "kernel"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O kernel de um sistema operacional é:",
+   "certa": "o núcleo que gerencia CPU, memória e dispositivos, em modo privilegiado",
+   "erradas": [
+    "o programa de interface gráfica que exibe as janelas e os menus ao usuário",
+    "o conjunto de aplicativos de escritório instalados junto com o sistema",
+    "o programa que inicializa o computador antes da execução do sistema operacional",
+    "o interpretador de comandos que recebe o texto digitado pelo usuário"
+   ],
+   "explicacao": "O kernel é a parte central do sistema operacional: gerencia processos, memória, arquivos e dispositivos, e roda em modo privilegiado. A interface gráfica, o shell e os aplicativos rodam fora dele, em modo usuário.",
+   "porques": [
+    "Isso descreve o ambiente gráfico.",
+    "Os aplicativos de escritório não fazem parte do kernel.",
+    "Isso descreve o firmware (BIOS ou UEFI) e o bootloader.",
+    "Isso descreve o shell."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "kernel",
+    "sistema operacional"
+   ]
+  },
+  {
+   "enunciado": "Uma chamada de sistema (system call) é o mecanismo pelo qual:",
+   "certa": "um programa em modo usuário pede serviços ao kernel",
+   "erradas": [
+    "o kernel envia os dados diretamente ao monitor, sem passar por aplicativos",
+    "o usuário digita comandos de texto no terminal para o sistema operacional",
+    "o processador pede mais memória ao fabricante por meio da internet",
+    "o programa acessa diretamente os registradores de qualquer dispositivo"
+   ],
+   "explicacao": "Programas em modo usuário não acessam o hardware diretamente. Para operações privilegiadas (E/S, criação de processos, acesso a arquivos), usam chamadas de sistema, que transferem o controle ao kernel de forma controlada.",
+   "porques": [
+    "A chamada de sistema parte do programa para o kernel.",
+    "Digitar comandos é função do shell.",
+    "Não há comunicação com o fabricante.",
+    "O acesso direto ao hardware é restrito ao modo kernel."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "kernel",
+    "chamada de sistema",
+    "sistema operacional"
+   ]
+  },
+  {
+   "enunciado": "Em um sistema com multiprogramação, a CPU:",
+   "certa": "é cedida a outro programa quando o atual espera por E/S",
+   "erradas": [
+    "executa um único programa por vez, até que ele termine completamente",
+    "fica ociosa enquanto o programa aguarda uma operação de entrada e saída",
+    "é dividida fisicamente em partes, e cada parte executa um usuário",
+    "só executa programas de tempo real, com prazos rígidos de resposta"
+   ],
+   "explicacao": "Na multiprogramação, vários programas ficam na memória, e a CPU alterna entre eles quando um fica bloqueado aguardando E/S, aumentando a utilização do processador.",
+   "porques": [
+    "Isso descreve o processamento monoprogramado.",
+    "O objetivo da multiprogramação é evitar a ociosidade.",
+    "A divisão é no tempo, e não física.",
+    "A multiprogramação não se limita a sistemas de tempo real."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "multiprogramação",
+    "tipos de sistema"
+   ]
+  },
+  {
+   "enunciado": "Em um sistema operacional de tempo compartilhado (time-sharing):",
+   "certa": "a CPU é dividida em fatias de tempo entre os processos",
+   "erradas": [
+    "cada processo executa até o fim, e os demais aguardam a sua vez em fila",
+    "os processos só são executados em horários programados, sem interação",
+    "apenas um usuário pode utilizar o sistema por vez, em modo exclusivo",
+    "o sistema garante respostas em prazos rígidos, mesmo em casos de falha"
+   ],
+   "explicacao": "No tempo compartilhado, o sistema alterna rapidamente entre os processos (quantum), de modo que cada usuário tenha a impressão de ter a máquina só para si. Isso exige escalonamento preemptivo.",
+   "porques": [
+    "Isso descreve o processamento em lote (batch), sem preempção.",
+    "O processamento em horários programados é em lote.",
+    "Vários usuários compartilham a CPU.",
+    "Isso descreve o sistema de tempo real."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "tempo compartilhado",
+    "tipos de sistema",
+    "round robin"
+   ]
+  },
+  {
+   "enunciado": "Um sistema operacional de tempo real (hard real-time) caracteriza-se por:",
+   "certa": "garantir que as tarefas sejam concluídas dentro de prazos rígidos",
+   "erradas": [
+    "oferecer interface gráfica mais rápida e colorida que a de outros sistemas",
+    "executar o maior número de programas por hora, sem prazo definido",
+    "ter capacidade de armazenar mais arquivos, em discos com maior desempenho",
+    "permitir que vários usuários trabalhem em terminais conectados à internet"
+   ],
+   "explicacao": "Em sistemas de tempo real, a correção depende também do tempo: perder um prazo (deadline) pode ser uma falha. É o caso de controle industrial, aviônica e dispositivos médicos.",
+   "porques": [
+    "O tempo real não trata de interface gráfica.",
+    "A vazão total não é o objetivo, e sim os prazos.",
+    "O armazenamento não define o tempo real.",
+    "O acesso por vários usuários não define o tempo real."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "tempo real",
+    "tipos de sistema"
+   ]
+  },
+  {
+   "enunciado": "Em relação à arquitetura, um sistema baseado em microkernel:",
+   "certa": "mantém no núcleo só o essencial, e os demais serviços rodam em modo usuário",
+   "erradas": [
+    "executa todos os serviços, como drivers e sistemas de arquivos, dentro do kernel",
+    "dispensa o kernel, e os programas acessam o hardware livremente",
+    "é um sistema que só roda em computadores de pequeno porte",
+    "é um sistema em que o kernel é substituído pela interface gráfica"
+   ],
+   "explicacao": "O microkernel reduz o núcleo ao mínimo (escalonamento básico, memória e comunicação entre processos). Drivers e sistemas de arquivos ficam em espaço de usuário, o que aumenta a modularidade e a robustez, em troca de mais trocas de contexto. O kernel monolítico, como o do Linux, concentra os serviços no núcleo.",
+   "porques": [
+    "Isso descreve o kernel monolítico.",
+    "O microkernel continua existindo e controla o acesso ao hardware.",
+    "A arquitetura não se limita a computadores pequenos.",
+    "A interface gráfica não substitui o kernel."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "kernel",
+    "microkernel",
+    "sistema operacional"
+   ]
+  },
+  {
+   "enunciado": "Uma interrupção, em um computador, é:",
+   "certa": "um sinal que faz a CPU parar para tratar um evento",
+   "erradas": [
+    "um erro de programação que sempre encerra o programa em execução",
+    "um comando que o usuário digita para parar um programa",
+    "uma cópia da memória, que é gravada em disco para recuperação",
+    "um recurso que impede o acesso do usuário aos arquivos do sistema"
+   ],
+   "explicacao": "A interrupção sinaliza um evento (de dispositivo, de relógio ou de erro) ao processador, que salva o contexto, executa a rotina de tratamento e depois retoma o programa. É a base da E/S assíncrona e da preempção.",
+   "porques": [
+    "Interrupções são mecanismos normais, e não erros do programa.",
+    "O comando do usuário é tratado por outro mecanismo, como o shell, ou gera um sinal.",
+    "Isso descreve um dump de memória.",
+    "Interrupções não são recursos de bloqueio de acesso."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "interrupção",
+    "sistema operacional"
+   ]
+  }
+ ]
+}

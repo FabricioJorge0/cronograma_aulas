@@ -1,0 +1,399 @@
+{
+ "disciplina": "TI",
+ "assunto": "Algoritmos e Estruturas de Dados",
+ "prefixo": "alg",
+ "tags": [
+  "algoritmo",
+  "complexidade"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Uma pilha (stack) e uma fila (queue) diferem porque, na pilha:",
+   "certa": "o último elemento a entrar é o primeiro a sair (LIFO), e na fila, o primeiro a entrar é o primeiro a sair (FIFO)",
+   "erradas": [
+    "o primeiro elemento a entrar é o primeiro a sair (FIFO), e na fila, o último a entrar é o primeiro a sair (LIFO)",
+    "os elementos só podem ser inseridos no meio da estrutura, e removidos das extremidades",
+    "os elementos são ordenados por prioridade, e removidos do maior para o menor",
+    "os elementos são acessados por meio de uma chave, e não pela posição de inserção"
+   ],
+   "explicacao": "Na pilha (LIFO), inserção e remoção ocorrem no topo, como no histórico de chamadas e no desfazer. Na fila (FIFO), insere-se no fim e remove-se do início, como em filas de impressão.",
+   "porques": [
+    "Os papéis estão invertidos.",
+    "Pilhas e filas operam nas extremidades, e não no meio.",
+    "Isso descreve a fila de prioridade.",
+    "Isso descreve a tabela hash."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "pilha",
+    "fila",
+    "estrutura de dados"
+   ]
+  },
+  {
+   "enunciado": "Uma pilha inicialmente vazia sofre as operações: push(1), push(2), push(3), pop(), pop(), push(4), pop(). Ao final, o conteúdo da pilha (do fundo ao topo) é:",
+   "certa": "1",
+   "erradas": [
+    "1, 4",
+    "1, 2",
+    "4",
+    "vazia"
+   ],
+   "explicacao": "Após push(1), push(2), push(3), a pilha é [1, 2, 3]. Os dois pop() removem 3 e 2, deixando [1]. O push(4) resulta em [1, 4], e o último pop() remove o 4. Restou [1].",
+   "porques": [
+    "O 4 já foi removido pelo último pop().",
+    "O 2 foi removido pelo segundo pop().",
+    "O 4 foi inserido e depois removido, e o 1 permanece.",
+    "O elemento 1 nunca foi removido."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "pilha",
+    "estrutura de dados"
+   ]
+  },
+  {
+   "enunciado": "Em uma árvore binária de busca (BST), são inseridos, nessa ordem, os valores 50, 30, 70, 20 e 40. O percurso em pós-ordem (esquerda, direita, raiz) é:",
+   "certa": "20, 40, 30, 70, 50",
+   "erradas": [
+    "50, 30, 20, 40, 70",
+    "20, 30, 40, 50, 70",
+    "20, 30, 40, 70, 50",
+    "50, 30, 70, 20, 40"
+   ],
+   "explicacao": "A árvore tem raiz 50, com filhos 30 (com filhos 20 e 40) e 70. Pós-ordem: 20, 40, 30, 70, 50. A pré-ordem é 50, 30, 20, 40, 70, e a em-ordem é 20, 30, 40, 50, 70.",
+   "porques": [
+    "Essa é a pré-ordem.",
+    "Essa é a em-ordem, que gera os valores ordenados.",
+    "Na subárvore de 30, a raiz 30 deve vir depois dos filhos 20 e 40.",
+    "Essa é a ordem de inserção, e não um percurso."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "árvore",
+    "bst",
+    "percurso"
+   ]
+  },
+  {
+   "enunciado": "O percurso em ordem (in-order) em uma árvore binária de busca:",
+   "certa": "visita os nós em ordem crescente dos valores",
+   "erradas": [
+    "visita os nós em ordem decrescente dos valores",
+    "visita a raiz antes de qualquer um dos seus descendentes",
+    "visita as folhas antes dos nós internos, em ordem de nível",
+    "visita os nós na mesma ordem em que foram inseridos"
+   ],
+   "explicacao": "No percurso em ordem (esquerda, raiz, direita) de uma BST, as chaves são visitadas em ordem crescente. Em ordem decrescente seria o percurso direita, raiz, esquerda.",
+   "porques": [
+    "Para a ordem decrescente, o percurso é invertido.",
+    "Isso descreve a pré-ordem.",
+    "Isso não descreve o percurso em ordem.",
+    "O percurso depende da estrutura da árvore, e não da ordem de inserção."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "árvore",
+    "bst",
+    "percurso"
+   ]
+  },
+  {
+   "enunciado": "Uma árvore AVL é uma árvore binária de busca que se mantém balanceada, de modo que:",
+   "certa": "a diferença de altura entre as subárvores de cada nó seja de, no máximo, 1",
+   "erradas": [
+    "todos os nós tenham exatamente dois filhos, exceto as folhas da árvore",
+    "todas as folhas estejam sempre no mesmo nível, sem exceção alguma",
+    "a raiz seja sempre o maior valor, e as subárvores fiquem ordenadas",
+    "cada nó possa ter um número qualquer de filhos, sem limite"
+   ],
+   "explicacao": "Na AVL, o fator de balanceamento de cada nó (altura da esquerda menos a da direita) fica entre -1 e 1. Quando é violado, aplicam-se rotações (simples ou duplas). Isso garante altura O(log n).",
+   "porques": [
+    "Isso descreve uma árvore estritamente binária.",
+    "Isso descreve uma árvore perfeita ou a B, não a AVL.",
+    "A raiz de uma BST não é, em geral, o maior valor.",
+    "A AVL é binária, com no máximo dois filhos por nó."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "árvore",
+    "avl",
+    "balanceamento"
+   ]
+  },
+  {
+   "enunciado": "As árvores B e B+ são muito usadas em bancos de dados e sistemas de arquivos porque:",
+   "certa": "são balanceadas, com muitos filhos por nó, o que reduz acessos ao disco",
+   "erradas": [
+    "armazenam os dados em ordem de inserção, sem nenhum tipo de balanceamento",
+    "têm exatamente dois filhos por nó, o que simplifica as buscas em disco",
+    "dispensam a ordenação das chaves, pois usam funções de hash",
+    "só funcionam em memória, e não em armazenamento secundário"
+   ],
+   "explicacao": "A árvore B tem nós com muitas chaves e filhos (alta ordem), o que a mantém baixa e reduz o número de acessos ao disco. Na B+, todos os registros ficam nas folhas, ligadas em lista, o que favorece buscas por intervalo.",
+   "porques": [
+    "A árvore B é balanceada, e as chaves são ordenadas.",
+    "A árvore B tem muitos filhos por nó, e não só dois.",
+    "A árvore B usa chaves ordenadas, e não hash.",
+    "A árvore B foi pensada para o armazenamento em disco."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "árvore",
+    "árvore b",
+    "banco de dados"
+   ]
+  },
+  {
+   "enunciado": "Em uma tabela hash, uma colisão ocorre quando:",
+   "certa": "duas chaves diferentes caem na mesma posição da função de hash",
+   "erradas": [
+    "a tabela fica sem espaço, e não aceita novos elementos para inserção",
+    "uma chave é buscada na tabela, mas não é encontrada nela",
+    "a função de hash devolve um valor negativo para uma das chaves",
+    "o mesmo valor é inserido duas vezes, com a mesma chave de busca"
+   ],
+   "explicacao": "Como o espaço de chaves é maior que o da tabela, chaves distintas podem gerar o mesmo índice. As colisões são tratadas por encadeamento (listas) ou por endereçamento aberto (sondagem linear, quadrática ou hash duplo).",
+   "porques": [
+    "Isso é uma tabela cheia, e não uma colisão.",
+    "Isso é uma busca sem sucesso.",
+    "O valor negativo é um problema da função, e não uma colisão.",
+    "A repetição da mesma chave é uma duplicata."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "hash",
+    "tabela hash",
+    "colisão"
+   ]
+  },
+  {
+   "enunciado": "Em uma tabela hash bem dimensionada, com poucas colisões, a complexidade média das operações de busca, inserção e remoção é de:",
+   "certa": "O(1)",
+   "erradas": [
+    "O(n)",
+    "O(log n)",
+    "O(n log n)",
+    "O(n²)"
+   ],
+   "explicacao": "Com uma boa função de hash e fator de carga adequado, o acesso é praticamente direto: O(1) em média. No pior caso (muitas colisões), cai para O(n).",
+   "porques": [
+    "O(n) é o pior caso, com muitas colisões.",
+    "O(log n) é a complexidade das árvores balanceadas.",
+    "O(n log n) é típica de ordenações eficientes.",
+    "O(n²) é típica de ordenações simples."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "hash",
+    "complexidade",
+    "busca"
+   ]
+  },
+  {
+   "enunciado": "A busca binária em um vetor ordenado de n elementos tem complexidade de tempo:",
+   "certa": "O(log n), no pior caso",
+   "erradas": [
+    "O(1), no pior caso",
+    "O(n), no pior caso",
+    "O(n log n), no pior caso",
+    "O(n²), no pior caso"
+   ],
+   "explicacao": "A cada comparação, a busca binária descarta metade do vetor, e leva, no máximo, cerca de log2(n) passos. Ela exige que o vetor esteja ordenado. A busca linear é O(n).",
+   "porques": [
+    "O(1) só vale para o acesso direto por índice, ou o melhor caso.",
+    "O(n) é a busca linear.",
+    "O(n log n) é típica de ordenações.",
+    "O(n²) é típica de ordenações simples."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "busca",
+    "complexidade",
+    "busca binária"
+   ]
+  },
+  {
+   "enunciado": "Entre os algoritmos de ordenação, o merge sort tem complexidade de tempo, no pior caso, de:",
+   "certa": "O(n log n)",
+   "erradas": [
+    "O(n)",
+    "O(log n)",
+    "O(n²)",
+    "O(n!)"
+   ],
+   "explicacao": "O merge sort divide o vetor ao meio, ordena recursivamente e intercala (merge), com O(n log n) em todos os casos, e é estável. O quicksort tem pior caso O(n²), e o bubble sort, O(n²).",
+   "porques": [
+    "O(n) é a complexidade de um passo linear, e não da ordenação por comparação.",
+    "O(log n) é menor que o limite inferior da ordenação por comparação.",
+    "O(n²) é o pior caso do bubble sort e do quicksort.",
+    "O(2^n) é de crescimento exponencial."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ordenação",
+    "merge sort",
+    "complexidade"
+   ]
+  },
+  {
+   "enunciado": "Um algoritmo de ordenação é dito estável quando:",
+   "certa": "mantém a ordem relativa dos elementos que têm chaves iguais",
+   "erradas": [
+    "ordena sempre no mesmo tempo, independentemente da entrada fornecida",
+    "usa uma quantidade constante de memória adicional durante a execução",
+    "nunca falha, mesmo que o vetor tenha elementos repetidos ou nulos",
+    "ordena apenas vetores que já estejam parcialmente ordenados"
+   ],
+   "explicacao": "Na ordenação estável, se dois elementos têm a mesma chave, o que vinha antes continua antes. O merge sort e o insertion sort são estáveis; o quicksort e o heapsort, em geral, não.",
+   "porques": [
+    "Isso não é estabilidade.",
+    "Isso se refere à ordenação in place.",
+    "A estabilidade não trata de falhas.",
+    "A estabilidade não restringe o tipo de vetor."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ordenação",
+    "estabilidade"
+   ]
+  },
+  {
+   "enunciado": "Em um grafo, a busca em largura (BFS) utiliza, para controlar os vértices a visitar, uma:",
+   "certa": "fila",
+   "erradas": [
+    "pilha",
+    "árvore AVL",
+    "tabela hash ordenada",
+    "lista circular de prioridades"
+   ],
+   "explicacao": "A BFS visita os vértices por níveis de distância e usa uma fila (FIFO). A busca em profundidade (DFS) usa uma pilha, explícita ou pela recursão.",
+   "porques": [
+    "A pilha é a estrutura da DFS.",
+    "A AVL não é usada para o controle da BFS.",
+    "A tabela hash pode marcar os visitados, mas não define a ordem.",
+    "A BFS não usa prioridades, que são do algoritmo de Dijkstra."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "grafo",
+    "bfs",
+    "fila"
+   ]
+  },
+  {
+   "enunciado": "O algoritmo de Dijkstra é usado para:",
+   "certa": "encontrar o caminho de menor custo, em grafos com pesos não negativos",
+   "erradas": [
+    "ordenar os vértices de um grafo, de acordo com o seu grau de entrada",
+    "encontrar o menor caminho em grafos que tenham arestas de peso negativo",
+    "percorrer o grafo em profundidade, usando uma pilha para guardar os vértices",
+    "verificar se o grafo possui ciclos, sem calcular os custos dos caminhos"
+   ],
+   "explicacao": "O Dijkstra calcula os menores caminhos de uma origem a todos os demais vértices, com pesos não negativos, usando uma fila de prioridade. Para pesos negativos, usa-se o Bellman-Ford.",
+   "porques": [
+    "Isso descreve a ordenação topológica.",
+    "O Dijkstra não funciona com pesos negativos.",
+    "Isso descreve a DFS.",
+    "Detectar ciclos é outro problema."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "grafo",
+    "dijkstra",
+    "menor caminho"
+   ]
+  },
+  {
+   "enunciado": "Em relação a vetores e listas encadeadas, é correto afirmar que:",
+   "certa": "o acesso por índice é O(1) no vetor, e a inserção no início é O(1) na lista",
+   "erradas": [
+    "o acesso por índice é O(1) na lista encadeada, e O(n) no vetor",
+    "a inserção no início é O(1) no vetor, e O(n) na lista encadeada",
+    "ambos têm acesso por índice em O(n), e inserção no início em O(n)",
+    "a lista encadeada ocupa menos memória por elemento que o vetor"
+   ],
+   "explicacao": "O vetor guarda os elementos de forma contígua, e permite o acesso direto por índice (O(1)). A lista encadeada permite inserir no início em tempo constante, mas o acesso por posição exige percorrê-la (O(n)). A lista gasta memória extra com ponteiros.",
+   "porques": [
+    "Os papéis estão invertidos.",
+    "Inserir no início de um vetor exige deslocar os elementos.",
+    "O vetor tem acesso por índice em O(1).",
+    "A lista guarda ponteiros adicionais, e usa mais memória por elemento."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "lista encadeada",
+    "vetor",
+    "complexidade"
+   ]
+  },
+  {
+   "enunciado": "Em uma função recursiva, o caso base é necessário porque:",
+   "certa": "ele encerra a recursão e evita chamadas infinitas",
+   "erradas": [
+    "ele acelera o algoritmo, ao transformar a recursão em um laço",
+    "ele garante que a função retorne sempre o valor zero",
+    "ele permite que a função seja usada apenas com números inteiros",
+    "ele evita que a função seja chamada mais de uma vez"
+   ],
+   "explicacao": "Sem um caso base, a função se chamaria indefinidamente até esgotar a pilha de chamadas (stack overflow). O caso base resolve diretamente a instância mais simples, como fatorial(0) = 1.",
+   "porques": [
+    "O caso base não converte a recursão em laço.",
+    "O valor retornado depende do problema.",
+    "O caso base não limita os tipos de dados.",
+    "A recursão chama a função várias vezes, por definição."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "recursão",
+    "algoritmo"
+   ]
+  },
+  {
+   "enunciado": "Em um heap mínimo (min-heap), a propriedade fundamental é que:",
+   "certa": "cada nó é menor ou igual aos seus filhos, e a raiz guarda o menor elemento",
+   "erradas": [
+    "cada nó é maior ou igual aos seus filhos, e a raiz guarda o maior elemento",
+    "todos os elementos da subárvore esquerda são menores que os da direita",
+    "os elementos ficam sempre ordenados do menor para o maior em um vetor",
+    "cada nó possui, obrigatoriamente, apenas um filho"
+   ],
+   "explicacao": "No heap mínimo, o menor elemento está na raiz, e é acessado em O(1). A remoção do mínimo e a inserção custam O(log n). O heap é a base da fila de prioridade e do heapsort.",
+   "porques": [
+    "Isso descreve o heap máximo.",
+    "Isso descreve uma árvore binária de busca.",
+    "O heap não garante a ordenação completa do vetor.",
+    "O heap é uma árvore binária completa, com até dois filhos."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "heap",
+    "árvore",
+    "fila de prioridade"
+   ]
+  },
+  {
+   "enunciado": "A notação Big-O, usada na análise de algoritmos, expressa:",
+   "certa": "um limite superior assintótico do crescimento do tempo ou espaço",
+   "erradas": [
+    "o tempo exato, em segundos, que o algoritmo leva para executar em um computador",
+    "a quantidade de linhas de código do algoritmo, em qualquer linguagem",
+    "o limite inferior do tempo de execução, que o algoritmo nunca ultrapassará",
+    "o consumo de energia do processador durante a execução do algoritmo"
+   ],
+   "explicacao": "O Big-O descreve como o custo cresce com n, ignorando constantes e termos de ordem menor, sendo geralmente aplicado ao pior caso. Ele não mede o tempo absoluto. O limite inferior é o Ômega.",
+   "porques": [
+    "O Big-O é uma medida de crescimento, e não do tempo absoluto.",
+    "O número de linhas não define a complexidade.",
+    "O limite inferior é o Ômega (Ω), e não o Big-O.",
+    "O Big-O não mede energia."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "complexidade",
+    "notação",
+    "big-o"
+   ]
+  }
+ ]
+}

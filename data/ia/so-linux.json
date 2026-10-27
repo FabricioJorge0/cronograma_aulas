@@ -1,0 +1,174 @@
+{
+ "disciplina": "TI",
+ "assunto": "Sistemas Operacionais",
+ "prefixo": "sol",
+ "tags": [
+  "linux",
+  "shell",
+  "unix"
+ ],
+ "questoes": [
+  {
+   "enunciado": "No Linux, o comando chmod 755 arquivo atribui as permissões:",
+   "certa": "leitura, escrita e execução ao dono, e leitura e execução aos demais",
+   "erradas": [
+    "leitura e escrita ao dono, e somente leitura ao grupo e aos outros",
+    "leitura, escrita e execução a todos: dono, grupo e demais usuários",
+    "leitura e execução ao dono, e nenhuma permissão ao grupo e aos outros",
+    "leitura ao dono, e escrita e execução ao grupo e aos outros usuários"
+   ],
+   "explicacao": "No modo octal, cada dígito soma r = 4, w = 2 e x = 1. O 7 (rwx) é do dono, o primeiro 5 (r-x) é do grupo e o segundo 5 (r-x) é dos outros: rwxr-xr-x.",
+   "porques": [
+    "Isso seria o modo 644.",
+    "Isso seria o modo 777.",
+    "Isso seria o modo 500.",
+    "Isso seria o modo 477 ou 177, que não corresponde ao enunciado."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "linux",
+    "chmod",
+    "permissões"
+   ]
+  },
+  {
+   "enunciado": "No Linux, um arquivo com permissões 640 (rw-r-----) permite:",
+   "certa": "leitura e escrita ao dono, leitura ao grupo e nenhum acesso aos outros usuários",
+   "erradas": [
+    "leitura e escrita ao dono, e leitura aos outros usuários, e nenhum acesso ao grupo",
+    "leitura, escrita e execução ao dono, e leitura ao grupo e aos outros",
+    "leitura ao dono, escrita ao grupo e execução aos outros usuários",
+    "leitura e escrita ao dono e ao grupo, e nenhum acesso aos outros"
+   ],
+   "explicacao": "O 6 (rw-) vale para o dono, o 4 (r--) para o grupo e o 0 (---) para os outros usuários.",
+   "porques": [
+    "Os outros usuários não têm acesso, e o grupo tem leitura.",
+    "Não há permissão de execução em 640.",
+    "Os dígitos não correspondem a essa distribuição.",
+    "O grupo tem apenas leitura, e não escrita."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "linux",
+    "chmod",
+    "permissões"
+   ]
+  },
+  {
+   "enunciado": "No shell do Linux, o comando ls | grep txt:",
+   "certa": "envia a saída do ls como entrada do grep, que filtra \"txt\"",
+   "erradas": [
+    "grava a saída do ls em um arquivo chamado grep, no diretório atual",
+    "executa o grep em todos os arquivos e depois executa o ls separadamente",
+    "exclui todos os arquivos cujo nome contenha \"txt\" do diretório atual",
+    "copia os arquivos de nome \"txt\" para o diretório do usuário"
+   ],
+   "explicacao": "O pipe (|) liga a saída padrão de um comando à entrada padrão do próximo. O redirecionamento > grava em arquivo (sobrescrevendo), e >> acrescenta.",
+   "porques": [
+    "Gravar em arquivo seria feito com o redirecionamento >.",
+    "O pipe encadeia os comandos, e não os executa de modo independente.",
+    "O comando apenas lista e filtra, sem excluir.",
+    "O comando não copia arquivos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "linux",
+    "pipe",
+    "shell",
+    "grep"
+   ]
+  },
+  {
+   "enunciado": "No Linux, o comando df -h:",
+   "certa": "mostra o espaço usado e livre nos sistemas de arquivos montados",
+   "erradas": [
+    "lista os processos em execução, com o consumo de CPU e de memória de cada um",
+    "mostra o tamanho dos arquivos de um diretório, em ordem alfabética",
+    "exibe o endereço IP e a máscara de rede das interfaces do computador",
+    "encerra um processo, por meio do envio de um sinal ao seu PID"
+   ],
+   "explicacao": "O df (disk free) informa o uso de espaço por sistema de arquivos, e a opção -h exibe em unidades legíveis (KB, MB e GB). O du mostra o uso por arquivos e diretórios; o ps lista processos; o kill envia sinais.",
+   "porques": [
+    "Isso descreve o ps ou o top.",
+    "O tamanho por diretório é mostrado pelo du.",
+    "Isso descreve o ip addr ou o ifconfig.",
+    "Isso descreve o kill."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "linux",
+    "df",
+    "comandos"
+   ]
+  },
+  {
+   "enunciado": "No Linux, o diretório /etc é usado para armazenar:",
+   "certa": "os arquivos de configuração do sistema e dos serviços instalados",
+   "erradas": [
+    "os arquivos de dispositivos, como discos e terminais do sistema",
+    "os dados pessoais e as configurações de cada usuário comum",
+    "os arquivos de log e outros dados que mudam constantemente",
+    "os programas executáveis básicos, usados na inicialização do sistema"
+   ],
+   "explicacao": "Pela hierarquia FHS: /etc guarda configurações; /dev, os arquivos de dispositivos; /home, os dados dos usuários; /var, dados variáveis como logs; /bin e /sbin, os executáveis básicos.",
+   "porques": [
+    "Isso descreve o /dev.",
+    "Isso descreve o /home.",
+    "Isso descreve o /var.",
+    "Isso descreve o /bin e o /sbin."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "linux",
+    "diretórios",
+    "fhs"
+   ]
+  },
+  {
+   "enunciado": "Em um script de shell, a linha #!/bin/bash, no início do arquivo, indica:",
+   "certa": "o interpretador que deve executar o script",
+   "erradas": [
+    "um comentário sem efeito, ignorado em qualquer circunstância",
+    "o diretório onde o script deve ser salvo para ser executado",
+    "a permissão de execução, que é concedida ao script automaticamente",
+    "o nome do usuário que será o dono do arquivo do script"
+   ],
+   "explicacao": "A linha #! (shebang) informa ao sistema qual interpretador executará o script. A permissão de execução deve ser dada à parte, por exemplo, com chmod +x.",
+   "porques": [
+    "Embora comece com #, a linha tem função especial.",
+    "O script pode ficar em qualquer diretório.",
+    "A permissão não é dada pelo shebang.",
+    "O shebang não define o dono do arquivo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "linux",
+    "shell",
+    "script"
+   ]
+  },
+  {
+   "enunciado": "No Linux, a entrada de crontab 0 2 * * * /usr/local/bin/backup.sh executa o script:",
+   "certa": "todos os dias, às 2h da manhã",
+   "erradas": [
+    "a cada 2 minutos, durante todos os dias do mês",
+    "uma vez por mês, no dia 2, à meia-noite",
+    "todos os dias, às 0h2, ou seja, dois minutos depois da meia-noite",
+    "somente aos domingos, às 2h da tarde"
+   ],
+   "explicacao": "Os campos do crontab são, na ordem: minuto, hora, dia do mês, mês e dia da semana. Com 0 2 * * *, o minuto é 0 e a hora é 2, em todos os dias.",
+   "porques": [
+    "Para executar a cada 2 minutos, usaria-se */2 * * * *.",
+    "O dia do mês é *, e não 2.",
+    "O 0 é o minuto, e o 2 é a hora, e não o contrário.",
+    "O dia da semana é *, e a hora 2 é de madrugada."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "linux",
+    "cron",
+    "agendamento"
+   ]
+  }
+ ]
+}

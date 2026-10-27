@@ -1,6 +1,6 @@
 {
- "versao": "ec11ea0750",
- "geradoEm": "2026-10-27T15:14:21.033Z",
+ "versao": "09930cc057",
+ "geradoEm": "2026-10-27T15:30:43.075Z",
  "itens": {
   "1027-b1-1": {
    "rotulo": "Segurança da Informação: Conceitos 1",
@@ -13,7 +13,7 @@
     "autenticação"
    ],
    "nivel": "exato",
-   "qtd": 15
+   "qtd": 25
   },
   "1027-b2-1": {
    "rotulo": "SO: Fundamentos 1",
@@ -24,7 +24,7 @@
     "kernel"
    ],
    "nivel": "exato",
-   "qtd": 2
+   "qtd": 13
   },
   "1027-b3-1": {
    "rotulo": "História de MT 9 (Guerra do Paraguai)",
@@ -57,7 +57,7 @@
     "ransomware"
    ],
    "nivel": "exato",
-   "qtd": 18
+   "qtd": 32
   },
   "1028-b2-1": {
    "rotulo": "DevOps 2",
@@ -178,7 +178,7 @@
    "disciplina": "TI",
    "assunto": "Segurança da Informação",
    "nivel": "exato",
-   "qtd": 100
+   "qtd": 148
   },
   "1102-b1-1": {
    "rotulo": "LGPD 2",
@@ -209,7 +209,7 @@
     "assinatura digital"
    ],
    "nivel": "exato",
-   "qtd": 13
+   "qtd": 29
   },
   "1102-b3-1-v3": {
    "rotulo": "Português: Morfologia III",
@@ -241,7 +241,7 @@
     "fuzz"
    ],
    "nivel": "exato",
-   "qtd": 11
+   "qtd": 23
   },
   "1103-b1-2": {
    "rotulo": "Segurança da Informação: Análise de Vulnerabilidades",
@@ -255,7 +255,7 @@
     "fuzz"
    ],
    "nivel": "exato",
-   "qtd": 11
+   "qtd": 23
   },
   "1103-b2-1": {
    "rotulo": "Pentest 2 (tipos)",
@@ -269,7 +269,7 @@
     "fuzz"
    ],
    "nivel": "exato",
-   "qtd": 11
+   "qtd": 23
   },
   "1103-b3-1": {
    "rotulo": "Geografia de MT: Aspectos Naturais 3",
@@ -304,7 +304,7 @@
     "visão computacional"
    ],
    "nivel": "exato",
-   "qtd": 112
+   "qtd": 130
   },
   "1104-b2-1": {
    "rotulo": "IA 3 (Áreas da IA)",
@@ -318,7 +318,7 @@
     "visão computacional"
    ],
    "nivel": "exato",
-   "qtd": 112
+   "qtd": 130
   },
   "1104-b3-1-v2": {
    "rotulo": "História de MT 12 (Cultura Guarani)",
@@ -365,7 +365,7 @@
     "visão computacional"
    ],
    "nivel": "exato",
-   "qtd": 112
+   "qtd": 130
   },
   "1105-b1-2": {
    "rotulo": "Segurança da Informação: Análise de Vulnerabilidades II",
@@ -379,7 +379,7 @@
     "fuzz"
    ],
    "nivel": "exato",
-   "qtd": 11
+   "qtd": 23
   },
   "1105-b2-1": {
    "rotulo": "IA 24 (Aprendizado por Reforço)",
@@ -393,7 +393,7 @@
     "visão computacional"
    ],
    "nivel": "exato",
-   "qtd": 112
+   "qtd": 130
   },
   "1105-b3-1-v2-v3": {
    "rotulo": "Português: Morfologia IV",
@@ -425,8 +425,8 @@
     "transação",
     "acid"
    ],
-   "nivel": "assunto",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 29
   },
   "1106-b1-2": {
    "rotulo": "Banco de Dados: MER 5",
@@ -440,8 +440,8 @@
     "transação",
     "acid"
    ],
-   "nivel": "assunto",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 29
   },
   "1106-b2-1": {
    "rotulo": "Banco de Dados: Modelo Relacional 9",
@@ -455,8 +455,8 @@
     "transação",
     "acid"
    ],
-   "nivel": "assunto",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 29
   },
   "1106-b3-1-v3": {
    "rotulo": "Português: Morfologia V",
@@ -480,7 +480,7 @@
    "rotulo": "30 questões de TI",
    "disciplina": "TI",
    "nivel": "exato",
-   "qtd": 638
+   "qtd": 806
   },
   "1109-b1-1": {
    "rotulo": "LGPD 3",
@@ -510,7 +510,7 @@
     "ids"
    ],
    "nivel": "exato",
-   "qtd": 7
+   "qtd": 16
   },
   "1109-b3-1-v2": {
    "rotulo": "História de MT 13 (Coronelismo)",
@@ -542,7 +542,7 @@
     "visão computacional"
    ],
    "nivel": "exato",
-   "qtd": 112
+   "qtd": 130
   },
   "1110-b2-1": {
    "rotulo": "IA 26 (Deep Learning)",
@@ -556,7 +556,7 @@
     "visão computacional"
    ],
    "nivel": "exato",
-   "qtd": 112
+   "qtd": 130
   },
   "1110-b3-1": {
    "rotulo": "Geografia de MT: Econômicas 1",
@@ -635,7 +635,7 @@
     "visão computacional"
    ],
    "nivel": "exato",
-   "qtd": 112
+   "qtd": 130
   },
   "1112-b2-1": {
    "rotulo": "IA 32 (Visão Computacional)",
@@ -649,7 +649,7 @@
     "visão computacional"
    ],
    "nivel": "exato",
-   "qtd": 112
+   "qtd": 130
   },
   "1112-b3-1": {
    "rotulo": "História de MT 15 (Era Vargas)",
@@ -682,8 +682,8 @@
     "transação",
     "acid"
    ],
-   "nivel": "assunto",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 29
   },
   "1113-b2-1": {
    "rotulo": "Banco de Dados: SQL 16",
@@ -697,8 +697,8 @@
     "transação",
     "acid"
    ],
-   "nivel": "assunto",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 29
   },
   "1113-b3-1-v3": {
    "rotulo": "Legislação: LC 04/90 aula 1",
@@ -719,7 +719,7 @@
    "rotulo": "35 questões de TI",
    "disciplina": "TI",
    "nivel": "exato",
-   "qtd": 638
+   "qtd": 806
   },
   "1116-b1-1": {
    "rotulo": "Big Data: Vs 4",
@@ -858,8 +858,8 @@
     "transação",
     "acid"
    ],
-   "nivel": "assunto",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 29
   },
   "1118-b2-2": {
    "rotulo": "Banco de Dados: Transações 2 (ACID)",
@@ -873,8 +873,8 @@
     "transação",
     "acid"
    ],
-   "nivel": "assunto",
-   "qtd": 5
+   "nivel": "exato",
+   "qtd": 29
   },
   "1118-b3-1": {
    "rotulo": "Geografia de MT: População 1",
@@ -905,8 +905,8 @@
     "multiprogramação",
     "tempo real"
    ],
-   "nivel": "assunto",
-   "qtd": 14
+   "nivel": "exato",
+   "qtd": 3
   },
   "1119-b2-1": {
    "rotulo": "SO: Gerência do Processador 4 (escalonamento)",
@@ -918,7 +918,7 @@
     "round robin"
    ],
    "nivel": "exato",
-   "qtd": 3
+   "qtd": 15
   },
   "1119-b3-1": {
    "rotulo": "História de MT 16 (Política Fundiária)",
@@ -948,7 +948,7 @@
     "thread"
    ],
    "nivel": "exato",
-   "qtd": 9
+   "qtd": 25
   },
   "1120-b2-1": {
    "rotulo": "SO: Gerência de Memória 13",
@@ -960,7 +960,7 @@
     "segmentação"
    ],
    "nivel": "exato",
-   "qtd": 6
+   "qtd": 21
   },
   "1120-b3-1-v2": {
    "rotulo": "Português: Coesão Textual",
@@ -977,7 +977,7 @@
    "rotulo": "35 questões (IA, Dados, SO, SQL)",
    "disciplina": "TI",
    "nivel": "exato",
-   "qtd": 638
+   "qtd": 806
   },
   "1123-b1-1": {
    "rotulo": "SO: Sistema de Arquivos 15",
@@ -988,7 +988,7 @@
     "diretório"
    ],
    "nivel": "exato",
-   "qtd": 3
+   "qtd": 25
   },
   "1123-b2-1": {
    "rotulo": "Linux: Shell 7",
@@ -999,8 +999,8 @@
     "shell",
     "unix"
    ],
-   "nivel": "assunto",
-   "qtd": 14
+   "nivel": "exato",
+   "qtd": 9
   },
   "1123-b3-1": {
    "rotulo": "Português: Pontuação 42",
@@ -1214,7 +1214,7 @@
    "rotulo": "40 questões (ITIL, COBIT, IoT, Blockchain, SO)",
    "disciplina": "TI",
    "nivel": "exato",
-   "qtd": 638
+   "qtd": 806
   },
   "1130-b1-1": {
    "rotulo": "COBIT 7",
@@ -1393,8 +1393,8 @@
     "risco",
     "desastre"
    ],
-   "nivel": "assunto",
-   "qtd": 100
+   "nivel": "exato",
+   "qtd": 12
   },
   "1203-b1-2": {
    "rotulo": "NBR 22313 aula 1",
@@ -1405,8 +1405,8 @@
     "risco",
     "desastre"
    ],
-   "nivel": "assunto",
-   "qtd": 100
+   "nivel": "exato",
+   "qtd": 12
   },
   "1203-b2-1": {
    "rotulo": "DNS/DHCP",
@@ -1417,7 +1417,7 @@
     "dhcp"
    ],
    "nivel": "exato",
-   "qtd": 1
+   "qtd": 9
   },
   "1203-b2-2": {
    "rotulo": "Windows Server AD 8",
@@ -1428,8 +1428,8 @@
     "windows",
     "domínio"
    ],
-   "nivel": "assunto",
-   "qtd": 14
+   "nivel": "exato",
+   "qtd": 7
   },
   "1203-b3-1": {
    "rotulo": "Português: Concordância 65",
@@ -1462,7 +1462,7 @@
     "hash"
    ],
    "nivel": "exato",
-   "qtd": 21
+   "qtd": 35
   },
   "1204-b1-2": {
    "rotulo": "Complexidade 1",
@@ -1474,7 +1474,7 @@
     "algoritmo"
    ],
    "nivel": "exato",
-   "qtd": 51
+   "qtd": 68
   },
   "1204-b2-1": {
    "rotulo": "Python POO 72, 80 e 83",
@@ -1488,7 +1488,7 @@
     "encapsulamento"
    ],
    "nivel": "exato",
-   "qtd": 4
+   "qtd": 15
   },
   "1204-b3-1": {
    "rotulo": "UX/UCD",
@@ -1561,7 +1561,7 @@
    "disciplina": "TI",
    "assunto": "Segurança da Informação",
    "nivel": "exato",
-   "qtd": 100
+   "qtd": 148
   },
   "1208-b2-1": {
    "rotulo": "Revisão de DevOps e Arquitetura (resumos)",
@@ -1580,7 +1580,7 @@
    "disciplina": "TI",
    "assunto": "IA e Dados (Aprendizado de Máquina)",
    "nivel": "exato",
-   "qtd": 112
+   "qtd": 130
   },
   "1209-b2-1": {
    "rotulo": "Revisão de Emergentes e Gestão: ITIL e COBIT (resumos)",
@@ -1599,14 +1599,14 @@
    "disciplina": "TI",
    "assunto": "Banco de Dados",
    "nivel": "exato",
-   "qtd": 5
+   "qtd": 34
   },
   "1210-b2-1": {
    "rotulo": "Revisão de SO e POO",
    "disciplina": "TI",
    "assunto": "Sistemas Operacionais",
    "nivel": "exato",
-   "qtd": 14
+   "qtd": 51
   },
   "1210-b3-1": {
    "rotulo": "Simulado de 30 questões de TI",

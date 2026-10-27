@@ -1,0 +1,285 @@
+{
+ "disciplina": "TI",
+ "assunto": "Banco de Dados",
+ "prefixo": "bds",
+ "tags": [
+  "sql"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Os comandos GRANT e REVOKE da linguagem SQL pertencem à categoria:",
+   "certa": "DCL (Data Control Language)",
+   "erradas": [
+    "DDL (Data Definition Language)",
+    "DML (Data Manipulation Language)",
+    "TCL (Transaction Control Language)",
+    "DQL (Data Query Language)"
+   ],
+   "explicacao": "A DCL controla permissões: GRANT concede e REVOKE retira privilégios. A DDL (CREATE, ALTER, DROP) define estruturas; a DML (INSERT, UPDATE, DELETE) manipula dados; a TCL (COMMIT, ROLLBACK) controla transações; a DQL é a consulta (SELECT).",
+   "porques": [
+    "A DDL trata de criação e alteração de estruturas.",
+    "A DML trata de inclusão, alteração e exclusão de dados.",
+    "A TCL trata de COMMIT e ROLLBACK.",
+    "A DQL trata de consultas, com o SELECT."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "sql",
+    "dcl",
+    "grant"
+   ]
+  },
+  {
+   "enunciado": "Em relação aos comandos DELETE, TRUNCATE e DROP TABLE, é correto afirmar que:",
+   "certa": "DROP TABLE remove a tabela inteira, e o DELETE remove linhas",
+   "erradas": [
+    "DELETE remove a estrutura da tabela, e o DROP TABLE apenas remove as linhas",
+    "TRUNCATE aceita a cláusula WHERE para remover apenas algumas linhas",
+    "os três comandos são equivalentes e produzem exatamente o mesmo resultado",
+    "DROP TABLE remove somente os dados, mantendo a definição das colunas"
+   ],
+   "explicacao": "O DELETE (DML) remove linhas, com ou sem WHERE. O TRUNCATE (DDL em muitos SGBDs) remove todas as linhas de uma vez, sem WHERE. O DROP TABLE remove a tabela inteira, com dados e estrutura.",
+   "porques": [
+    "O DELETE remove linhas, e não a estrutura.",
+    "O TRUNCATE não aceita WHERE, pois remove todas as linhas.",
+    "Os comandos têm efeitos diferentes.",
+    "O DROP TABLE remove também a estrutura."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sql",
+    "delete",
+    "truncate",
+    "drop"
+   ]
+  },
+  {
+   "enunciado": "O LEFT JOIN entre as tabelas A e B retorna:",
+   "certa": "todas as linhas de A, com nulos em B quando não há correspondência",
+   "erradas": [
+    "apenas as linhas de A e de B que têm correspondência na condição de junção",
+    "todas as linhas de B, com valores nulos nas colunas de A sem correspondência",
+    "o produto cartesiano entre A e B, sem considerar a condição de junção",
+    "apenas as linhas de A que não têm correspondência em B"
+   ],
+   "explicacao": "O LEFT JOIN preserva todas as linhas da tabela da esquerda. Sem correspondência, as colunas da direita vêm como NULL. O INNER JOIN retorna só as correspondências, e o RIGHT JOIN preserva a tabela da direita.",
+   "porques": [
+    "Isso descreve o INNER JOIN.",
+    "Isso descreve o RIGHT JOIN.",
+    "Isso descreve o CROSS JOIN.",
+    "Isso é um anti-join, que exige filtrar os nulos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sql",
+    "join",
+    "left join"
+   ]
+  },
+  {
+   "enunciado": "Considere as tabelas A, com a coluna id (valores 1, 2 e 3), e B, com a coluna id_a (valores 1, 1 e 3). O resultado de SELECT COUNT(*) FROM A INNER JOIN B ON A.id = B.id_a é:",
+   "certa": "3",
+   "erradas": [
+    "2",
+    "4",
+    "6",
+    "9"
+   ],
+   "explicacao": "O id 1 de A corresponde a duas linhas de B (1 e 1), o id 3 corresponde a uma, e o id 2 não corresponde a nenhuma. Total: 2 + 1 = 3 linhas. O produto cartesiano teria 9.",
+   "porques": [
+    "Esse valor ignora uma das linhas correspondentes de B.",
+    "Esse valor não corresponde às ligações da condição.",
+    "Esse valor não corresponde às ligações da condição.",
+    "Esse é o número de linhas do produto cartesiano (3 x 3)."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sql",
+    "inner join",
+    "count"
+   ]
+  },
+  {
+   "enunciado": "Em uma consulta SQL, a diferença entre as cláusulas WHERE e HAVING é que o:",
+   "certa": "WHERE filtra linhas antes do agrupamento, e o HAVING filtra os grupos depois dele",
+   "erradas": [
+    "HAVING filtra linhas antes do agrupamento, e o WHERE filtra os grupos depois dele",
+    "WHERE só funciona com funções de agregação, e o HAVING com colunas simples",
+    "HAVING substitui o GROUP BY, e funciona somente sem agrupamento",
+    "WHERE e HAVING têm função idêntica, e podem ser trocados em qualquer consulta"
+   ],
+   "explicacao": "O WHERE restringe as linhas que entram no agrupamento e não aceita funções de agregação. O HAVING filtra os grupos formados pelo GROUP BY e pode usar agregações, como COUNT e SUM.",
+   "porques": [
+    "Os papéis estão invertidos.",
+    "O WHERE não aceita funções de agregação.",
+    "O HAVING é usado com o GROUP BY, e não o substitui.",
+    "As cláusulas atuam em momentos distintos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sql",
+    "where",
+    "having",
+    "group by"
+   ]
+  },
+  {
+   "enunciado": "Dada a tabela EMP(nome, depto) com os registros (A,10), (B,10), (C,20), (D,30), (E,30) e (F,30), a consulta SELECT depto FROM EMP GROUP BY depto HAVING COUNT(*) > 1 retorna:",
+   "certa": "os departamentos 10 e 30",
+   "erradas": [
+    "apenas o departamento 30",
+    "os departamentos 10, 20 e 30",
+    "apenas os departamentos 20 e 30",
+    "nenhum departamento, pois não há registros repetidos"
+   ],
+   "explicacao": "O GROUP BY gera os grupos 10 (2 linhas), 20 (1 linha) e 30 (3 linhas). O HAVING COUNT(*) > 1 mantém os grupos com mais de uma linha: 10 e 30.",
+   "porques": [
+    "O departamento 10 também tem mais de um funcionário.",
+    "O departamento 20 tem só um funcionário, e é filtrado.",
+    "O departamento 10 também atende à condição.",
+    "Há departamentos com mais de uma linha."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sql",
+    "group by",
+    "having",
+    "count"
+   ]
+  },
+  {
+   "enunciado": "Em uma tabela T, a coluna valor tem os valores 10, NULL, 20 e NULL. O resultado de SELECT COUNT(*), COUNT(valor), AVG(valor) FROM T é:",
+   "certa": "4, 2 e 15",
+   "erradas": [
+    "4, 4 e 7,5",
+    "2, 2 e 15",
+    "4, 4 e 15",
+    "2, 4 e 7,5"
+   ],
+   "explicacao": "COUNT(*) conta todas as linhas (4). COUNT(valor) e AVG(valor) ignoram os nulos: contam 2 valores, e a média é (10 + 20) / 2 = 15.",
+   "porques": [
+    "O COUNT(valor) ignora os nulos, e a média não os considera como zero.",
+    "O COUNT(*) conta todas as linhas, inclusive as com nulos.",
+    "O COUNT(valor) conta apenas os valores não nulos.",
+    "O COUNT(*) conta as 4 linhas, e o AVG ignora os nulos."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "sql",
+    "null",
+    "count",
+    "avg"
+   ]
+  },
+  {
+   "enunciado": "Para selecionar as linhas em que a coluna telefone não tem valor (é nula), a condição correta em SQL é:",
+   "certa": "WHERE telefone IS NULL",
+   "erradas": [
+    "WHERE telefone = NULL",
+    "WHERE telefone = ''",
+    "WHERE telefone == NULL",
+    "WHERE telefone LIKE NULL"
+   ],
+   "explicacao": "NULL representa a ausência de valor, e comparações com =, <> ou LIKE resultam em desconhecido, e não em verdadeiro. Por isso, usa-se IS NULL ou IS NOT NULL.",
+   "porques": [
+    "A comparação com = NULL nunca é verdadeira.",
+    "A string vazia é diferente de NULL.",
+    "O operador == não existe no SQL padrão.",
+    "O LIKE com NULL resulta em desconhecido."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "sql",
+    "null"
+   ]
+  },
+  {
+   "enunciado": "A diferença entre UNION e UNION ALL em SQL é que o:",
+   "certa": "UNION elimina as duplicadas, e o UNION ALL as mantém",
+   "erradas": [
+    "UNION mantém as linhas duplicadas, e o UNION ALL as elimina",
+    "UNION junta colunas de tabelas distintas, e o UNION ALL junta linhas",
+    "UNION exige que as tabelas tenham o mesmo nome, e o UNION ALL não",
+    "UNION ALL só funciona com tabelas que não tenham chave primária"
+   ],
+   "explicacao": "Os dois combinam resultados de consultas com o mesmo número e tipos compatíveis de colunas. O UNION remove duplicatas (com custo adicional de ordenação), e o UNION ALL mantém todas as linhas.",
+   "porques": [
+    "Os papéis estão invertidos.",
+    "Ambos juntam linhas, e não colunas.",
+    "Os nomes das tabelas não precisam ser iguais.",
+    "Não há restrição relacionada à chave primária."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sql",
+    "union"
+   ]
+  },
+  {
+   "enunciado": "Em um banco de dados relacional, um índice:",
+   "certa": "acelera as buscas, mas ocupa espaço e custa nas escritas",
+   "erradas": [
+    "acelera as buscas e também as escritas, sem custo adicional de espaço",
+    "substitui a chave primária e dispensa a unicidade dos valores",
+    "é uma cópia de segurança da tabela, mantida em um servidor remoto",
+    "impede que os dados da tabela sejam alterados por outros usuários"
+   ],
+   "explicacao": "O índice (por exemplo, uma árvore B+) permite localizar linhas sem varrer a tabela, mas precisa ser atualizado a cada INSERT, UPDATE e DELETE, o que ocupa espaço e custa desempenho nas escritas.",
+   "porques": [
+    "O índice tem custo de espaço e de atualização.",
+    "O índice não substitui a chave primária.",
+    "O índice não é um backup.",
+    "O índice não bloqueia alterações."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sql",
+    "índice"
+   ]
+  },
+  {
+   "enunciado": "Uma view (visão) comum em um banco de dados relacional é:",
+   "certa": "uma tabela virtual definida por uma consulta",
+   "erradas": [
+    "uma cópia física da tabela, atualizada apenas uma vez por dia",
+    "um índice que acelera o acesso às colunas da chave primária",
+    "um backup incremental, mantido no mesmo servidor do banco de dados",
+    "um tipo de dado especial, usado para armazenar imagens e vídeos"
+   ],
+   "explicacao": "A view é uma consulta nomeada que se comporta como uma tabela. Ela simplifica consultas e restringe o acesso a colunas e linhas, e os dados vêm das tabelas-base. A materialized view, por outro lado, armazena o resultado.",
+   "porques": [
+    "Isso descreve algo parecido com uma materialized view, e não com a view comum.",
+    "A view não é um índice.",
+    "A view não é um backup.",
+    "A view não é um tipo de dado."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sql",
+    "view"
+   ]
+  },
+  {
+   "enunciado": "Um trigger (gatilho) em um banco de dados é:",
+   "certa": "um código executado automaticamente em resposta a INSERT, UPDATE ou DELETE",
+   "erradas": [
+    "uma consulta que o usuário precisa chamar manualmente por meio de um comando",
+    "uma estrutura que guarda cópias das linhas excluídas de forma permanente",
+    "uma restrição que impede a inclusão de valores duplicados em uma coluna",
+    "um índice usado para ordenar os resultados das consultas mais frequentes"
+   ],
+   "explicacao": "O trigger é disparado pelo SGBD, antes ou depois de um evento de manipulação de dados, e é usado para auditoria, validações e regras de negócio. A stored procedure, por sua vez, é chamada explicitamente.",
+   "porques": [
+    "Isso descreve uma stored procedure.",
+    "Um trigger não é uma estrutura de arquivamento.",
+    "Isso descreve a restrição UNIQUE.",
+    "Um trigger não é um índice."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sql",
+    "trigger"
+   ]
+  }
+ ]
+}

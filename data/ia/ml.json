@@ -1,0 +1,418 @@
+{
+ "disciplina": "TI",
+ "assunto": "IA e Dados (Aprendizado de Máquina)",
+ "prefixo": "ml",
+ "tags": [
+  "inteligência artificial",
+  "aprendizado"
+ ],
+ "questoes": [
+  {
+   "enunciado": "No aprendizado supervisionado, o modelo é treinado com:",
+   "certa": "dados rotulados, em que cada entrada tem a saída esperada",
+   "erradas": [
+    "dados sem nenhum rótulo, em busca de padrões ocultos nos exemplos",
+    "um ambiente de interação, em que recebe recompensas e penalidades",
+    "regras escritas manualmente por especialistas, sem exemplos de dados",
+    "apenas dados de teste, sem nenhuma etapa de ajuste dos parâmetros"
+   ],
+   "explicacao": "No aprendizado supervisionado, o algoritmo aprende a mapear entradas em saídas a partir de exemplos rotulados, como em classificação e regressão. O não supervisionado trabalha sem rótulos, e o por reforço usa recompensas.",
+   "porques": [
+    "Isso descreve o aprendizado não supervisionado.",
+    "Isso descreve o aprendizado por reforço.",
+    "Isso descreve sistemas baseados em regras, e não aprendizado de máquina.",
+    "Treinar exige dados de treinamento."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "aprendizado supervisionado",
+    "aprendizado de máquina"
+   ]
+  },
+  {
+   "enunciado": "Um algoritmo agrupa clientes de uma loja em segmentos semelhantes, sem que haja categorias previamente rotuladas. Trata-se de:",
+   "certa": "aprendizado não supervisionado, na tarefa de agrupamento (clustering)",
+   "erradas": [
+    "aprendizado supervisionado, na tarefa de classificação binária",
+    "aprendizado supervisionado, na tarefa de regressão linear",
+    "aprendizado por reforço, com um agente que recebe recompensas",
+    "aprendizado supervisionado, na tarefa de detecção de objetos em imagens"
+   ],
+   "explicacao": "Sem rótulos prévios, o algoritmo descobre grupos por similaridade, como no k-means. Isso é aprendizado não supervisionado (clustering).",
+   "porques": [
+    "A classificação exige categorias rotuladas.",
+    "A regressão prevê um valor contínuo e exige rótulos.",
+    "Não há agente nem recompensa no caso.",
+    "A detecção de objetos é supervisionada e envolve imagens."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "aprendizado não supervisionado",
+    "clustering",
+    "k-means"
+   ]
+  },
+  {
+   "enunciado": "Em aprendizado de máquina, prever o valor de venda de um imóvel a partir de sua área e localização é um problema de:",
+   "certa": "regressão, pois a saída é um valor numérico contínuo",
+   "erradas": [
+    "classificação, pois a saída é uma categoria entre as possíveis",
+    "agrupamento, pois não existem rótulos associados aos imóveis",
+    "redução de dimensionalidade, pois o objetivo é apenas simplificar os dados",
+    "aprendizado por reforço, pois há um agente interagindo com o ambiente"
+   ],
+   "explicacao": "Quando a saída é um número contínuo (preço), o problema é de regressão. Quando a saída é uma categoria (por exemplo, spam ou não spam), é de classificação.",
+   "porques": [
+    "A classificação prevê categorias.",
+    "O agrupamento não usa rótulos, e aqui há preços conhecidos.",
+    "A redução de dimensionalidade não prevê valores.",
+    "Não há agente com recompensas."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "regressão",
+    "aprendizado supervisionado"
+   ]
+  },
+  {
+   "enunciado": "O overfitting (sobreajuste) ocorre quando um modelo:",
+   "certa": "se ajusta demais ao treino e generaliza mal para dados novos",
+   "erradas": [
+    "tem desempenho ruim tanto nos dados de treino quanto nos de teste",
+    "é treinado com poucos dados, mas generaliza bem em qualquer situação",
+    "não consegue ser treinado, por falta de capacidade computacional",
+    "apresenta o mesmo erro, qualquer que seja o conjunto de dados usado"
+   ],
+   "explicacao": "No overfitting, o modelo memoriza ruídos e particularidades do treino: alto desempenho no treino e baixo no teste. A regularização, mais dados e a validação cruzada ajudam a evitá-lo. O desempenho ruim nos dois conjuntos é o underfitting.",
+   "porques": [
+    "Isso descreve o underfitting (subajuste).",
+    "Overfitting significa generalização ruim.",
+    "Não se trata de limitação computacional.",
+    "No overfitting, os erros em treino e teste são diferentes."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "overfitting",
+    "generalização"
+   ]
+  },
+  {
+   "enunciado": "A função do conjunto de teste, na divisão dos dados em treino, validação e teste, é:",
+   "certa": "avaliar o desempenho final do modelo em dados que ele nunca viu",
+   "erradas": [
+    "ajustar os pesos do modelo durante a fase de treinamento",
+    "escolher e ajustar os hiperparâmetros durante o desenvolvimento",
+    "aumentar a quantidade de dados usados no treinamento do modelo",
+    "substituir o conjunto de treino quando houver poucos dados"
+   ],
+   "explicacao": "O conjunto de treino ajusta os parâmetros; o de validação orienta a escolha de hiperparâmetros e o ajuste do modelo; o de teste, usado uma única vez ao final, estima o desempenho real em dados novos.",
+   "porques": [
+    "Isso é a função do conjunto de treino.",
+    "Isso é a função do conjunto de validação.",
+    "O teste não amplia o treino.",
+    "O teste não substitui o treino, e não deve ser usado para treinar."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "validação",
+    "teste",
+    "aprendizado de máquina"
+   ]
+  },
+  {
+   "enunciado": "Um classificador, em um conjunto de testes, obteve 40 verdadeiros positivos (VP), 10 falsos positivos (FP) e 20 falsos negativos (FN). Sua precisão e seu recall são, aproximadamente:",
+   "certa": "precisão de 0,80 e recall de 0,67",
+   "erradas": [
+    "precisão de 0,67 e recall de 0,80",
+    "precisão de 0,80 e recall de 0,80",
+    "precisão de 0,50 e recall de 0,67",
+    "precisão de 0,67 e recall de 0,67"
+   ],
+   "explicacao": "Precisão = VP / (VP + FP) = 40 / 50 = 0,80. Recall = VP / (VP + FN) = 40 / 60 ≈ 0,67.",
+   "porques": [
+    "Os valores estão trocados.",
+    "O recall é 40 / 60, e não 0,80.",
+    "A precisão é 40 / 50, e não 0,50.",
+    "A precisão é 0,80, e não 0,67."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "métricas",
+    "precisão",
+    "recall"
+   ]
+  },
+  {
+   "enunciado": "Na avaliação de modelos de classificação, o F1-score é:",
+   "certa": "a média harmônica entre a precisão e o recall",
+   "erradas": [
+    "a média aritmética entre a acurácia e a especificidade",
+    "a razão entre os verdadeiros positivos e o total de exemplos",
+    "o produto entre a taxa de falsos positivos e a de falsos negativos",
+    "a diferença entre a precisão e o recall, em módulo"
+   ],
+   "explicacao": "O F1 = 2 x (precisão x recall) / (precisão + recall). Ele equilibra os dois, sendo útil em dados desbalanceados.",
+   "porques": [
+    "Não é a média aritmética de acurácia e especificidade.",
+    "Isso se parece com a acurácia, e não com o F1.",
+    "Não é um produto de taxas de erro.",
+    "Não é a diferença entre as duas métricas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "métricas",
+    "f1-score"
+   ]
+  },
+  {
+   "enunciado": "Em um problema de detecção de fraude, apenas 1% das transações são fraudulentas. Um modelo que classifica todas como legítimas tem acurácia de 99%, mas é inútil. Isso mostra que:",
+   "certa": "a acurácia pode enganar em dados desbalanceados; use recall, precisão ou F1",
+   "erradas": [
+    "a acurácia é sempre a melhor métrica, qualquer que seja o problema",
+    "o modelo é excelente, pois acerta quase todas as transações",
+    "o recall do modelo é de 100%, pois não há falsos positivos",
+    "o problema se resolve, necessariamente, com um modelo mais simples"
+   ],
+   "explicacao": "Com classes desbalanceadas, prever sempre a maioria dá acurácia alta, mas recall zero para a classe de interesse (fraude). Por isso, usam-se métricas como recall, precisão, F1 e a curva PR.",
+   "porques": [
+    "A acurácia pode ser enganosa nesse caso.",
+    "O modelo não detecta nenhuma fraude.",
+    "O recall das fraudes é 0%, pois nenhuma foi detectada.",
+    "A solução não depende só de simplificar o modelo."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "métricas",
+    "acurácia",
+    "dados desbalanceados"
+   ]
+  },
+  {
+   "enunciado": "O algoritmo k-means:",
+   "certa": "agrupa os dados em k grupos, atribuindo cada ponto ao centroide mais próximo",
+   "erradas": [
+    "classifica os dados por meio de perguntas sobre atributos, em forma de árvore",
+    "ajusta uma reta aos dados para prever um valor numérico contínuo",
+    "reduz o número de atributos, mantendo o máximo da variância dos dados",
+    "aprende por tentativa e erro, em um ambiente com recompensas"
+   ],
+   "explicacao": "O k-means é um algoritmo de agrupamento (não supervisionado): atribui os pontos ao centroide mais próximo e recalcula os centroides, repetindo até a convergência. O número k é definido previamente.",
+   "porques": [
+    "Isso descreve a árvore de decisão.",
+    "Isso descreve a regressão linear.",
+    "Isso descreve o PCA.",
+    "Isso descreve o aprendizado por reforço."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "k-means",
+    "clustering"
+   ]
+  },
+  {
+   "enunciado": "O treinamento de uma rede neural artificial geralmente utiliza o algoritmo de retropropagação (backpropagation) com o gradiente descendente para:",
+   "certa": "ajustar os pesos da rede, reduzindo o erro medido pela função de perda",
+   "erradas": [
+    "escolher o número de camadas e de neurônios, que o algoritmo define sozinho",
+    "converter os dados de entrada em imagens para a rede neural processar",
+    "armazenar todos os exemplos de treino na memória da rede neural",
+    "aumentar o número de exemplos, copiando os mais difíceis de classificar"
+   ],
+   "explicacao": "A retropropagação calcula o gradiente da perda em relação aos pesos, e o gradiente descendente atualiza os pesos na direção que reduz o erro. A arquitetura (camadas e neurônios) é definida pelo projetista.",
+   "porques": [
+    "O número de camadas é um hiperparâmetro, escolhido pelo projetista.",
+    "A conversão em imagens não faz parte do algoritmo.",
+    "A rede aprende pesos, e não memoriza todos os exemplos.",
+    "O aumento de dados é uma técnica à parte."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "rede neural",
+    "backpropagation",
+    "gradiente descendente"
+   ]
+  },
+  {
+   "enunciado": "As redes neurais convolucionais (CNN) são muito usadas em visão computacional porque:",
+   "certa": "extraem automaticamente características das imagens, por meio de filtros convolucionais",
+   "erradas": [
+    "exigem que as características das imagens sejam definidas manualmente por especialistas",
+    "funcionam apenas com texto, e não com dados de imagens ou vídeos",
+    "dispensam o treinamento, pois já vêm com todos os pesos definidos",
+    "só classificam imagens em preto e branco, de pequena resolução"
+   ],
+   "explicacao": "As CNNs aplicam filtros que detectam bordas, texturas e formas, em camadas sucessivas, aprendendo as características relevantes. Servem para classificação, detecção e segmentação de imagens.",
+   "porques": [
+    "As CNNs aprendem as características automaticamente.",
+    "As CNNs são usadas principalmente em imagens e vídeos.",
+    "As CNNs precisam ser treinadas.",
+    "As CNNs processam imagens coloridas e de alta resolução."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "visão computacional",
+    "cnn",
+    "rede neural"
+   ]
+  },
+  {
+   "enunciado": "No processamento de linguagem natural (PLN), a tokenização consiste em:",
+   "certa": "dividir o texto em unidades menores, como palavras ou subpalavras",
+   "erradas": [
+    "traduzir o texto automaticamente para outro idioma de forma direta",
+    "remover todos os verbos do texto para reduzir o tamanho do vocabulário",
+    "converter o texto em áudio, por meio de um sintetizador de voz",
+    "classificar o sentimento do texto como positivo ou negativo"
+   ],
+   "explicacao": "A tokenização é uma etapa inicial do PLN: o texto é segmentado em tokens (palavras, subpalavras ou caracteres), que são mapeados em números para o modelo processar.",
+   "porques": [
+    "Isso descreve a tradução automática.",
+    "A tokenização não remove verbos.",
+    "Isso descreve a síntese de voz.",
+    "Isso descreve a análise de sentimentos."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "linguagem natural",
+    "pln",
+    "tokenização"
+   ]
+  },
+  {
+   "enunciado": "Os embeddings (vetores de palavras) são úteis em PLN porque:",
+   "certa": "representam palavras como vetores, com significados parecidos próximos",
+   "erradas": [
+    "armazenam o texto original em um formato compactado, sem perda de informações",
+    "traduzem as palavras para um código numérico fixo, sem nenhum significado",
+    "substituem o treinamento do modelo, que passa a não ser mais necessário",
+    "garantem que o modelo nunca produza respostas incorretas"
+   ],
+   "explicacao": "Embeddings mapeiam palavras (ou frases) em vetores densos, em que a distância reflete a similaridade semântica. Isso permite aos modelos generalizar o significado.",
+   "porques": [
+    "Embeddings não são compactação de texto.",
+    "Os vetores aprendidos têm relação com o significado.",
+    "O modelo ainda precisa ser treinado.",
+    "Nenhuma técnica garante a ausência de erros."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "linguagem natural",
+    "embeddings",
+    "pln"
+   ]
+  },
+  {
+   "enunciado": "Nos modelos do tipo Transformer, usados nos grandes modelos de linguagem (LLMs), o mecanismo de atenção (self-attention) permite:",
+   "certa": "ponderar a relevância de cada token da sequência em relação aos demais",
+   "erradas": [
+    "processar o texto sempre da esquerda para a direita, palavra por palavra, de forma isolada",
+    "dispensar o uso de dados de treinamento em grandes volumes de texto",
+    "guardar de forma permanente tudo o que o usuário já conversou com o modelo",
+    "garantir que cada resposta seja baseada em fatos verificados"
+   ],
+   "explicacao": "A autoatenção calcula, para cada token, pesos de relevância em relação aos demais tokens do contexto, e captura dependências de longa distância e permite o processamento paralelo.",
+   "porques": [
+    "O Transformer processa as relações entre os tokens em paralelo, e não apenas em sequência isolada.",
+    "Os LLMs são treinados com grandes volumes de dados.",
+    "O contexto do modelo é limitado, e não há memória permanente por padrão.",
+    "A atenção não garante veracidade, e o modelo pode alucinar."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "transformers",
+    "llm",
+    "linguagem natural"
+   ]
+  },
+  {
+   "enunciado": "A técnica RAG (Retrieval-Augmented Generation) consiste em:",
+   "certa": "recuperar documentos relevantes e dá-los ao modelo para fundamentar a resposta",
+   "erradas": [
+    "treinar o modelo de linguagem novamente, do zero, a cada nova pergunta feita",
+    "gerar a resposta sem consultar nenhuma fonte externa, só a partir da memória do modelo",
+    "reduzir o tamanho do modelo, descartando as camadas mais profundas",
+    "classificar as imagens recebidas antes de enviá-las ao modelo"
+   ],
+   "explicacao": "No RAG, uma busca (em uma base vetorial, por exemplo) traz trechos relevantes ao contexto do prompt, e o modelo gera a resposta com base neles. Isso reduz as alucinações e permite o uso de dados atualizados sem retreinar o modelo.",
+   "porques": [
+    "O RAG não retreina o modelo a cada pergunta.",
+    "O RAG consulta fontes externas, ao contrário dessa descrição.",
+    "O RAG não altera a estrutura do modelo.",
+    "O RAG trata de recuperação de textos, e não de classificar imagens."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "rag",
+    "llm",
+    "inteligência artificial"
+   ]
+  },
+  {
+   "enunciado": "O viés algorítmico em um sistema de IA pode ocorrer, principalmente, quando:",
+   "certa": "os dados de treinamento refletem preconceitos ou sub-representam grupos",
+   "erradas": [
+    "o computador usado no treinamento é de um fabricante diferente do do usuário",
+    "o modelo é treinado com um volume muito grande de dados de diferentes origens",
+    "o sistema utiliza uma linguagem de programação de código aberto",
+    "o modelo é implantado em um servidor de nuvem, e não em um local"
+   ],
+   "explicacao": "Se os dados refletem desigualdades históricas ou não representam bem todos os grupos, o modelo tende a reproduzir ou amplificar essas distorções, o que causa decisões discriminatórias. Auditorias, dados representativos e explicabilidade ajudam a mitigar.",
+   "porques": [
+    "O fabricante do computador não gera viés.",
+    "Um grande volume, por si só, não implica viés, que depende da qualidade e da representatividade dos dados.",
+    "A linguagem de programação não é a causa.",
+    "O local de implantação não é a causa."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "viés",
+    "ética",
+    "inteligência artificial"
+   ]
+  },
+  {
+   "enunciado": "Uma árvore de decisão, em aprendizado de máquina:",
+   "certa": "divide os dados por perguntas sobre os atributos, e é fácil de interpretar",
+   "erradas": [
+    "agrupa os dados em k grupos, a partir de centroides escolhidos",
+    "ajusta camadas de neurônios, em que os pesos são atualizados por retropropagação",
+    "projeta os dados em novos eixos, para reduzir a dimensionalidade",
+    "só funciona com variáveis numéricas contínuas, e não com categorias"
+   ],
+   "explicacao": "A árvore de decisão cria regras do tipo se-então a partir de testes sobre os atributos, em estrutura hierárquica. É interpretável e funciona com atributos numéricos e categóricos. Combinações de árvores formam as florestas aleatórias.",
+   "porques": [
+    "Isso descreve o k-means.",
+    "Isso descreve uma rede neural.",
+    "Isso descreve o PCA.",
+    "Árvores aceitam também atributos categóricos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "árvore de decisão",
+    "aprendizado supervisionado"
+   ]
+  },
+  {
+   "enunciado": "A técnica PCA (Análise de Componentes Principais) é usada, principalmente, para:",
+   "certa": "reduzir a dimensionalidade, mantendo a maior parte da variância",
+   "erradas": [
+    "classificar os dados em categorias previamente rotuladas pelo usuário",
+    "agrupar os dados em k grupos de pontos próximos entre si",
+    "prever valores numéricos por meio de uma função de regressão linear",
+    "gerar textos novos a partir de um conjunto de exemplos"
+   ],
+   "explicacao": "O PCA projeta os dados em novos eixos (componentes principais) que capturam a maior variância, e permite reduzir o número de atributos com pouca perda de informação.",
+   "porques": [
+    "A classificação é outra tarefa, e o PCA não é supervisionado.",
+    "O agrupamento é feito por outros algoritmos, como o k-means.",
+    "A regressão prevê valores, e o PCA não prevê.",
+    "A geração de textos é feita por modelos generativos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "pca",
+    "redução de dimensionalidade"
+   ]
+  }
+ ]
+}

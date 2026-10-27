@@ -1,0 +1,243 @@
+{
+ "disciplina": "TI",
+ "assunto": "Banco de Dados",
+ "prefixo": "bdm",
+ "tags": [
+  "relacional",
+  "entidade",
+  "normalização"
+ ],
+ "questoes": [
+  {
+   "enunciado": "No modelo entidade-relacionamento, o relacionamento entre ALUNO e DISCIPLINA, em que um aluno cursa várias disciplinas e cada disciplina tem vários alunos, tem cardinalidade:",
+   "certa": "N:N, resolvida no modelo relacional com uma tabela associativa",
+   "erradas": [
+    "1:1, resolvida com a fusão das duas entidades em uma única tabela",
+    "1:N, resolvida com a chave estrangeira na tabela ALUNO apenas",
+    "N:1, resolvida com a chave estrangeira na tabela DISCIPLINA apenas",
+    "0:0, pois não existe relação entre as duas entidades do modelo"
+   ],
+   "explicacao": "Quando cada ocorrência de uma entidade se relaciona com várias da outra e vice-versa, a cardinalidade é N:N. No modelo relacional, cria-se uma tabela associativa (por exemplo, MATRICULA) com as chaves estrangeiras das duas entidades.",
+   "porques": [
+    "O relacionamento 1:1 não descreve o caso.",
+    "Uma chave estrangeira só em ALUNO representaria um vínculo 1:N.",
+    "Uma chave estrangeira só em DISCIPLINA representaria um vínculo N:1.",
+    "Há relação entre as entidades."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "mer",
+    "cardinalidade",
+    "entidade",
+    "relacional"
+   ]
+  },
+  {
+   "enunciado": "No mapeamento do modelo entidade-relacionamento para o modelo relacional, um atributo multivalorado, como os vários telefones de um cliente, deve ser:",
+   "certa": "transformado em tabela separada, ligada ao cliente por chave estrangeira",
+   "erradas": [
+    "armazenado em uma única coluna, com os valores separados por vírgula",
+    "descartado do modelo, por não ser permitido em bancos relacionais",
+    "convertido em uma chave primária da tabela CLIENTE, no lugar do código",
+    "mantido como está, pois o modelo relacional aceita atributos multivalorados"
+   ],
+   "explicacao": "Os atributos multivalorados violam a 1FN. Por isso, cria-se uma tabela (por exemplo, TELEFONE_CLIENTE) com a chave do cliente e o telefone, com uma linha por valor.",
+   "porques": [
+    "Valores separados por vírgula na mesma coluna violam a 1FN.",
+    "O atributo não é descartado: ele é representado em outra tabela.",
+    "Telefone não identifica o cliente, e não substitui a chave primária.",
+    "O modelo relacional exige valores atômicos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "mer",
+    "atributo multivalorado",
+    "1fn",
+    "entidade"
+   ]
+  },
+  {
+   "enunciado": "No modelo relacional, a chave primária de uma tabela:",
+   "certa": "identifica cada linha de forma única e não admite valores nulos",
+   "erradas": [
+    "pode ter valores repetidos, desde que a linha tenha algum valor diferente",
+    "referencia a chave primária de outra tabela, mantendo a integridade",
+    "é um índice opcional, usado apenas para acelerar as consultas",
+    "pode ter valores nulos, desde que em apenas uma linha da tabela"
+   ],
+   "explicacao": "A chave primária (PK) identifica unicamente cada tupla, e seus valores são únicos e não nulos. A referência a outra tabela é feita por uma chave estrangeira.",
+   "porques": [
+    "Valores repetidos violam a unicidade.",
+    "Isso descreve a chave estrangeira.",
+    "A PK não é opcional, e define a identidade da linha.",
+    "A PK não aceita nulos."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "chave primária",
+    "relacional"
+   ]
+  },
+  {
+   "enunciado": "A integridade referencial garante que:",
+   "certa": "cada chave estrangeira aponte para uma chave existente, ou seja nula",
+   "erradas": [
+    "toda tabela tenha uma chave primária formada por um único atributo",
+    "todo atributo da tabela tenha um tipo de dado numérico ou textual",
+    "toda consulta SQL retorne, no máximo, uma linha por tabela consultada",
+    "toda transação seja executada completamente ou não seja executada"
+   ],
+   "explicacao": "A integridade referencial impede referências inválidas: não se pode inserir uma chave estrangeira sem correspondente, nem excluir uma linha referenciada, a menos que haja regra de cascata.",
+   "porques": [
+    "A chave primária pode ser composta.",
+    "Isso trata da integridade de domínio, e não da referencial.",
+    "A integridade não limita o número de linhas retornadas.",
+    "Isso descreve a atomicidade (ACID)."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "integridade referencial",
+    "chave estrangeira",
+    "relacional"
+   ]
+  },
+  {
+   "enunciado": "Uma tabela está na Primeira Forma Normal (1FN) quando:",
+   "certa": "todos os atributos são atômicos, sem grupos repetidos",
+   "erradas": [
+    "não possui dependências parciais em relação à chave primária composta",
+    "não possui dependências transitivas entre atributos não chave",
+    "possui todos os atributos dependentes de uma chave candidata da tabela",
+    "possui índices em todas as colunas usadas em consultas frequentes"
+   ],
+   "explicacao": "A 1FN exige valores atômicos: cada interseção de linha e coluna tem um único valor. A 2FN elimina dependências parciais, e a 3FN, as dependências transitivas.",
+   "porques": [
+    "Isso descreve a 2FN.",
+    "Isso descreve a 3FN.",
+    "Isso se aproxima de uma superchave, e não da 1FN.",
+    "Índices não definem a normalização."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "normalização",
+    "1fn"
+   ]
+  },
+  {
+   "enunciado": "Uma tabela está na Segunda Forma Normal (2FN) quando está na 1FN e:",
+   "certa": "não possui dependências parciais em relação à chave composta",
+   "erradas": [
+    "não possui dependências transitivas entre os atributos não chave",
+    "possui apenas atributos de tipo numérico em todas as suas colunas",
+    "possui uma chave primária composta por, no mínimo, três atributos",
+    "não possui nenhuma chave estrangeira para outras tabelas do banco"
+   ],
+   "explicacao": "A 2FN trata de tabelas com chave composta: todo atributo não chave deve depender da chave inteira, e não de parte dela. Tabelas com chave simples na 1FN já estão na 2FN.",
+   "porques": [
+    "Isso descreve a 3FN.",
+    "O tipo de dado não define a 2FN.",
+    "O número de atributos da chave não define a 2FN.",
+    "Chaves estrangeiras são permitidas na 2FN."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "normalização",
+    "2fn",
+    "dependência parcial"
+   ]
+  },
+  {
+   "enunciado": "Uma tabela está na Terceira Forma Normal (3FN) quando está na 2FN e:",
+   "certa": "não possui dependências transitivas",
+   "erradas": [
+    "não possui dependências parciais em relação à chave composta",
+    "todos os atributos são atômicos, sem grupos repetidos",
+    "possui apenas uma chave candidata, sem chaves alternativas",
+    "todos os atributos não chave são também chaves estrangeiras"
+   ],
+   "explicacao": "Na 3FN, os atributos não chave dependem apenas da chave, e não de outros atributos não chave. Por exemplo, em PEDIDO(id_pedido, id_cliente, nome_cliente), nome_cliente depende de id_cliente: dependência transitiva.",
+   "porques": [
+    "Isso descreve a 2FN.",
+    "Isso descreve a 1FN.",
+    "A 3FN permite várias chaves candidatas.",
+    "Atributos não chave não precisam ser chaves estrangeiras."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "normalização",
+    "3fn",
+    "dependência transitiva"
+   ]
+  },
+  {
+   "enunciado": "Na tabela PEDIDO(id_pedido, id_cliente, nome_cliente, data), com chave primária id_pedido, o atributo nome_cliente depende de id_cliente. Nesse caso, há violação da:",
+   "certa": "3FN, por dependência transitiva",
+   "erradas": [
+    "1FN, por atributo multivalorado",
+    "2FN, por dependência parcial, pois a chave é composta",
+    "integridade referencial, por chave estrangeira sem correspondente",
+    "integridade de domínio, por tipo de dado incorreto"
+   ],
+   "explicacao": "A chave é id_pedido (simples). Como id_pedido determina id_cliente, e id_cliente determina nome_cliente, há dependência transitiva, que a 3FN elimina, movendo nome_cliente para a tabela CLIENTE.",
+   "porques": [
+    "Não há atributo multivalorado na tabela.",
+    "A chave primária é simples, e dependência parcial exige chave composta.",
+    "Não há indicação de chave estrangeira sem correspondente.",
+    "O problema não é de tipo de dado."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "normalização",
+    "3fn",
+    "dependência transitiva"
+   ]
+  },
+  {
+   "enunciado": "No mapeamento de um relacionamento 1:N entre CLIENTE e PEDIDO (um cliente faz vários pedidos) para o modelo relacional, a chave estrangeira é colocada:",
+   "certa": "na tabela do lado N, ou seja, em PEDIDO, referenciando CLIENTE",
+   "erradas": [
+    "na tabela do lado 1, ou seja, em CLIENTE, referenciando PEDIDO",
+    "nas duas tabelas, cada uma referenciando a outra",
+    "em uma terceira tabela associativa, obrigatoriamente",
+    "em nenhuma tabela, pois o modelo relacional não representa esse vínculo"
+   ],
+   "explicacao": "Em um relacionamento 1:N, a chave primária do lado 1 vira chave estrangeira no lado N. Como cada pedido pertence a um cliente, PEDIDO guarda o id_cliente.",
+   "porques": [
+    "Em CLIENTE, seria necessário guardar vários pedidos em uma linha.",
+    "Referências cruzadas não são necessárias.",
+    "A tabela associativa é necessária no N:N.",
+    "O modelo representa o vínculo por chave estrangeira."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "mer",
+    "chave estrangeira",
+    "cardinalidade",
+    "relacional"
+   ]
+  },
+  {
+   "enunciado": "O modelo conceitual de dados, em relação ao lógico e ao físico, caracteriza-se por:",
+   "certa": "ser independente de SGBD e representar entidades e relacionamentos",
+   "erradas": [
+    "definir os tipos de dados, os índices e as estruturas de armazenamento do SGBD",
+    "definir as tabelas, as colunas e as chaves para um modelo de dados específico",
+    "ser gerado somente após a implantação do banco de dados em produção",
+    "descrever os procedimentos de backup e os parâmetros de desempenho"
+   ],
+   "explicacao": "O modelo conceitual (MER) descreve a realidade do negócio sem depender de tecnologia. O lógico traduz para o modelo (por exemplo, relacional) com tabelas e chaves, e o físico define tipos, índices e armazenamento do SGBD escolhido.",
+   "porques": [
+    "Isso descreve o modelo físico.",
+    "Isso descreve o modelo lógico.",
+    "O modelo conceitual é feito no início do projeto.",
+    "Isso trata de administração do banco, e não de modelagem conceitual."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "modelo conceitual",
+    "modelo lógico",
+    "modelo físico"
+   ]
+  }
+ ]
+}

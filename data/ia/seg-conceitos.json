@@ -1,0 +1,166 @@
+{
+ "disciplina": "TI",
+ "assunto": "Segurança da Informação",
+ "prefixo": "segc",
+ "tags": [
+  "segurança da informação"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Na tríade CIA da segurança da informação, a propriedade que garante que a informação não seja alterada de forma não autorizada é a:",
+   "certa": "integridade",
+   "erradas": [
+    "confidencialidade, que restringe o acesso às pessoas autorizadas",
+    "disponibilidade, que mantém a informação acessível quando necessário",
+    "irretratabilidade, que impede o autor de negar uma ação realizada",
+    "autenticidade, que confirma a identidade de quem acessa o sistema"
+   ],
+   "explicacao": "A integridade protege a informação contra modificações indevidas, acidentais ou intencionais, preservando sua exatidão e completude.",
+   "porques": [
+    "A confidencialidade trata de quem pode acessar a informação.",
+    "A disponibilidade trata do acesso quando necessário.",
+    "O não repúdio trata de impedir que o autor negue a ação.",
+    "A autenticidade trata da identidade e da origem."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "integridade",
+    "confidencialidade",
+    "disponibilidade",
+    "autenticação"
+   ]
+  },
+  {
+   "enunciado": "A confidencialidade, uma das propriedades da segurança da informação, consiste em:",
+   "certa": "garantir que só pessoas autorizadas tenham acesso à informação",
+   "erradas": [
+    "assegurar que a informação esteja acessível sempre que os usuários autorizados precisarem",
+    "garantir que a informação não seja modificada por quem não tem autorização para isso",
+    "impedir que o autor de uma ação negue, mais tarde, tê-la praticado no sistema",
+    "confirmar a identidade do usuário que acessa o sistema por meio de credenciais"
+   ],
+   "explicacao": "A confidencialidade restringe o acesso à informação a quem tem autorização, por meio de controles como criptografia e controle de acesso.",
+   "porques": [
+    "Essa é a definição de disponibilidade.",
+    "Essa é a definição de integridade.",
+    "Essa é a definição de não repúdio.",
+    "Essa é a definição de autenticação."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "confidencialidade"
+   ]
+  },
+  {
+   "enunciado": "Um sistema exige do usuário a senha e, em seguida, um código temporário gerado por aplicativo no celular. Esse é um exemplo de:",
+   "certa": "autenticação multifator, com algo que se sabe e algo que se tem",
+   "erradas": [
+    "autenticação biométrica, baseada exclusivamente em algo que o usuário é",
+    "autenticação de fator único, pois ambos os dados são informações digitais",
+    "assinatura digital, baseada em certificado emitido por uma autoridade",
+    "autorização, e não autenticação, pois define o que o usuário pode fazer"
+   ],
+   "explicacao": "A autenticação multifator combina fatores de categorias diferentes: conhecimento (senha), posse (celular ou token) e inerência (biometria). Senha mais código no celular combina conhecimento e posse.",
+   "porques": [
+    "Não há biometria envolvida.",
+    "Os fatores são de categorias diferentes, e não apenas dois dados digitais.",
+    "Assinatura digital usa chave privada e certificado.",
+    "Autenticar é comprovar a identidade; autorização define permissões."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "autenticação",
+    "multifator"
+   ]
+  },
+  {
+   "enunciado": "No controle de acesso baseado em papéis (RBAC), as permissões são:",
+   "certa": "atribuídas a papéis, e os usuários recebem os papéis conforme sua função",
+   "erradas": [
+    "definidas pelo dono de cada recurso, que decide livremente quem o acessa",
+    "definidas por rótulos de sensibilidade, impostos pelo sistema a todos os usuários",
+    "concedidas apenas após a verificação da biometria do usuário em cada acesso",
+    "atribuídas diretamente a cada usuário, sem qualquer tipo de agrupamento"
+   ],
+   "explicacao": "No RBAC, agrupam-se as permissões em papéis (por exemplo, analista ou gerente), e o usuário acessa os recursos por meio dos papéis. Isso facilita a administração e o princípio do menor privilégio.",
+   "porques": [
+    "Esse é o modelo discricionário (DAC).",
+    "Esse é o modelo obrigatório (MAC).",
+    "A biometria é um método de autenticação, e não define permissões.",
+    "O RBAC justamente agrupa as permissões em papéis."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "controle de acesso",
+    "rbac",
+    "autenticação"
+   ]
+  },
+  {
+   "enunciado": "O princípio do menor privilégio estabelece que usuários e processos devem receber:",
+   "certa": "apenas as permissões estritamente necessárias à sua função",
+   "erradas": [
+    "todas as permissões possíveis, para evitar chamados ao suporte técnico",
+    "as mesmas permissões de um administrador, mas por prazo determinado",
+    "permissões definidas pelo próprio usuário, conforme sua conveniência",
+    "permissões temporárias, que nunca precisam ser revisadas depois"
+   ],
+   "explicacao": "O menor privilégio reduz a superfície de ataque e o impacto de erros e invasões, limitando o acesso ao que é necessário para a tarefa.",
+   "porques": [
+    "Conceder tudo contraria o princípio.",
+    "Conceder permissões de administrador contraria o princípio.",
+    "O próprio usuário não define as permissões que recebe.",
+    "As permissões devem ser revistas periodicamente."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "controle de acesso",
+    "menor privilégio"
+   ]
+  },
+  {
+   "enunciado": "A estratégia de defesa em profundidade consiste em:",
+   "certa": "usar várias camadas de controles, em que uma compensa a falha de outra",
+   "erradas": [
+    "confiar em um único controle muito robusto, como um firewall de última geração",
+    "concentrar todos os controles na borda da rede, deixando o interior livre",
+    "adotar apenas controles administrativos, como políticas e treinamentos",
+    "eliminar os controles físicos, que já são cobertos pelos controles lógicos"
+   ],
+   "explicacao": "A defesa em profundidade combina controles físicos, lógicos e administrativos em camadas (perímetro, rede, host, aplicação e dados), de modo que o atacante precise superar vários.",
+   "porques": [
+    "Um único controle cria um ponto único de falha.",
+    "Controles só na borda deixam o interior sem proteção.",
+    "Controles técnicos e físicos também são necessários.",
+    "Os controles físicos continuam necessários."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "defesa em profundidade"
+   ]
+  },
+  {
+   "enunciado": "Sobre as normas ISO/IEC 27001 e 27002, é correto afirmar que:",
+   "certa": "a 27001 define os requisitos do SGSI, e a 27002 traz um guia de controles",
+   "erradas": [
+    "a 27001 é um guia de controles, e a 27002 especifica os requisitos do SGSI",
+    "ambas tratam exclusivamente da continuidade de negócios e da recuperação",
+    "a 27001 trata de governança de TI, e a 27002, de gestão de serviços",
+    "ambas são normas de qualidade de software, voltadas a testes e homologação"
+   ],
+   "explicacao": "A ISO/IEC 27001 define os requisitos do Sistema de Gestão de Segurança da Informação (SGSI) e é certificável; a 27002 é um código de práticas, com controles de segurança.",
+   "porques": [
+    "Os papéis estão invertidos.",
+    "A continuidade é tratada pela ISO 22301.",
+    "A governança de TI é tratada pelo COBIT, e a gestão de serviços pela ISO 20000.",
+    "Qualidade de software é tratada por outras normas, como a ISO 25010."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "iso 27001",
+    "iso 27002",
+    "sgsi"
+   ]
+  }
+ ]
+}

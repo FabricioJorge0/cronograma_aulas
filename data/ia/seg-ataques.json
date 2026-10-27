@@ -1,0 +1,216 @@
+{
+ "disciplina": "TI",
+ "assunto": "Segurança da Informação",
+ "prefixo": "sega",
+ "tags": [
+  "malware",
+  "ataque"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O ransomware é um tipo de malware que:",
+   "certa": "criptografa os dados da vítima e exige pagamento para liberá-los",
+   "erradas": [
+    "monitora as teclas digitadas e envia as informações a um atacante remoto",
+    "se replica pela rede explorando falhas, sem precisar de um arquivo hospedeiro",
+    "exibe anúncios indesejados e altera a página inicial do navegador",
+    "oculta a presença do invasor, ocultando processos e arquivos do sistema"
+   ],
+   "explicacao": "O ransomware sequestra os dados, em geral por criptografia, e cobra resgate. A defesa inclui backups offline, atualização de sistemas e segmentação de rede.",
+   "porques": [
+    "Isso descreve um keylogger.",
+    "Isso descreve um worm.",
+    "Isso descreve um adware.",
+    "Isso descreve um rootkit."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "ransomware",
+    "malware"
+   ]
+  },
+  {
+   "enunciado": "O phishing é um ataque que se caracteriza por:",
+   "certa": "usar mensagens falsas para enganar a vítima e obter seus dados",
+   "erradas": [
+    "esgotar os recursos de um servidor com um grande volume de requisições",
+    "interceptar o tráfego entre dois computadores para ler as informações",
+    "injetar comandos SQL em campos de formulário para acessar o banco",
+    "explorar uma falha desconhecida do fabricante, ainda sem correção"
+   ],
+   "explicacao": "O phishing é uma técnica de engenharia social: o atacante se passa por uma entidade confiável para induzir a vítima a fornecer credenciais ou instalar malware. O spear phishing é direcionado a alvos específicos.",
+   "porques": [
+    "Isso descreve um ataque de negação de serviço.",
+    "Isso descreve um ataque man-in-the-middle.",
+    "Isso descreve uma injeção de SQL.",
+    "Isso descreve um ataque zero-day."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "phishing",
+    "engenharia social",
+    "ataque"
+   ]
+  },
+  {
+   "enunciado": "Um ataque de negação de serviço distribuído (DDoS) tem como objetivo principal comprometer a:",
+   "certa": "disponibilidade, com requisições simultâneas de várias origens",
+   "erradas": [
+    "confidencialidade, por meio da leitura dos dados em trânsito na rede",
+    "integridade, por meio da alteração silenciosa dos registros do banco",
+    "irretratabilidade, por meio da falsificação de assinaturas digitais",
+    "autenticidade, por meio da quebra das senhas armazenadas no servidor"
+   ],
+   "explicacao": "No DDoS, muitos dispositivos (geralmente uma botnet) inundam o alvo com tráfego, esgotando seus recursos e tornando o serviço indisponível.",
+   "porques": [
+    "A leitura de dados em trânsito afeta a confidencialidade.",
+    "A alteração de registros afeta a integridade.",
+    "A falsificação de assinaturas afeta o não repúdio.",
+    "A quebra de senhas afeta a autenticidade e a confidencialidade."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ddos",
+    "negação de serviço",
+    "disponibilidade"
+   ]
+  },
+  {
+   "enunciado": "A principal medida para prevenir ataques de injeção de SQL em uma aplicação é:",
+   "certa": "usar consultas parametrizadas e validar as entradas",
+   "erradas": [
+    "aumentar o tamanho mínimo das senhas dos usuários da aplicação",
+    "adotar HTTPS, que impede qualquer manipulação das entradas do usuário",
+    "desativar o uso de cookies de sessão no navegador do usuário",
+    "trocar a porta padrão do banco de dados por uma porta incomum"
+   ],
+   "explicacao": "Consultas parametrizadas (prepared statements) separam o código SQL dos dados, o que impede que a entrada seja interpretada como comando. Validação de entrada e menor privilégio no banco complementam a defesa.",
+   "porques": [
+    "Senhas fortes não impedem a injeção de SQL.",
+    "O HTTPS protege o trânsito, mas não impede a injeção, feita pela própria aplicação.",
+    "Cookies não têm relação com a injeção de SQL.",
+    "Mudar a porta é obscuridade, e não correção da falha."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sql injection",
+    "vulnerabilidade",
+    "ataque"
+   ]
+  },
+  {
+   "enunciado": "No ataque de Cross-Site Scripting (XSS), o atacante:",
+   "certa": "injeta scripts maliciosos em páginas, executados no navegador de terceiros",
+   "erradas": [
+    "força o navegador autenticado da vítima a executar uma ação em outro site",
+    "intercepta a comunicação entre cliente e servidor para alterar as mensagens",
+    "tenta todas as combinações de senha até acertar a credencial correta",
+    "envia uma grande quantidade de requisições para derrubar o servidor"
+   ],
+   "explicacao": "No XSS, a aplicação exibe conteúdo não tratado, e o script do atacante roda no contexto do site, podendo roubar sessões. A defesa inclui codificar as saídas e validar entradas.",
+   "porques": [
+    "Isso descreve o CSRF.",
+    "Isso descreve o man-in-the-middle.",
+    "Isso descreve o ataque de força bruta.",
+    "Isso descreve o ataque de negação de serviço."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "xss",
+    "ataque",
+    "vulnerabilidade"
+   ]
+  },
+  {
+   "enunciado": "O ataque de CSRF (Cross-Site Request Forgery) se caracteriza por:",
+   "certa": "induzir o navegador autenticado da vítima a enviar uma requisição indesejada",
+   "erradas": [
+    "inserir um script malicioso que é armazenado e exibido a outros usuários",
+    "capturar as senhas digitadas por meio de um programa residente no computador",
+    "estourar a pilha de memória de um programa com entradas maiores que o esperado",
+    "se passar por um servidor DNS, para redirecionar a vítima a um site falso"
+   ],
+   "explicacao": "No CSRF, o site malicioso faz o navegador da vítima, que já está autenticada, enviar uma requisição a outro site. A mitigação inclui tokens anti-CSRF e cookies com SameSite.",
+   "porques": [
+    "Isso descreve o XSS armazenado.",
+    "Isso descreve um keylogger.",
+    "Isso descreve um estouro de buffer.",
+    "Isso descreve o envenenamento de cache DNS."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "csrf",
+    "ataque",
+    "vulnerabilidade"
+   ]
+  },
+  {
+   "enunciado": "Em um ataque do tipo man-in-the-middle, o atacante:",
+   "certa": "se posiciona entre as partes, interceptando e alterando a comunicação",
+   "erradas": [
+    "envia mensagens em massa com o fim de obter as credenciais da vítima",
+    "criptografa os arquivos da vítima e exige um resgate para devolvê-los",
+    "explora um erro de programação para obter privilégios de administrador",
+    "tenta adivinhar a senha com uma lista de palavras comuns"
+   ],
+   "explicacao": "No man-in-the-middle, o atacante intercepta o tráfego entre cliente e servidor. A criptografia fim a fim, o TLS com validação de certificados e o HSTS reduzem o risco.",
+   "porques": [
+    "Isso descreve o phishing em massa.",
+    "Isso descreve o ransomware.",
+    "Isso descreve a escalação de privilégios.",
+    "Isso descreve um ataque de dicionário."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "man-in-the-middle",
+    "ataque",
+    "tls"
+   ]
+  },
+  {
+   "enunciado": "O worm distingue-se do vírus tradicional por:",
+   "certa": "se propagar sozinho pela rede, sem precisar de um arquivo hospedeiro",
+   "erradas": [
+    "precisar de um arquivo hospedeiro e da ação do usuário para se propagar",
+    "criptografar os dados do usuário para exigir resgate",
+    "se disfarçar de programa legítimo para enganar o usuário na instalação",
+    "registrar o que o usuário digita no teclado para enviar ao atacante"
+   ],
+   "explicacao": "O worm é autorreplicante e se espalha pelas redes explorando vulnerabilidades. O vírus anexa-se a arquivos e depende da execução deles; o cavalo de troia se disfarça de programa legítimo.",
+   "porques": [
+    "Isso descreve o vírus tradicional.",
+    "Isso descreve o ransomware.",
+    "Isso descreve o cavalo de troia.",
+    "Isso descreve o keylogger."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "worm",
+    "vírus",
+    "malware"
+   ]
+  },
+  {
+   "enunciado": "Uma vulnerabilidade zero-day é aquela que:",
+   "certa": "é desconhecida do fabricante e ainda não tem correção disponível",
+   "erradas": [
+    "já foi corrigida por uma atualização, mas não foi instalada pelo usuário",
+    "só pode ser explorada por quem tem acesso físico ao equipamento",
+    "existe apenas em sistemas que não estão conectados à internet",
+    "foi descoberta e divulgada há mais de um ano por pesquisadores"
+   ],
+   "explicacao": "O termo zero-day indica que o fabricante teve zero dias para corrigir a falha: ela é explorada antes de existir uma correção. A defesa inclui monitoramento, segmentação e defesa em camadas.",
+   "porques": [
+    "Uma falha corrigida e não instalada é uma vulnerabilidade conhecida.",
+    "A exploração remota é possível em zero-days.",
+    "Sistemas isolados também podem ter falhas, mas isso não define o zero-day.",
+    "O tempo desde a divulgação não define o zero-day."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "zero-day",
+    "vulnerabilidade"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "disciplina": "TI",
+ "assunto": "Segurança da Informação",
+ "prefixo": "segk",
+ "tags": [
+  "criptografia"
+ ],
+ "questoes": [
+  {
+   "enunciado": "A principal característica da criptografia simétrica é:",
+   "certa": "usar a mesma chave para cifrar e decifrar, com maior velocidade",
+   "erradas": [
+    "usar um par de chaves, uma pública e uma privada, diferentes entre si",
+    "usar duas chaves públicas, uma para cifrar e outra para decifrar",
+    "dispensar o uso de chaves, pois o algoritmo é mantido em segredo",
+    "gerar um resumo de tamanho fixo que não pode ser revertido"
+   ],
+   "explicacao": "Na criptografia simétrica (como o AES), a mesma chave cifra e decifra. É rápida, mas exige um modo seguro de compartilhar a chave. A assimétrica usa um par de chaves.",
+   "porques": [
+    "Isso descreve a criptografia assimétrica.",
+    "As chaves públicas não são usadas para decifrar.",
+    "A segurança não depende de manter o algoritmo em segredo.",
+    "Isso descreve uma função de hash."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "criptografia",
+    "simétrica",
+    "aes"
+   ]
+  },
+  {
+   "enunciado": "Para enviar uma mensagem confidencial a Maria usando criptografia assimétrica, o remetente deve cifrá-la com:",
+   "certa": "a chave pública de Maria, que a decifra com a sua chave privada",
+   "erradas": [
+    "a chave privada de Maria, que a decifra com a chave pública do remetente",
+    "a chave privada do remetente, que Maria decifra com a chave pública dele",
+    "a chave pública do remetente, que Maria decifra com a chave privada dele",
+    "uma chave secreta que só o remetente conhece e que Maria deve adivinhar"
+   ],
+   "explicacao": "Para a confidencialidade, usa-se a chave pública do destinatário para cifrar, e só o dono da chave privada correspondente consegue decifrar. Cifrar com a chave privada do remetente é o princípio da assinatura digital.",
+   "porques": [
+    "Só se cifra com a chave pública de quem vai decifrar.",
+    "Isso se aplica à assinatura, e não à confidencialidade.",
+    "A chave privada do remetente é que decifraria, e Maria não a possui.",
+    "Isso não seria um sistema funcional de criptografia."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "criptografia",
+    "assimétrica",
+    "chave pública"
+   ]
+  },
+  {
+   "enunciado": "Uma assinatura digital garante a autenticidade, a integridade e o não repúdio, e é gerada:",
+   "certa": "cifrando-se o hash do documento com a chave privada do signatário",
+   "erradas": [
+    "cifrando-se o documento inteiro com a chave pública do destinatário",
+    "cifrando-se o hash do documento com a chave pública do signatário",
+    "aplicando-se uma função de hash e descartando-se a chave utilizada",
+    "digitalizando-se a assinatura manuscrita e anexando-a ao documento"
+   ],
+   "explicacao": "O signatário calcula o hash do documento e o cifra com sua chave privada. Qualquer um verifica a assinatura com a chave pública, comparando os hashes. Só o dono da chave privada pode ter gerado a assinatura.",
+   "porques": [
+    "Isso garante a confidencialidade, mas não a assinatura.",
+    "A chave pública não identifica o signatário como autor.",
+    "O hash sozinho não comprova a autoria.",
+    "A assinatura digitalizada não tem validade criptográfica."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "assinatura digital",
+    "hash",
+    "chave privada"
+   ]
+  },
+  {
+   "enunciado": "Uma função de hash criptográfica, como o SHA-256, caracteriza-se por:",
+   "certa": "gerar resumo de tamanho fixo, sensível a pequenas mudanças",
+   "erradas": [
+    "ser reversível, permitindo recuperar a entrada a partir do resumo",
+    "usar um par de chaves, para cifrar e decifrar o conteúdo",
+    "gerar resumos de tamanho proporcional ao da entrada original",
+    "garantir a confidencialidade do conteúdo de um arquivo transmitido"
+   ],
+   "explicacao": "Funções de hash são unidirecionais, produzem saída de tamanho fixo e são sensíveis a alterações (efeito avalanche). Servem para verificar a integridade, e não para ocultar o conteúdo.",
+   "porques": [
+    "O hash é unidirecional.",
+    "O hash não usa chaves, em sua forma básica.",
+    "A saída tem tamanho fixo.",
+    "O hash verifica a integridade, mas não oculta o conteúdo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "hash",
+    "sha-256",
+    "integridade"
+   ]
+  },
+  {
+   "enunciado": "Os algoritmos de hash MD5 e SHA-1 são hoje considerados inadequados para uso em segurança porque:",
+   "certa": "já foram demonstradas colisões: entradas diferentes com o mesmo hash",
+   "erradas": [
+    "geram resumos muito grandes, que dificultam o armazenamento das informações",
+    "são algoritmos simétricos, que exigem o compartilhamento de uma chave",
+    "exigem um par de chaves, que deixa a comunicação lenta e cara",
+    "foram substituídos por algoritmos que permitem reverter o hash"
+   ],
+   "explicacao": "Foram demonstradas colisões práticas no MD5 e no SHA-1, o que quebra a garantia de integridade. Recomenda-se o SHA-256 ou superior.",
+   "porques": [
+    "O problema não é o tamanho do resumo.",
+    "Hash não é um algoritmo simétrico.",
+    "Hash não usa pares de chaves.",
+    "Hashes bons não são reversíveis."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "hash",
+    "md5",
+    "sha-1",
+    "colisão"
+   ]
+  },
+  {
+   "enunciado": "Um certificado digital X.509:",
+   "certa": "associa uma chave pública a uma identidade, com assinatura de uma AC",
+   "erradas": [
+    "armazena a chave privada do titular de forma segura em um servidor da autoridade",
+    "contém a senha do titular, criptografada com a chave pública da autoridade",
+    "é uma função de hash que garante a integridade de um documento",
+    "substitui a criptografia, tornando as comunicações seguras sem o uso de chaves"
+   ],
+   "explicacao": "O certificado vincula uma identidade (pessoa, servidor ou organização) à sua chave pública, com a assinatura de uma Autoridade Certificadora (AC) confiável. A chave privada permanece só com o titular.",
+   "porques": [
+    "A chave privada não é armazenada pela autoridade.",
+    "O certificado não contém senhas.",
+    "O hash é outro mecanismo.",
+    "O certificado depende da criptografia de chaves."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "certificado digital",
+    "x.509",
+    "ac"
+   ]
+  },
+  {
+   "enunciado": "A ICP-Brasil, instituída pela Medida Provisória nº 2.200-2/2001, é:",
+   "certa": "a infraestrutura de chaves públicas do Brasil, com validade jurídica",
+   "erradas": [
+    "a lei que regula o tratamento de dados pessoais no país",
+    "o órgão que fiscaliza o uso da internet e das redes sociais",
+    "o protocolo que criptografa as conexões entre navegador e servidores",
+    "o conjunto de normas técnicas para auditoria de sistemas de gestão"
+   ],
+   "explicacao": "A ICP-Brasil é a cadeia de confiança de certificados digitais do país, com a Autoridade Certificadora Raiz operada pelo ITI e ACs e ARs credenciadas. Os documentos assinados com certificados ICP-Brasil têm presunção de validade jurídica.",
+   "porques": [
+    "A lei de proteção de dados é a LGPD.",
+    "A ICP-Brasil não fiscaliza redes sociais.",
+    "O protocolo de criptografia é o TLS.",
+    "A ICP-Brasil não é uma norma de auditoria."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "icp-brasil",
+    "certificado digital",
+    "mp 2.200-2"
+   ]
+  },
+  {
+   "enunciado": "No protocolo TLS, o handshake usa a criptografia assimétrica para:",
+   "certa": "autenticar o servidor e negociar a chave simétrica usada na sessão",
+   "erradas": [
+    "cifrar todo o conteúdo trafegado, durante a sessão inteira",
+    "substituir os certificados digitais, que deixam de ser necessários",
+    "gerar o hash de cada pacote, para o controle de congestionamento",
+    "armazenar as senhas dos usuários no navegador, de forma segura"
+   ],
+   "explicacao": "No handshake, o servidor se autentica por seu certificado, e as partes estabelecem uma chave de sessão simétrica (por exemplo, por troca Diffie-Hellman). O conteúdo é cifrado com a chave simétrica, por ser mais rápida.",
+   "porques": [
+    "O conteúdo é cifrado com chave simétrica, por desempenho.",
+    "Os certificados continuam sendo necessários.",
+    "O controle de congestionamento é função do TCP.",
+    "O TLS não armazena senhas no navegador."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "tls",
+    "criptografia",
+    "handshake"
+   ]
+  },
+  {
+   "enunciado": "Sobre o algoritmo AES (Advanced Encryption Standard), é correto afirmar que ele é:",
+   "certa": "simétrico de bloco, que usa chaves de 128, 192 ou 256 bits",
+   "erradas": [
+    "assimétrico, baseado na dificuldade de fatorar números inteiros grandes",
+    "uma função de hash, que gera resumos de tamanho fixo",
+    "um protocolo de troca de chaves por um canal público e inseguro",
+    "um algoritmo de assinatura digital baseado em curvas elípticas"
+   ],
+   "explicacao": "O AES (Advanced Encryption Standard) é o padrão de criptografia simétrica de bloco, com blocos de 128 bits e chaves de 128, 192 ou 256 bits. O RSA é assimétrico e usa a fatoração.",
+   "porques": [
+    "Isso descreve o RSA.",
+    "O AES não é uma função de hash.",
+    "Isso descreve o Diffie-Hellman.",
+    "Isso descreve o ECDSA."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "aes",
+    "criptografia",
+    "simétrica"
+   ]
+  },
+  {
+   "enunciado": "Ao armazenar senhas, o acréscimo de um valor aleatório (salt) antes do cálculo do hash serve para:",
+   "certa": "impedir tabelas pré-calculadas e gerar hashes diferentes para senhas iguais",
+   "erradas": [
+    "permitir que a senha original seja recuperada pelo administrador do sistema",
+    "reduzir o tamanho dos hashes armazenados, economizando espaço",
+    "dispensar o uso de uma função de hash, simplificando o processo",
+    "tornar a senha reversível, para o caso de o usuário esquecê-la"
+   ],
+   "explicacao": "O salt é único por senha e é armazenado junto com o hash. Ele torna ineficazes as rainbow tables e evita que usuários com a mesma senha tenham o mesmo hash. Funções como bcrypt e Argon2 já o incorporam.",
+   "porques": [
+    "O hash de senhas não deve ser reversível.",
+    "O salt não reduz o tamanho do hash.",
+    "O hash continua sendo necessário.",
+    "A senha não deve ser recuperável."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "hash",
+    "salt",
+    "senha"
+   ]
+  }
+ ]
+}

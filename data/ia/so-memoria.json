@@ -1,0 +1,195 @@
+{
+ "disciplina": "TI",
+ "assunto": "Sistemas Operacionais",
+ "prefixo": "som",
+ "tags": [
+  "memória",
+  "paginação",
+  "segmentação",
+  "arquivo",
+  "diretório"
+ ],
+ "questoes": [
+  {
+   "enunciado": "A memória virtual permite que:",
+   "certa": "um processo use mais memória que a física, com o disco como extensão",
+   "erradas": [
+    "o processador execute dois programas exatamente no mesmo instante",
+    "os dados de um processo sejam compartilhados com todos os outros",
+    "o disco rígido seja substituído por uma memória de acesso mais rápido",
+    "a memória principal seja formatada, sem perda dos dados armazenados"
+   ],
+   "explicacao": "Na memória virtual, o espaço de endereçamento lógico do processo é mapeado em memória física e em disco (swap). Só as partes em uso ficam na RAM, e o restante é trazido sob demanda.",
+   "porques": [
+    "A execução simultânea depende de vários núcleos.",
+    "A memória virtual isola os processos.",
+    "A memória virtual não substitui o disco.",
+    "Formatar a memória não é função da memória virtual."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "memória virtual",
+    "memória"
+   ]
+  },
+  {
+   "enunciado": "Na paginação, a memória é dividida em:",
+   "certa": "blocos de tamanho fixo, o que elimina a fragmentação externa",
+   "erradas": [
+    "blocos de tamanhos variáveis, correspondentes às partes lógicas do programa",
+    "blocos de tamanho variável, escolhidos conforme o tamanho de cada processo",
+    "apenas duas partes, uma para o sistema e outra para os usuários",
+    "blocos de tamanho fixo, que eliminam também a fragmentação interna"
+   ],
+   "explicacao": "Na paginação, o espaço lógico é dividido em páginas, e a memória física em quadros (frames) do mesmo tamanho. Não há fragmentação externa, mas pode haver fragmentação interna na última página. A segmentação usa blocos de tamanho variável.",
+   "porques": [
+    "Isso descreve a segmentação.",
+    "Isso descreve a alocação dinâmica contígua.",
+    "A divisão em duas partes não descreve a paginação.",
+    "A fragmentação interna ainda pode ocorrer na última página."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "paginação",
+    "memória"
+   ]
+  },
+  {
+   "enunciado": "A segmentação de memória divide o espaço de endereços:",
+   "certa": "em unidades lógicas de tamanho variável, como código e dados",
+   "erradas": [
+    "em páginas de tamanho fixo, mapeadas em quadros da memória física",
+    "em dois grandes blocos, um de leitura e outro de escrita",
+    "em partes de mesmo tamanho, que nunca sofrem fragmentação",
+    "em setores do disco, usados para o armazenamento de arquivos"
+   ],
+   "explicacao": "Na segmentação, o programa é visto como um conjunto de segmentos lógicos (código, dados, pilha), de tamanhos distintos, o que facilita a proteção e o compartilhamento, mas pode causar fragmentação externa.",
+   "porques": [
+    "Isso descreve a paginação.",
+    "A divisão não é só entre leitura e escrita.",
+    "Segmentos têm tamanhos variáveis, e podem causar fragmentação externa.",
+    "Setores de disco pertencem ao sistema de arquivos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "segmentação",
+    "memória"
+   ]
+  },
+  {
+   "enunciado": "Uma falta de página (page fault) ocorre quando:",
+   "certa": "o processo acessa uma página fora da memória física, e o SO a carrega",
+   "erradas": [
+    "o processo tenta acessar um endereço de memória de outro usuário, e é abortado",
+    "o disco rígido apresenta falha física e perde os dados armazenados nele",
+    "o processo termina a execução e libera todas as suas páginas na memória",
+    "a memória física está cheia, e o sistema operacional é desligado"
+   ],
+   "explicacao": "A falta de página é um evento normal na memória virtual: o hardware avisa o SO, que busca a página no disco (swap ou arquivo), a coloca em um quadro livre e retoma o processo. Isso é diferente de uma violação de proteção.",
+   "porques": [
+    "Isso descreve uma violação de proteção da memória.",
+    "Isso descreve uma falha de hardware do disco.",
+    "Isso descreve o término do processo.",
+    "O sistema substitui páginas, e não desliga."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "memória virtual",
+    "page fault",
+    "paginação"
+   ]
+  },
+  {
+   "enunciado": "O algoritmo de substituição de páginas LRU (Least Recently Used) escolhe, para remover:",
+   "certa": "a página que está há mais tempo sem ser usada",
+   "erradas": [
+    "a página que foi carregada primeiro na memória, independentemente de seu uso",
+    "a página que será usada mais tarde no futuro, o que é impossível saber",
+    "uma página escolhida aleatoriamente entre as que estão na memória",
+    "a página mais usada, para liberar espaço de forma mais rápida"
+   ],
+   "explicacao": "O LRU se baseia na localidade temporal: páginas usadas recentemente tendem a ser usadas de novo, e por isso remove-se a menos recentemente usada. O FIFO remove a mais antiga na memória, e o ótimo remove a que será usada mais tarde.",
+   "porques": [
+    "Isso descreve o FIFO.",
+    "Isso descreve o algoritmo ótimo, que é teórico.",
+    "Isso descreve a escolha aleatória.",
+    "O LRU remove a menos usada recentemente, e não a mais usada."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "memória virtual",
+    "lru",
+    "substituição de páginas"
+   ]
+  },
+  {
+   "enunciado": "O fenômeno de thrashing, em sistemas com memória virtual, consiste em:",
+   "certa": "excesso de paginação: mais tempo trocando páginas que executando",
+   "erradas": [
+    "o aumento da velocidade do sistema, por causa do uso intenso de cache",
+    "a perda de dados no disco, causada por uma falha de hardware",
+    "o travamento de um processo por esperar uma entrada do usuário",
+    "o crescimento da fila de pacotes em um roteador, por congestionamento"
+   ],
+   "explicacao": "No thrashing, há tantos processos competindo por pouca memória que ocorrem faltas de página constantes, e a CPU fica ociosa esperando o disco. A solução é reduzir o grau de multiprogramação ou aumentar a memória.",
+   "porques": [
+    "O thrashing reduz o desempenho.",
+    "Não é falha do disco.",
+    "Esperar por entrada do usuário é um bloqueio normal.",
+    "Isso descreve congestionamento em redes."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "memória virtual",
+    "thrashing"
+   ]
+  },
+  {
+   "enunciado": "Em sistemas de arquivos, o sistema NTFS, do Windows, oferece, entre outros recursos:",
+   "certa": "permissões por ACL, journaling e criptografia",
+   "erradas": [
+    "limite de 4 GB por arquivo, e nenhum controle de permissões",
+    "suporte exclusivo a discos externos, e sem suporte a diretórios",
+    "ausência de registro de alterações, o que facilita a recuperação",
+    "uso exclusivo em sistemas Linux, como sistema de arquivos nativo"
+   ],
+   "explicacao": "O NTFS suporta ACLs, journaling (registro das alterações, para recuperação), compressão, criptografia (EFS) e arquivos grandes. O FAT32 limita os arquivos a 4 GB e não tem permissões.",
+   "porques": [
+    "Essas são limitações do FAT32.",
+    "O NTFS suporta diretórios e discos internos.",
+    "O journaling serve justamente para recuperação.",
+    "O NTFS é nativo do Windows."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "arquivo",
+    "ntfs",
+    "sistema de arquivos"
+   ]
+  },
+  {
+   "enunciado": "Em sistemas de arquivos do tipo Unix, o i-node (inode) armazena:",
+   "certa": "os metadados do arquivo, como dono, permissões e ponteiros para os blocos",
+   "erradas": [
+    "apenas o nome do arquivo e o caminho do diretório onde ele está armazenado",
+    "o conteúdo completo do arquivo, junto com seu nome e o de seu diretório",
+    "a lista de usuários conectados e os processos em execução no sistema",
+    "o endereço IP da máquina onde o arquivo foi criado originalmente"
+   ],
+   "explicacao": "O i-node guarda os atributos do arquivo (dono, grupo, permissões, datas, tamanho) e os ponteiros para os blocos de dados. O nome fica na entrada de diretório, que o associa ao número do i-node.",
+   "porques": [
+    "O nome fica no diretório, e não no i-node.",
+    "O conteúdo fica nos blocos de dados, apontados pelo i-node.",
+    "O i-node não registra usuários conectados.",
+    "O i-node não guarda endereços IP."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "arquivo",
+    "inode",
+    "diretório",
+    "unix"
+   ]
+  }
+ ]
+}

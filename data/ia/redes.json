@@ -1,0 +1,193 @@
+{
+ "disciplina": "TI",
+ "assunto": "Redes",
+ "prefixo": "red",
+ "tags": [
+  "dns",
+  "dhcp",
+  "redes"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O DNS (Domain Name System) tem como função principal:",
+   "certa": "traduzir nomes de domínio em endereços IP (porta 53)",
+   "erradas": [
+    "atribuir endereços IP dinamicamente aos computadores de uma rede",
+    "criptografar a comunicação entre o navegador e o servidor web",
+    "converter endereços IP privados em endereços IP públicos",
+    "transferir arquivos entre um cliente e um servidor remoto"
+   ],
+   "explicacao": "O DNS resolve nomes (como www.exemplo.com.br) em endereços IP, em um banco de dados hierárquico e distribuído. Usa a porta 53, em UDP (consultas) e TCP (transferências de zona e respostas grandes).",
+   "porques": [
+    "Isso descreve o DHCP.",
+    "Isso descreve o TLS.",
+    "Isso descreve o NAT.",
+    "Isso descreve o FTP."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "dns",
+    "redes"
+   ]
+  },
+  {
+   "enunciado": "Em uma zona DNS, o registro do tipo MX é usado para:",
+   "certa": "indicar os servidores que recebem o e-mail do domínio",
+   "erradas": [
+    "associar um nome de domínio a um endereço IPv4",
+    "criar um apelido (alias) para outro nome de domínio",
+    "associar um endereço IP a um nome, na resolução reversa",
+    "indicar os servidores de nomes autoritativos de uma zona"
+   ],
+   "explicacao": "Os principais registros: A (nome para IPv4), AAAA (nome para IPv6), CNAME (apelido), MX (servidores de e-mail), NS (servidores de nomes), PTR (resolução reversa) e TXT (textos, como SPF).",
+   "porques": [
+    "Isso descreve o registro A.",
+    "Isso descreve o registro CNAME.",
+    "Isso descreve o registro PTR.",
+    "Isso descreve o registro NS."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "dns",
+    "registros dns",
+    "mx"
+   ]
+  },
+  {
+   "enunciado": "O processo de obtenção de um endereço IP via DHCP envolve, nessa ordem, as mensagens:",
+   "certa": "Discover, Offer, Request e Acknowledge",
+   "erradas": [
+    "Request, Discover, Acknowledge e Offer",
+    "Offer, Discover, Acknowledge e Request",
+    "Acknowledge, Offer, Discover e Request",
+    "Discover, Request, Offer e Acknowledge"
+   ],
+   "explicacao": "O cliente envia um Discover (broadcast), o servidor responde com um Offer, o cliente envia um Request pedindo o endereço oferecido, e o servidor confirma com um Acknowledge. O DHCP usa o UDP, nas portas 67 (servidor) e 68 (cliente).",
+   "porques": [
+    "O Discover é o primeiro passo.",
+    "O cliente é quem inicia, com o Discover.",
+    "O Acknowledge é o último passo.",
+    "O Offer vem antes do Request."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "dhcp",
+    "dora"
+   ]
+  },
+  {
+   "enunciado": "Os switches de rede local, em geral, operam na camada do modelo OSI denominada:",
+   "certa": "enlace de dados (camada 2), com base nos endereços MAC",
+   "erradas": [
+    "física (camada 1), com base nos sinais elétricos transmitidos",
+    "rede (camada 3), com base nos endereços IP dos dispositivos",
+    "transporte (camada 4), com base nas portas TCP e UDP",
+    "aplicação (camada 7), com base nos protocolos HTTP e SMTP"
+   ],
+   "explicacao": "O switch encaminha quadros (frames) com base nos endereços MAC, na camada de enlace. O roteador opera na camada 3 (IP), e o hub, na camada 1. Há também switches de camada 3.",
+   "porques": [
+    "A camada física trata dos sinais, e o hub atua nela.",
+    "O roteamento por IP é função do roteador.",
+    "As portas TCP e UDP são da camada de transporte.",
+    "HTTP e SMTP são protocolos da camada de aplicação."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "osi",
+    "switch",
+    "camada de enlace"
+   ]
+  },
+  {
+   "enunciado": "A diferença principal entre os protocolos TCP e UDP é que o:",
+   "certa": "TCP é confiável e orientado a conexão; o UDP, não",
+   "erradas": [
+    "UDP é orientado a conexão e confiável, e o TCP é sem conexão",
+    "TCP opera na camada de rede, e o UDP, na camada de enlace",
+    "TCP só transporta e-mails, e o UDP, apenas páginas da web",
+    "TCP e UDP são idênticos, e diferem apenas pelo número de porta"
+   ],
+   "explicacao": "O TCP estabelece conexão (handshake de três vias), garante a entrega e a ordem, e controla o fluxo e a congestão. O UDP é mais leve, sem garantias, e é usado em DNS, streaming e VoIP. Ambos atuam na camada de transporte.",
+   "porques": [
+    "Os papéis estão trocados.",
+    "Ambos operam na camada de transporte.",
+    "Ambos transportam diversos tipos de aplicações.",
+    "Os protocolos têm funcionamentos distintos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "tcp",
+    "udp",
+    "transporte"
+   ]
+  },
+  {
+   "enunciado": "Em uma rede IPv4 com máscara /24 (255.255.255.0), o número de endereços utilizáveis por dispositivos é de:",
+   "certa": "254",
+   "erradas": [
+    "256",
+    "255",
+    "252",
+    "128"
+   ],
+   "explicacao": "Uma máscara /24 deixa 8 bits para hosts: 2^8 = 256 endereços, dos quais 2 são reservados (o endereço da rede e o de broadcast). Restam 254 endereços utilizáveis.",
+   "porques": [
+    "256 é o total de endereços, inclusive os reservados.",
+    "O total não é 255 usáveis, pois dois são reservados.",
+    "Os reservados são dois, e não quatro.",
+    "128 corresponde a um /25 ou a metade do /24."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "redes",
+    "ipv4",
+    "sub-rede"
+   ]
+  },
+  {
+   "enunciado": "O endereço IPv6 tem o tamanho de:",
+   "certa": "128 bits",
+   "erradas": [
+    "32 bits",
+    "48 bits",
+    "64 bits",
+    "256 bits"
+   ],
+   "explicacao": "O IPv6 usa 128 bits (representados em hexadecimal, em oito grupos), o que permite um espaço de endereços praticamente ilimitado. O IPv4 usa 32 bits, e o endereço MAC, 48 bits.",
+   "porques": [
+    "32 bits é o tamanho do IPv4.",
+    "48 bits é o tamanho do endereço MAC.",
+    "64 bits é o tamanho do prefixo de rede mais comum do IPv6, e não do endereço.",
+    "O endereço IPv6 não chega a 256 bits."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "redes",
+    "ipv6"
+   ]
+  },
+  {
+   "enunciado": "Os protocolos HTTPS, SSH e SMTP utilizam, por padrão, respectivamente, as portas:",
+   "certa": "443, 22 e 25",
+   "erradas": [
+    "80, 23 e 110",
+    "443, 21 e 143",
+    "8080, 22 e 25",
+    "443, 23 e 53"
+   ],
+   "explicacao": "Portas bem conhecidas: HTTP 80, HTTPS 443, SSH 22, Telnet 23, FTP 21, SMTP 25, DNS 53, POP3 110 e IMAP 143.",
+   "porques": [
+    "80 é a porta do HTTP, e 23, do Telnet.",
+    "21 é a porta do FTP.",
+    "8080 é uma porta alternativa do HTTP.",
+    "23 é a porta do Telnet, e 53, a do DNS."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "redes",
+    "portas",
+    "protocolos"
+   ]
+  }
+ ]
+}

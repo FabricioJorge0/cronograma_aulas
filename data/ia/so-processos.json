@@ -1,0 +1,217 @@
+{
+ "disciplina": "TI",
+ "assunto": "Sistemas Operacionais",
+ "prefixo": "sop",
+ "tags": [
+  "processo",
+  "thread",
+  "escalonamento",
+  "processador",
+  "round robin"
+ ],
+ "questoes": [
+  {
+   "enunciado": "A diferença entre programa e processo é que:",
+   "certa": "o programa é um arquivo passivo no disco, e o processo é o programa em execução",
+   "erradas": [
+    "o processo é um arquivo passivo no disco, e o programa é o processo em execução",
+    "o programa só existe na memória, e o processo só existe no disco",
+    "programa e processo são sinônimos em qualquer sistema operacional",
+    "o programa é executado pelo kernel, e o processo, pelo usuário"
+   ],
+   "explicacao": "O programa é uma entidade passiva (código guardado em disco). O processo é uma entidade ativa: o programa em execução, com seu contador de programa, registradores, pilha e espaço de memória.",
+   "porques": [
+    "Os papéis estão invertidos.",
+    "O programa existe em disco, e o processo ocupa a memória.",
+    "Os termos têm significados diferentes.",
+    "A divisão por quem executa não define a diferença."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "processo",
+    "programa"
+   ]
+  },
+  {
+   "enunciado": "Um processo que aguarda o término de uma operação de leitura em disco encontra-se no estado:",
+   "certa": "bloqueado, aguardando a E/S",
+   "erradas": [
+    "executando, com a CPU alocada ao processo",
+    "pronto, aguardando apenas a CPU para executar",
+    "novo, em fase de criação pelo sistema",
+    "terminado, após o fim da sua execução"
+   ],
+   "explicacao": "No estado bloqueado, o processo aguarda um evento, como o fim de E/S. Quando o evento ocorre, ele vai para o estado pronto, e depois será escalonado e executado.",
+   "porques": [
+    "No estado executando, o processo usa a CPU.",
+    "No estado pronto, o processo aguarda só pela CPU.",
+    "O estado novo é o da criação do processo.",
+    "O estado terminado é o do fim da execução."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "processo",
+    "estados do processo"
+   ]
+  },
+  {
+   "enunciado": "Sobre as threads de um mesmo processo, é correto afirmar que elas:",
+   "certa": "compartilham o espaço de endereçamento, mas têm pilha própria",
+   "erradas": [
+    "não compartilham nenhum recurso, e cada uma tem seu espaço de memória",
+    "compartilham a pilha, mas têm cada uma o seu próprio código",
+    "só podem ser criadas por processos diferentes, e nunca por um mesmo",
+    "executam apenas em sistemas com um único núcleo de processamento"
+   ],
+   "explicacao": "As threads do mesmo processo compartilham código, dados e arquivos abertos, mas cada uma tem sua pilha, seu contador de programa e seus registradores. Por isso a troca entre threads é mais leve que entre processos.",
+   "porques": [
+    "Processos diferentes é que têm espaços separados.",
+    "Cada thread tem a própria pilha.",
+    "As threads pertencem ao mesmo processo.",
+    "As threads também funcionam em sistemas de um único núcleo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "thread",
+    "processo"
+   ]
+  },
+  {
+   "enunciado": "No algoritmo de escalonamento Round Robin:",
+   "certa": "cada processo recebe um quantum e, se não terminar, volta ao fim da fila",
+   "erradas": [
+    "o processo com menor tempo de execução restante é sempre escolhido primeiro",
+    "os processos são executados até terminar, na ordem de chegada",
+    "o processo de maior prioridade monopoliza a CPU, sem interrupções",
+    "o processo escolhido é sorteado, sem relação com o tempo de espera"
+   ],
+   "explicacao": "O Round Robin é preemptivo e justo: cada processo usa a CPU por um quantum e, se não terminar, é colocado no fim da fila de prontos. É adequado a sistemas de tempo compartilhado.",
+   "porques": [
+    "Isso descreve o SJF/SRTF.",
+    "Isso descreve o FCFS, sem preempção.",
+    "Isso descreve prioridade sem preempção.",
+    "O Round Robin segue uma ordem de fila circular, e não um sorteio."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "escalonamento",
+    "round robin",
+    "processador"
+   ]
+  },
+  {
+   "enunciado": "Três processos, P1 (duração 24 ms), P2 (3 ms) e P3 (3 ms), chegam ao mesmo tempo, nessa ordem, e são escalonados por FCFS (primeiro a chegar, primeiro a ser atendido). O tempo médio de espera é de:",
+   "certa": "17 ms",
+   "erradas": [
+    "3 ms",
+    "10 ms",
+    "24 ms",
+    "30 ms"
+   ],
+   "explicacao": "No FCFS: P1 espera 0, P2 espera 24 e P3 espera 27. A média é (0 + 24 + 27) / 3 = 17 ms. Se a ordem fosse P2, P3, P1 (como no SJF), a média cairia para 3 ms.",
+   "porques": [
+    "3 ms seria a média no SJF (0, 3 e 6).",
+    "Esse valor não corresponde à soma dos tempos de espera.",
+    "24 ms é só a espera de P2.",
+    "Esse valor excede a soma dos tempos dividida por três."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "escalonamento",
+    "fcfs",
+    "processador"
+   ]
+  },
+  {
+   "enunciado": "O algoritmo de escalonamento SJF (Shortest Job First):",
+   "certa": "minimiza o tempo médio de espera, mas pode causar inanição",
+   "erradas": [
+    "trata todos os processos da mesma forma, e evita a inanição por completo",
+    "executa os processos na ordem de chegada, sem considerar a duração",
+    "dá a cada processo uma fatia de tempo fixa, de forma circular",
+    "escolhe sempre o processo de maior prioridade definida pelo usuário"
+   ],
+   "explicacao": "O SJF é ótimo em tempo médio de espera, mas processos longos podem ficar sempre adiados (inanição, ou starvation) se chegarem processos curtos continuamente. O envelhecimento (aging) é uma forma de aliviar esse problema.",
+   "porques": [
+    "O SJF favorece os curtos, e pode causar inanição.",
+    "Isso descreve o FCFS.",
+    "Isso descreve o Round Robin.",
+    "Isso descreve o escalonamento por prioridades."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "escalonamento",
+    "sjf",
+    "processador"
+   ]
+  },
+  {
+   "enunciado": "Entre as condições necessárias para a ocorrência de um deadlock (impasse), está:",
+   "certa": "a espera circular, em que cada processo espera um recurso do próximo",
+   "erradas": [
+    "a preempção de recursos, em que o sistema retira o recurso do processo",
+    "o uso de recursos compartilhados que podem ser acessados por vários ao mesmo tempo",
+    "a liberação dos recursos pelo processo antes de solicitar novos recursos",
+    "a existência de apenas um processo no sistema, usando todos os recursos"
+   ],
+   "explicacao": "As quatro condições de Coffman são: exclusão mútua, posse e espera, não preempção e espera circular. Se uma delas for impedida, o deadlock não ocorre.",
+   "porques": [
+    "A ocorrência exige a não preempção.",
+    "Exige recursos de uso exclusivo (exclusão mútua).",
+    "Exige posse e espera: o processo retém recursos enquanto pede outros.",
+    "O deadlock exige mais de um processo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "deadlock",
+    "processo"
+   ]
+  },
+  {
+   "enunciado": "Uma condição de corrida (race condition) ocorre quando:",
+   "certa": "o resultado depende da ordem de execução de threads sobre dados compartilhados",
+   "erradas": [
+    "um processo fica esperando indefinidamente por um recurso que nunca será liberado",
+    "dois processos usam duas CPUs diferentes, e um termina antes do outro",
+    "um processo termina de executar antes de seu processo pai",
+    "o sistema operacional alterna rápido demais entre dois processos independentes"
+   ],
+   "explicacao": "A condição de corrida ocorre em seções críticas sem sincronização adequada, e o resultado varia conforme o escalonamento. Mutex e semáforos garantem a exclusão mútua.",
+   "porques": [
+    "Isso descreve a inanição ou o deadlock.",
+    "Usar duas CPUs não é uma condição de corrida.",
+    "Isso descreve um processo órfão.",
+    "Alternar entre processos independentes não gera corrida, se não houver dados compartilhados."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "processo",
+    "concorrência",
+    "exclusão mútua"
+   ]
+  },
+  {
+   "enunciado": "Um semáforo binário (ou mutex), usado na sincronização de processos, serve principalmente para:",
+   "certa": "garantir a exclusão mútua no acesso a uma região crítica",
+   "erradas": [
+    "acelerar o acesso à memória, mantendo os dados mais usados em cache",
+    "dividir a CPU em fatias iguais de tempo entre todos os processos",
+    "criptografar a comunicação entre dois processos de usuários diferentes",
+    "converter endereços virtuais em endereços físicos na memória"
+   ],
+   "explicacao": "O mutex permite que apenas um processo ou thread por vez entre em uma região crítica, o que evita condições de corrida. Os demais ficam bloqueados até a liberação.",
+   "porques": [
+    "Isso descreve a memória cache.",
+    "Isso descreve o escalonamento Round Robin.",
+    "O mutex não trata de criptografia.",
+    "Isso descreve a MMU, na tradução de endereços."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "semáforo",
+    "mutex",
+    "processo"
+   ]
+  }
+ ]
+}

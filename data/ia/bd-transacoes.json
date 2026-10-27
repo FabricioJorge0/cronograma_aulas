@@ -1,0 +1,172 @@
+{
+ "disciplina": "TI",
+ "assunto": "Banco de Dados",
+ "prefixo": "bdt",
+ "tags": [
+  "transação",
+  "acid"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Em uma transferência bancária, o valor é debitado de uma conta, mas ocorre uma falha antes do crédito na outra, e o banco desfaz o débito. Esse comportamento ilustra a propriedade ACID da:",
+   "certa": "atomicidade, em que a transação é executada por inteiro ou não é executada",
+   "erradas": [
+    "consistência, em que o banco passa de um estado válido a outro estado qualquer",
+    "isolamento, em que transações simultâneas não interferem entre si",
+    "durabilidade, em que o resultado confirmado permanece mesmo com falhas",
+    "integridade referencial, em que as chaves estrangeiras são sempre válidas"
+   ],
+   "explicacao": "A atomicidade determina que a transação é indivisível: ou todas as operações são efetivadas (commit), ou nenhuma é (rollback). A consistência leva o banco de um estado válido a outro válido; o isolamento trata da concorrência; a durabilidade, da persistência após o commit.",
+   "porques": [
+    "A consistência leva de um estado válido a outro válido, e não a qualquer estado.",
+    "O isolamento trata da concorrência entre transações.",
+    "A durabilidade trata da persistência após o commit.",
+    "A integridade referencial trata das chaves estrangeiras."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "acid",
+    "atomicidade",
+    "transação"
+   ]
+  },
+  {
+   "enunciado": "A propriedade da durabilidade, em uma transação ACID, garante que:",
+   "certa": "depois do commit, os efeitos permanecem mesmo diante de falhas",
+   "erradas": [
+    "as operações da transação sejam executadas todas ou nenhuma delas",
+    "as transações concorrentes não enxerguem os resultados parciais umas das outras",
+    "as regras de integridade do banco sejam respeitadas ao final da transação",
+    "o banco de dados esteja sempre disponível, sem qualquer interrupção de serviço"
+   ],
+   "explicacao": "A durabilidade assegura que o que foi confirmado persiste, por meio de logs de transação (write-ahead logging) e gravação em meio não volátil.",
+   "porques": [
+    "Isso descreve a atomicidade.",
+    "Isso descreve o isolamento.",
+    "Isso descreve a consistência.",
+    "A durabilidade trata da persistência dos dados, e não da disponibilidade contínua do serviço."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "acid",
+    "durabilidade",
+    "transação"
+   ]
+  },
+  {
+   "enunciado": "A leitura, por uma transação, de dados que foram modificados por outra transação ainda não confirmada (e que pode sofrer rollback) é chamada de:",
+   "certa": "leitura suja (dirty read)",
+   "erradas": [
+    "leitura não repetível (non-repeatable read)",
+    "leitura fantasma (phantom read)",
+    "impasse (deadlock)",
+    "perda de atualização (lost update)"
+   ],
+   "explicacao": "Na leitura suja, a transação lê um dado não confirmado, que pode ser desfeito depois. A leitura não repetível ocorre quando uma releitura traz valor diferente; a fantasma, quando uma releitura traz novas linhas.",
+   "porques": [
+    "Na leitura não repetível, o dado lido já foi confirmado, mas muda entre duas leituras.",
+    "Na leitura fantasma, aparecem ou somem linhas entre duas consultas.",
+    "O deadlock é uma espera circular entre transações.",
+    "A perda de atualização é a sobrescrita de uma alteração por outra."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "transação",
+    "isolamento",
+    "dirty read"
+   ]
+  },
+  {
+   "enunciado": "Entre os níveis de isolamento de transações do padrão SQL, o mais restritivo, que evita leituras sujas, não repetíveis e fantasmas, é o:",
+   "certa": "SERIALIZABLE",
+   "erradas": [
+    "READ UNCOMMITTED",
+    "READ COMMITTED",
+    "REPEATABLE READ",
+    "AUTOCOMMIT"
+   ],
+   "explicacao": "O SERIALIZABLE faz as transações se comportarem como se fossem executadas em série, evitando as três anomalias, mas com menor concorrência. O READ UNCOMMITTED permite leituras sujas, e o READ COMMITTED evita só essas.",
+   "porques": [
+    "O READ UNCOMMITTED é o menos restritivo, e permite leituras sujas.",
+    "O READ COMMITTED evita apenas as leituras sujas.",
+    "O REPEATABLE READ evita leituras sujas e não repetíveis, mas pode permitir fantasmas, no padrão SQL.",
+    "O AUTOCOMMIT não é um nível de isolamento."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "transação",
+    "isolamento",
+    "serializable"
+   ]
+  },
+  {
+   "enunciado": "Um deadlock (impasse) em um banco de dados ocorre quando:",
+   "certa": "duas ou mais transações aguardam bloqueios mantidos umas pelas outras",
+   "erradas": [
+    "uma transação lê dados que outra ainda não confirmou e depois desfez",
+    "o banco fica sem espaço em disco e não aceita novas gravações de dados",
+    "uma consulta demora mais tempo que o limite configurado e é encerrada",
+    "uma transação é cancelada pelo usuário antes da confirmação"
+   ],
+   "explicacao": "No deadlock, há espera circular: T1 bloqueia o recurso A e espera B, enquanto T2 bloqueia B e espera A. O SGBD detecta o impasse e aborta uma das transações (vítima).",
+   "porques": [
+    "Isso descreve uma leitura suja.",
+    "Isso é falta de espaço, e não impasse.",
+    "Isso é um timeout de consulta.",
+    "Isso é um cancelamento manual."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "transação",
+    "deadlock",
+    "bloqueio"
+   ]
+  },
+  {
+   "enunciado": "Em uma sessão SQL, o comando ROLLBACK:",
+   "certa": "desfaz as alterações feitas desde o último COMMIT ou SAVEPOINT",
+   "erradas": [
+    "confirma definitivamente as alterações realizadas na transação corrente",
+    "remove a tabela e todos os dados armazenados nela em definitivo",
+    "cria uma cópia de segurança do banco de dados em outro servidor",
+    "concede privilégios de acesso a outros usuários do banco de dados"
+   ],
+   "explicacao": "O ROLLBACK, comando da TCL, descarta as alterações pendentes da transação. O COMMIT as confirma, e o SAVEPOINT permite desfazer parcialmente até um ponto marcado.",
+   "porques": [
+    "Isso descreve o COMMIT.",
+    "Isso descreve o DROP TABLE.",
+    "O ROLLBACK não cria backup.",
+    "Isso descreve o GRANT."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "transação",
+    "rollback",
+    "commit"
+   ]
+  },
+  {
+   "enunciado": "No teorema CAP, aplicado a bancos de dados distribuídos, quando ocorre uma partição de rede, o sistema precisa escolher entre:",
+   "certa": "consistência e disponibilidade",
+   "erradas": [
+    "atomicidade e durabilidade",
+    "confidencialidade e integridade",
+    "latência e escalabilidade",
+    "normalização e desempenho"
+   ],
+   "explicacao": "O teorema CAP afirma que, diante de uma partição de rede (P), um sistema distribuído não pode garantir ao mesmo tempo consistência (C) e disponibilidade (A): precisa priorizar uma delas.",
+   "porques": [
+    "Atomicidade e durabilidade são propriedades ACID, e não termos do CAP.",
+    "Confidencialidade e integridade fazem parte da segurança da informação.",
+    "Latência e escalabilidade não são os termos do CAP.",
+    "Normalização e desempenho não são termos do CAP."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "nosql",
+    "cap",
+    "transação"
+   ]
+  }
+ ]
+}

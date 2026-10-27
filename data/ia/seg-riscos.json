@@ -1,0 +1,218 @@
+{
+ "disciplina": "TI",
+ "assunto": "Segurança da Informação",
+ "prefixo": "segr",
+ "tags": [
+  "continuidade",
+  "risco",
+  "desastre"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Uma empresa contrata um seguro cibernético para reduzir o impacto financeiro de um possível vazamento de dados. Em relação ao tratamento do risco, essa decisão representa:",
+   "certa": "transferir o risco",
+   "erradas": [
+    "evitar o risco",
+    "aceitar o risco",
+    "mitigar o risco, por meio de controles técnicos",
+    "ignorar o risco, sem qualquer tratamento"
+   ],
+   "explicacao": "Transferir o risco é repassar o impacto a um terceiro, como em um seguro ou na terceirização. Mitigar reduz a probabilidade ou o impacto; evitar elimina a atividade; aceitar é assumir o risco conscientemente.",
+   "porques": [
+    "Evitar seria deixar de realizar a atividade que gera o risco.",
+    "Aceitar seria assumir o risco sem ação adicional.",
+    "Mitigar seria adotar controles que reduzem probabilidade ou impacto.",
+    "Contratar um seguro é um tratamento deliberado do risco."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "risco",
+    "tratamento de risco"
+   ]
+  },
+  {
+   "enunciado": "Na gestão de riscos de segurança, o nível de risco é geralmente obtido pela combinação:",
+   "certa": "da probabilidade de uma ameaça com o impacto no negócio",
+   "erradas": [
+    "do custo dos ativos com o número de usuários da organização",
+    "da quantidade de vulnerabilidades com a idade dos sistemas",
+    "do número de ameaças conhecidas com o tamanho da equipe de TI",
+    "da quantidade de backups com o número de servidores"
+   ],
+   "explicacao": "O risco combina a probabilidade de uma ameaça explorar uma vulnerabilidade e o impacto resultante. Isso orienta a priorização do tratamento.",
+   "porques": [
+    "Custo dos ativos e usuários isoladamente não definem o risco.",
+    "A idade dos sistemas não é fator da definição.",
+    "A equipe de TI não entra na definição do risco.",
+    "Backups e servidores não definem o nível de risco."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "risco",
+    "probabilidade",
+    "impacto"
+   ]
+  },
+  {
+   "enunciado": "A Análise de Impacto nos Negócios (BIA) tem como objetivo principal:",
+   "certa": "identificar processos críticos e o impacto de sua interrupção",
+   "erradas": [
+    "instalar os equipamentos de uma instalação alternativa para a recuperação",
+    "treinar os funcionários para a utilização de sistemas de backup",
+    "testar as vulnerabilidades da rede por meio de ataques simulados",
+    "selecionar o fornecedor de nuvem mais barato para o armazenamento"
+   ],
+   "explicacao": "A BIA identifica os processos essenciais, as dependências e os impactos da interrupção ao longo do tempo, e fornece insumos para definir o RTO, o RPO e as estratégias de continuidade.",
+   "porques": [
+    "Isso é implementação de uma estratégia, e não análise de impacto.",
+    "Treinar é uma etapa de capacitação, e não a análise.",
+    "Isso descreve o pentest.",
+    "Escolher fornecedor não é o objetivo da BIA."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "bia",
+    "continuidade"
+   ]
+  },
+  {
+   "enunciado": "O RTO (Recovery Time Objective) é:",
+   "certa": "o tempo máximo aceitável para restabelecer um serviço após uma interrupção",
+   "erradas": [
+    "a quantidade máxima de dados que a organização aceita perder, medida em tempo",
+    "o custo total da recuperação de um incidente após sua ocorrência",
+    "o prazo de validade de uma cópia de segurança dos dados da empresa",
+    "o número de vezes que um plano de recuperação é testado por ano"
+   ],
+   "explicacao": "O RTO define em quanto tempo o serviço precisa voltar a funcionar. O RPO define até que ponto no passado a perda de dados é tolerável, e orienta a frequência dos backups.",
+   "porques": [
+    "Isso descreve o RPO.",
+    "O RTO é medido em tempo, e não em custo.",
+    "Isso não é o RTO.",
+    "A frequência de testes não é o RTO."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "rto",
+    "rpo",
+    "continuidade"
+   ]
+  },
+  {
+   "enunciado": "O RPO (Recovery Point Objective) de 4 horas significa que:",
+   "certa": "a organização aceita perder, no máximo, os dados das últimas 4 horas",
+   "erradas": [
+    "o serviço deve ser restabelecido em, no máximo, 4 horas após o incidente",
+    "os backups devem ser guardados por, no mínimo, 4 horas antes de serem apagados",
+    "o plano de recuperação deve ser testado a cada 4 horas pela equipe de TI",
+    "a organização aceita ficar até 4 horas sem acesso aos dados de seus clientes"
+   ],
+   "explicacao": "O RPO indica a perda de dados tolerável, em tempo; com RPO de 4 horas, os backups ou a replicação devem ocorrer ao menos a cada 4 horas. A recuperação do serviço em um tempo é o RTO.",
+   "porques": [
+    "Isso descreve o RTO.",
+    "O RPO não trata do tempo de retenção.",
+    "O RPO não trata da frequência de testes.",
+    "O tempo sem acesso é o RTO, e não o RPO."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "rpo",
+    "backup",
+    "continuidade"
+   ]
+  },
+  {
+   "enunciado": "A diferença entre o Plano de Continuidade de Negócios (PCN/BCP) e o Plano de Recuperação de Desastres (DRP) é que o:",
+   "certa": "PCN trata da continuidade do negócio, e o DRP da recuperação da TI",
+   "erradas": [
+    "DRP trata da continuidade dos processos de negócio, e o PCN apenas dos backups",
+    "PCN cuida somente do treinamento das equipes, e o DRP dos contratos",
+    "PCN e DRP são o mesmo plano, com nomes diferentes em cada organização",
+    "PCN trata apenas de incêndios, e o DRP apenas de ataques cibernéticos"
+   ],
+   "explicacao": "O PCN (BCP) é abrangente: garante que as funções críticas do negócio continuem em um incidente. O DRP é focado na recuperação dos sistemas e da infraestrutura de TI, e é um componente do esforço de continuidade.",
+   "porques": [
+    "Os papéis estão trocados.",
+    "Nenhum dos planos se limita a treinamento ou contratos.",
+    "Os planos são complementares, e não idênticos.",
+    "Ambos tratam de qualquer tipo de interrupção."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "bcp",
+    "drp",
+    "continuidade",
+    "desastre"
+   ]
+  },
+  {
+   "enunciado": "A ABNT NBR ISO 22313 é a norma que:",
+   "certa": "dá orientações para implementar o sistema de continuidade da ISO 22301",
+   "erradas": [
+    "especifica os requisitos do sistema de gestão de segurança da informação",
+    "define as práticas de gerenciamento de serviços de tecnologia da informação",
+    "estabelece o processo de gestão de riscos de segurança da informação",
+    "regula o desenvolvimento seguro de software nas organizações"
+   ],
+   "explicacao": "A ISO 22301 especifica os requisitos do SGCN (Sistema de Gestão de Continuidade de Negócios), e a ISO 22313 fornece as orientações para sua implementação. Os requisitos do SGSI estão na ISO 27001, e os riscos de segurança na ISO 27005.",
+   "porques": [
+    "Isso descreve a ISO/IEC 27001.",
+    "Isso descreve a ISO/IEC 20000.",
+    "Isso descreve a ISO/IEC 27005.",
+    "A norma não trata de desenvolvimento seguro de software."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "nbr 22313",
+    "iso 22301",
+    "continuidade"
+   ]
+  },
+  {
+   "enunciado": "Entre os tipos de backup, o backup diferencial copia:",
+   "certa": "os dados alterados desde o último backup completo",
+   "erradas": [
+    "todos os dados, independentemente de terem sido alterados ou não",
+    "apenas os dados alterados desde o último backup de qualquer tipo",
+    "somente os arquivos novos, ignorando as alterações em arquivos antigos",
+    "apenas os metadados dos arquivos, sem o seu conteúdo original"
+   ],
+   "explicacao": "O completo copia tudo; o incremental copia as mudanças desde o último backup de qualquer tipo; o diferencial copia as mudanças desde o último completo, o que facilita a restauração, mas ocupa mais espaço a cada dia.",
+   "porques": [
+    "Isso descreve o backup completo.",
+    "Isso descreve o backup incremental.",
+    "O diferencial copia também arquivos alterados, e não só os novos.",
+    "O diferencial copia o conteúdo, e não apenas metadados."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "backup",
+    "diferencial",
+    "incremental"
+   ]
+  },
+  {
+   "enunciado": "A regra de backup 3-2-1 recomenda manter:",
+   "certa": "três cópias dos dados, em dois tipos de mídia, com uma cópia fora do local",
+   "erradas": [
+    "uma cópia dos dados, em três locais, com dois responsáveis pelas restaurações",
+    "três cópias dos dados, em um único tipo de mídia, guardadas no mesmo local",
+    "duas cópias dos dados, em um tipo de mídia, com uma cópia testada por ano",
+    "uma cópia, em dois tipos de mídia, atualizada a cada três horas"
+   ],
+   "explicacao": "A regra 3-2-1 diz: 3 cópias dos dados, em 2 mídias diferentes, com 1 cópia off-site (fora do local). Isso reduz o risco de perda por falha de mídia, desastre local ou ransomware.",
+   "porques": [
+    "Os números não correspondem à regra.",
+    "A regra pede mídias diferentes e uma cópia remota.",
+    "A regra pede três cópias, e não duas.",
+    "A regra não fixa um intervalo de atualização."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "backup",
+    "3-2-1",
+    "continuidade"
+   ]
+  }
+ ]
+}

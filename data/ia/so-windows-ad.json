@@ -1,0 +1,147 @@
+{
+ "disciplina": "TI",
+ "assunto": "Sistemas Operacionais",
+ "prefixo": "soa",
+ "tags": [
+  "active directory",
+  "windows",
+  "domínio"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O Active Directory Domain Services (AD DS) é:",
+   "certa": "um serviço de diretório que centraliza autenticação e autorização",
+   "erradas": [
+    "um sistema de arquivos usado para o armazenamento de dados no Windows",
+    "um programa de backup dos servidores de um domínio",
+    "um serviço que atribui endereços IP a computadores de uma rede",
+    "um navegador de internet integrado ao sistema operacional"
+   ],
+   "explicacao": "O AD DS armazena objetos (usuários, grupos, computadores) em um diretório e provê autenticação (Kerberos) e autorização centralizadas, além da aplicação de políticas.",
+   "porques": [
+    "O sistema de arquivos é o NTFS.",
+    "O AD não é uma ferramenta de backup.",
+    "Isso descreve o DHCP.",
+    "O AD não é um navegador."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "active directory",
+    "domínio"
+   ]
+  },
+  {
+   "enunciado": "Em um domínio do Active Directory, o controlador de domínio (DC) é:",
+   "certa": "o servidor que executa o AD DS e autentica usuários e computadores",
+   "erradas": [
+    "o computador do usuário final, no qual os programas são executados",
+    "o servidor que apenas armazena os arquivos compartilhados na rede",
+    "o equipamento que conecta a rede local à internet, por meio de roteamento",
+    "o programa que controla as impressoras e os dispositivos USB"
+   ],
+   "explicacao": "O DC mantém uma cópia do banco do AD, valida os logons e aplica as políticas de grupo. É recomendável haver mais de um DC, por redundância.",
+   "porques": [
+    "Esse é o computador cliente.",
+    "Isso descreve um servidor de arquivos.",
+    "Isso descreve um roteador.",
+    "O DC não é um programa de impressoras."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "active directory",
+    "controlador de domínio"
+   ]
+  },
+  {
+   "enunciado": "As Políticas de Grupo (GPO) do Active Directory permitem:",
+   "certa": "aplicar configurações e restrições de forma centralizada",
+   "erradas": [
+    "criptografar as mensagens de e-mail trocadas entre os usuários da rede",
+    "atribuir endereços IP aos computadores da rede de forma automática",
+    "traduzir nomes de domínio em endereços IP para os clientes",
+    "fazer a cópia de segurança dos dados dos usuários em um servidor"
+   ],
+   "explicacao": "As GPOs são vinculadas a sites, domínios e unidades organizacionais (OUs), e definem configurações (senhas, restrições, scripts, software). A ordem de aplicação é local, site, domínio e OU (LSDOU).",
+   "porques": [
+    "A criptografia de e-mails não é função das GPOs.",
+    "Isso descreve o DHCP.",
+    "Isso descreve o DNS.",
+    "Isso descreve uma solução de backup."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "active directory",
+    "gpo",
+    "políticas de grupo"
+   ]
+  },
+  {
+   "enunciado": "O protocolo de autenticação padrão em domínios Active Directory modernos é o:",
+   "certa": "Kerberos, baseado em tickets emitidos por um KDC",
+   "erradas": [
+    "Telnet, baseado em envio das senhas em texto claro pela rede",
+    "SMTP, baseado no envio de mensagens entre servidores de e-mail",
+    "FTP, baseado na transferência de arquivos entre cliente e servidor",
+    "DHCP, baseado na distribuição de endereços IP aos clientes"
+   ],
+   "explicacao": "O Kerberos usa tickets (TGT e tickets de serviço), emitidos pelo KDC, que roda no controlador de domínio, para autenticar sem enviar a senha pela rede. O NTLM é o protocolo legado, usado como alternativa.",
+   "porques": [
+    "O Telnet não é um protocolo de autenticação e envia dados em texto claro.",
+    "O SMTP é protocolo de e-mail.",
+    "O FTP transfere arquivos.",
+    "O DHCP distribui endereços IP."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "active directory",
+    "kerberos",
+    "autenticação"
+   ]
+  },
+  {
+   "enunciado": "O LDAP é um protocolo usado para:",
+   "certa": "consultar e alterar informações em serviços de diretório",
+   "erradas": [
+    "traduzir nomes de domínio em endereços IP em uma rede",
+    "enviar mensagens de e-mail entre servidores de correio",
+    "transferir páginas de hipertexto entre servidor e navegador",
+    "atribuir endereços IP de forma dinâmica aos computadores da rede"
+   ],
+   "explicacao": "O LDAP (Lightweight Directory Access Protocol) acessa serviços de diretório, por padrão na porta 389 (636 no LDAPS, com TLS). O AD é compatível com o LDAP.",
+   "porques": [
+    "Isso descreve o DNS.",
+    "Isso descreve o SMTP.",
+    "Isso descreve o HTTP.",
+    "Isso descreve o DHCP."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "active directory",
+    "ldap"
+   ]
+  },
+  {
+   "enunciado": "No Active Directory, uma unidade organizacional (OU) é:",
+   "certa": "um contêiner que organiza objetos e recebe GPOs",
+   "erradas": [
+    "um servidor físico que armazena a cópia do banco de dados do domínio",
+    "um protocolo de autenticação que emite os tickets para os usuários",
+    "um endereço IP reservado para os servidores do domínio",
+    "um tipo de impressora compartilhada, disponível na rede da empresa"
+   ],
+   "explicacao": "A OU agrupa usuários, grupos e computadores em uma estrutura hierárquica, simplificando a delegação de tarefas administrativas e a aplicação de GPOs. Ela não é um servidor nem um protocolo.",
+   "porques": [
+    "Isso descreve o controlador de domínio.",
+    "Isso descreve o Kerberos.",
+    "A OU não é um endereço IP.",
+    "A OU não é um dispositivo físico."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "active directory",
+    "ou",
+    "unidade organizacional"
+   ]
+  }
+ ]
+}

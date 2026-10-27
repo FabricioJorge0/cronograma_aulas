@@ -1,0 +1,264 @@
+{
+ "disciplina": "TI",
+ "assunto": "Programação",
+ "prefixo": "poo",
+ "tags": [
+  "orientação a objetos",
+  "classe",
+  "herança",
+  "polimorfismo",
+  "encapsulamento"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O encapsulamento, na programação orientada a objetos, consiste em:",
+   "certa": "ocultar o estado interno do objeto, expondo só uma interface pública",
+   "erradas": [
+    "criar novas classes a partir de classes existentes, reaproveitando os atributos",
+    "permitir que objetos de classes diferentes respondam à mesma chamada de forma própria",
+    "declarar métodos sem implementação, para serem definidos pelas subclasses",
+    "copiar o conteúdo de um objeto, para criar outro objeto independente"
+   ],
+   "explicacao": "O encapsulamento protege os dados do objeto, e o acesso se dá por métodos (getters e setters, propriedades), o que permite validar as mudanças e preservar a consistência. A herança reaproveita; o polimorfismo varia o comportamento; a abstração define contratos.",
+   "porques": [
+    "Isso descreve a herança.",
+    "Isso descreve o polimorfismo.",
+    "Isso descreve a abstração (métodos abstratos).",
+    "Isso descreve a clonagem de objetos."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "encapsulamento",
+    "orientação a objetos"
+   ]
+  },
+  {
+   "enunciado": "O polimorfismo, em orientação a objetos, permite que:",
+   "certa": "objetos de classes diferentes respondam à mesma mensagem, cada um a seu modo",
+   "erradas": [
+    "uma classe herde atributos e métodos de outra, ampliando-os em seguida",
+    "os atributos de um objeto fiquem inacessíveis fora da classe que os define",
+    "uma classe seja instanciada uma única vez, em toda a aplicação",
+    "os objetos sejam criados sem que a classe seja previamente definida"
+   ],
+   "explicacao": "No polimorfismo, uma mesma chamada (por exemplo, calcular_area()) produz comportamentos diferentes, de acordo com a classe do objeto, em geral por sobrescrita de métodos em subclasses.",
+   "porques": [
+    "Isso descreve a herança.",
+    "Isso descreve o encapsulamento.",
+    "Isso descreve o padrão Singleton.",
+    "Objetos são criados a partir de classes."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "polimorfismo",
+    "orientação a objetos"
+   ]
+  },
+  {
+   "enunciado": "Em orientação a objetos, a sobrescrita (override) de método ocorre quando:",
+   "certa": "a subclasse redefine um método herdado, com a mesma assinatura",
+   "erradas": [
+    "uma classe define vários métodos com o mesmo nome e parâmetros diferentes",
+    "uma classe impede que seus métodos sejam herdados por outras classes",
+    "um método é chamado diversas vezes dentro de um laço de repetição",
+    "dois objetos da mesma classe têm valores de atributos diferentes"
+   ],
+   "explicacao": "Na sobrescrita, a subclasse fornece uma nova implementação de um método herdado, e é a base do polimorfismo em tempo de execução. A sobrecarga (overload) é ter vários métodos com o mesmo nome e assinaturas diferentes.",
+   "porques": [
+    "Isso descreve a sobrecarga (overload).",
+    "Isso descreve o uso de final (Java) ou de convenções, e não a sobrescrita.",
+    "Isso descreve uma chamada repetida.",
+    "Isso descreve instâncias com estados distintos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "polimorfismo",
+    "sobrescrita",
+    "herança"
+   ]
+  },
+  {
+   "enunciado": "Em Python, o método __init__ de uma classe:",
+   "certa": "é chamado ao criar uma instância, para inicializar seus atributos",
+   "erradas": [
+    "é chamado ao destruir a instância, para liberar os recursos usados por ela",
+    "deve ser chamado manualmente antes de qualquer outro método da classe",
+    "só pode ser definido em classes que herdam de outras classes",
+    "define o método principal, que inicia a execução do programa"
+   ],
+   "explicacao": "O __init__ é o inicializador: o Python o chama automaticamente após criar o objeto, e recebe self como primeiro parâmetro. O __del__ é chamado na destruição.",
+   "porques": [
+    "Isso descreve o __del__.",
+    "O __init__ é chamado automaticamente.",
+    "Qualquer classe pode ter um __init__.",
+    "O Python não tem um método principal definido pela classe."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "python",
+    "classe",
+    "construtor"
+   ]
+  },
+  {
+   "enunciado": "Considere o código Python: class A: def f(self): return 'A' / class B(A): def f(self): return 'B' + super().f() / print(B().f()). A saída é:",
+   "certa": "BA",
+   "erradas": [
+    "B",
+    "A",
+    "AB",
+    "um erro, pois super() não pode ser usado nesse contexto"
+   ],
+   "explicacao": "B().f() executa o f de B, que retorna 'B' concatenado ao resultado de super().f(), isto é, o f de A ('A'). O resultado é 'BA'.",
+   "porques": [
+    "O método de B também chama o de A.",
+    "O método de B é chamado primeiro, e não só o de A.",
+    "A ordem da concatenação é B primeiro, depois A.",
+    "O uso de super() é válido nesse caso."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "python",
+    "herança",
+    "super"
+   ]
+  },
+  {
+   "enunciado": "Em Python, um método decorado com @classmethod:",
+   "certa": "recebe a própria classe como primeiro parâmetro (cls), e não a instância",
+   "erradas": [
+    "recebe a instância como primeiro parâmetro (self), como os métodos comuns",
+    "não recebe nenhum parâmetro automático, e funciona como uma função comum",
+    "só pode ser chamado a partir de uma instância criada anteriormente",
+    "é executado automaticamente quando a classe é importada"
+   ],
+   "explicacao": "O @classmethod recebe cls e pode ser chamado pela classe ou pela instância, sendo útil para construtores alternativos. O @staticmethod não recebe nem self nem cls.",
+   "porques": [
+    "Isso descreve um método de instância.",
+    "Isso descreve o @staticmethod.",
+    "O classmethod pode ser chamado pela classe, sem instância.",
+    "O classmethod não é executado automaticamente."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "python",
+    "classmethod",
+    "classe"
+   ]
+  },
+  {
+   "enunciado": "Em Python, a convenção de nomear um atributo com dois sublinhados no início (por exemplo, __saldo) serve para:",
+   "certa": "ativar o name mangling, dificultando o acesso acidental de fora da classe",
+   "erradas": [
+    "tornar o atributo estritamente privado, inacessível de qualquer forma",
+    "declarar o atributo como constante, que não pode ser alterada",
+    "indicar que o atributo pertence à classe, e não às instâncias",
+    "transformar o atributo em um método, chamado automaticamente"
+   ],
+   "explicacao": "O Python não tem atributos realmente privados: o __x tem o nome alterado (name mangling) para _Classe__x, evitando colisões em subclasses. Um único sublinhado (_x) é só uma convenção de uso interno.",
+   "porques": [
+    "Ainda é possível acessar o atributo, por meio do nome alterado.",
+    "O Python não tem constantes verdadeiras.",
+    "Os atributos de classe são definidos no corpo da classe.",
+    "O prefixo não transforma o atributo em método."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "python",
+    "encapsulamento"
+   ]
+  },
+  {
+   "enunciado": "O princípio da responsabilidade única (SRP), do SOLID, determina que:",
+   "certa": "uma classe deve ter só uma razão para mudar (responsabilidade única)",
+   "erradas": [
+    "as classes devem estar abertas para extensão e fechadas para modificação",
+    "as subclasses devem poder substituir as superclasses sem quebrar o programa",
+    "as classes devem depender de abstrações, e não de implementações concretas",
+    "as interfaces devem ser grandes, para agrupar todas as operações necessárias"
+   ],
+   "explicacao": "O SRP indica que cada classe deve ter um único motivo para mudar, o que facilita a manutenção e os testes. O OCP trata de extensão sem modificação; o LSP, da substituição; o ISP, de interfaces pequenas; o DIP, da dependência de abstrações.",
+   "porques": [
+    "Isso descreve o princípio aberto/fechado (OCP).",
+    "Isso descreve o princípio de substituição de Liskov (LSP).",
+    "Isso descreve a inversão de dependência (DIP).",
+    "O ISP recomenda interfaces pequenas e específicas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "solid",
+    "srp",
+    "orientação a objetos"
+   ]
+  },
+  {
+   "enunciado": "O princípio da inversão de dependência (DIP), do SOLID, recomenda que:",
+   "certa": "módulos de alto nível dependam de abstrações, e não de implementações",
+   "erradas": [
+    "uma classe tenha uma única responsabilidade, e apenas uma razão para mudar",
+    "as classes sejam abertas à extensão e fechadas a modificações no código",
+    "os clientes não sejam forçados a depender de métodos que não usam",
+    "as subclasses possam substituir as superclasses, sem alterar o comportamento"
+   ],
+   "explicacao": "No DIP, tanto os módulos de alto nível quanto os de baixo nível devem depender de abstrações (interfaces), e não de classes concretas, o que reduz o acoplamento e facilita testes e substituições, por exemplo, com injeção de dependência.",
+   "porques": [
+    "Isso descreve o SRP.",
+    "Isso descreve o OCP.",
+    "Isso descreve o ISP.",
+    "Isso descreve o LSP."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "solid",
+    "dip",
+    "orientação a objetos"
+   ]
+  },
+  {
+   "enunciado": "Em Python, a diferença entre listas e tuplas é que as:",
+   "certa": "listas são mutáveis, e as tuplas são imutáveis",
+   "erradas": [
+    "tuplas são mutáveis, e as listas são imutáveis",
+    "listas só aceitam números, e as tuplas, apenas textos",
+    "tuplas têm tamanho variável, e as listas, tamanho fixo",
+    "listas e tuplas são idênticas, e diferem apenas na sintaxe"
+   ],
+   "explicacao": "Listas ([1, 2]) podem ser alteradas (append, atribuição por índice). Tuplas ((1, 2)) não podem ser modificadas depois de criadas, e por isso podem ser usadas como chaves de dicionário, se seus elementos também forem imutáveis.",
+   "porques": [
+    "Os papéis estão invertidos.",
+    "Ambas aceitam qualquer tipo de elemento.",
+    "A lista tem tamanho variável.",
+    "Elas diferem na mutabilidade, além da sintaxe."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "python",
+    "lista",
+    "tupla"
+   ]
+  },
+  {
+   "enunciado": "Em Python, em um bloco try/except/finally, o código do bloco finally:",
+   "certa": "é executado sempre, quer tenha havido uma exceção ou não",
+   "erradas": [
+    "é executado apenas se ocorrer uma exceção no bloco try",
+    "é executado apenas se nenhuma exceção ocorrer no bloco try",
+    "é executado apenas se o bloco except tiver tratado a exceção",
+    "nunca é executado, se o bloco try retornar um valor"
+   ],
+   "explicacao": "O finally é usado para liberar recursos (fechar arquivos e conexões): ele roda ao final, com ou sem exceção, e mesmo se houver return no try ou no except. O else só roda se não houver exceção.",
+   "porques": [
+    "O finally também roda quando não há exceção.",
+    "O finally roda também quando há exceção.",
+    "O finally roda também se a exceção não for tratada.",
+    "O finally roda mesmo com um return no try."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "python",
+    "exceções",
+    "try"
+   ]
+  }
+ ]
+}

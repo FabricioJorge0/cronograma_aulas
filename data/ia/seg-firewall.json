@@ -1,0 +1,172 @@
+{
+ "disciplina": "TI",
+ "assunto": "Segurança da Informação",
+ "prefixo": "segf",
+ "tags": [
+  "firewall",
+  "zero trust",
+  "intrusão",
+  "ids"
+ ],
+ "questoes": [
+  {
+   "enunciado": "A diferença entre IDS e IPS é que o:",
+   "certa": "IDS detecta e alerta, e o IPS pode também bloquear",
+   "erradas": [
+    "IPS apenas detecta e alerta, e o IDS bloqueia o tráfego malicioso",
+    "IDS atua só em redes sem fio, e o IPS atua só em redes cabeadas",
+    "IDS e IPS são ferramentas de criptografia de tráfego, com a mesma função",
+    "IDS protege apenas servidores web, e o IPS protege apenas bancos de dados"
+   ],
+   "explicacao": "O IDS (Intrusion Detection System) monitora e gera alertas. O IPS (Intrusion Prevention System) fica em linha com o tráfego e pode bloquear automaticamente os eventos maliciosos.",
+   "porques": [
+    "Os papéis estão invertidos.",
+    "Ambos podem atuar em qualquer tipo de rede.",
+    "Não são ferramentas de criptografia.",
+    "Não se restringem a servidores web ou bancos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ids",
+    "ips",
+    "intrusão"
+   ]
+  },
+  {
+   "enunciado": "Um firewall com inspeção de estado (stateful):",
+   "certa": "acompanha o estado das conexões e decide pelo contexto do tráfego",
+   "erradas": [
+    "analisa somente o endereço de origem de cada pacote, sem manter registros",
+    "examina o conteúdo das aplicações para bloquear apenas vírus e malware",
+    "criptografa todo o tráfego que passa entre a rede interna e a internet",
+    "funciona exclusivamente como um proxy de aplicação, no nível da camada 7"
+   ],
+   "explicacao": "O firewall stateful mantém uma tabela de conexões e permite apenas pacotes de respostas a conexões legítimas já iniciadas. O filtro de pacotes simples avalia cada pacote isoladamente.",
+   "porques": [
+    "Isso descreve o filtro de pacotes simples, sem estado.",
+    "A inspeção de malware é de outras soluções, como antivírus e UTM.",
+    "O firewall não criptografa o tráfego, o que é papel da VPN ou do TLS.",
+    "O firewall stateful atua principalmente nas camadas 3 e 4."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "firewall",
+    "stateful"
+   ]
+  },
+  {
+   "enunciado": "Um WAF (Web Application Firewall) tem como função principal:",
+   "certa": "filtrar o tráfego HTTP e proteger aplicações web de SQL injection e XSS",
+   "erradas": [
+    "bloquear o tráfego de entrada de qualquer protocolo pela análise de portas",
+    "distribuir a carga de requisições entre vários servidores de aplicação",
+    "armazenar em cache o conteúdo estático para acelerar o acesso",
+    "estabelecer túneis criptografados entre filiais da empresa pela internet"
+   ],
+   "explicacao": "O WAF atua na camada de aplicação (camada 7), inspecionando requisições e respostas HTTP para bloquear ataques às aplicações web, como injeção, XSS e outros riscos do OWASP Top 10.",
+   "porques": [
+    "Essa é a função de um firewall de rede tradicional.",
+    "Essa é a função de um balanceador de carga.",
+    "Essa é a função de um proxy de cache ou CDN.",
+    "Essa é a função de uma VPN."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "waf",
+    "firewall",
+    "aplicação web"
+   ]
+  },
+  {
+   "enunciado": "Uma DMZ (zona desmilitarizada) é:",
+   "certa": "uma rede intermediária com serviços públicos, isolada da rede interna",
+   "erradas": [
+    "uma rede interna sem acesso à internet, destinada a dados muito sigilosos",
+    "um tipo de firewall que dispensa regras e deixa passar todo o tráfego",
+    "uma área de armazenamento criptografado de cópias de segurança remotas",
+    "um protocolo para a criação de túneis entre dois pontos da rede"
+   ],
+   "explicacao": "Na DMZ ficam servidores acessíveis externamente (web, e-mail, DNS), separados da rede interna por firewalls. Se um servidor for comprometido, o atacante não alcança diretamente a rede interna.",
+   "porques": [
+    "Isso descreve uma rede isolada (air gap).",
+    "A DMZ não é um firewall liberado.",
+    "A DMZ não é um local de backup.",
+    "A DMZ não é um protocolo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "dmz",
+    "firewall",
+    "rede"
+   ]
+  },
+  {
+   "enunciado": "O modelo de segurança Zero Trust baseia-se no princípio de:",
+   "certa": "nunca confiar e sempre verificar a cada acesso",
+   "erradas": [
+    "confiar em tudo que está dentro do perímetro da rede corporativa",
+    "confiar nos dispositivos já autenticados, sem reavaliações posteriores",
+    "usar apenas um firewall de perímetro e a proteção por antivírus",
+    "dispensar a autenticação para usuários conectados por VPN"
+   ],
+   "explicacao": "No Zero Trust (NIST SP 800-207), nenhuma entidade é confiável só por estar na rede interna: cada acesso é autenticado e autorizado de forma contínua, com menor privilégio e microssegmentação.",
+   "porques": [
+    "Zero Trust rejeita a confiança por localização na rede.",
+    "A verificação é contínua, e não feita uma vez.",
+    "Zero Trust vai além do firewall de perímetro.",
+    "O acesso por VPN também é verificado."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "zero trust",
+    "nist"
+   ]
+  },
+  {
+   "enunciado": "Uma VPN (rede privada virtual) permite:",
+   "certa": "criar um túnel criptografado sobre uma rede pública",
+   "erradas": [
+    "bloquear o tráfego malicioso pela análise de assinaturas de ataque",
+    "gerar e armazenar certificados digitais para os usuários da empresa",
+    "dividir a rede em segmentos, em que cada um tem sua própria sub-rede",
+    "balancear as requisições entre servidores para aumentar a disponibilidade"
+   ],
+   "explicacao": "A VPN estabelece um canal seguro (por exemplo, com IPsec ou TLS) sobre a internet, garantindo confidencialidade e integridade, e permite o acesso remoto seguro à rede corporativa.",
+   "porques": [
+    "Isso descreve a função de um IPS.",
+    "Isso descreve a função de uma autoridade certificadora.",
+    "Isso descreve a segmentação de rede.",
+    "Isso descreve o balanceamento de carga."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "vpn",
+    "ipsec",
+    "túnel"
+   ]
+  },
+  {
+   "enunciado": "Uma solução SIEM (Security Information and Event Management) tem como função:",
+   "certa": "centralizar e correlacionar logs e eventos de segurança, gerando alertas",
+   "erradas": [
+    "criptografar os dados em repouso e em trânsito nos servidores da empresa",
+    "bloquear automaticamente o acesso a sites de conteúdo indevido",
+    "emitir os certificados digitais usados pelos servidores da organização",
+    "fazer as cópias de segurança diárias dos bancos de dados corporativos"
+   ],
+   "explicacao": "O SIEM centraliza logs de firewalls, servidores e aplicações, correlaciona eventos e identifica incidentes, apoiando a detecção, a investigação e a conformidade.",
+   "porques": [
+    "O SIEM não é uma ferramenta de criptografia.",
+    "Isso descreve um filtro de conteúdo web.",
+    "Isso descreve uma autoridade certificadora.",
+    "Isso descreve uma solução de backup."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "siem",
+    "log",
+    "monitoramento"
+   ]
+  }
+ ]
+}
