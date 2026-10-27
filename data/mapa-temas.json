@@ -1,6 +1,6 @@
 {
- "versao": "2805b56bf1",
- "geradoEm": "2026-10-27T15:00:38.566Z",
+ "versao": "ec11ea0750",
+ "geradoEm": "2026-10-27T15:14:21.033Z",
  "itens": {
   "1027-b1-1": {
    "rotulo": "Segurança da Informação: Conceitos 1",
@@ -137,8 +137,8 @@
    "tags": [
     "assédio"
    ],
-   "nivel": "assunto",
-   "qtd": 100
+   "nivel": "exato",
+   "qtd": 10
   },
   "1030-b2-1": {
    "rotulo": "Kubernetes 4",

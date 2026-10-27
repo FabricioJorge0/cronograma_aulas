@@ -1,0 +1,328 @@
+{
+ "disciplina": "Atualidades",
+ "assunto": "Atualidades",
+ "prefixo": "atual",
+ "tags": [
+  "atualidades"
+ ],
+ "questoes": [
+  {
+   "enunciado": "A COP30, conferência da ONU sobre mudança do clima, foi realizada em:",
+   "certa": "Belém (PA), na Amazônia, em novembro de 2025",
+   "erradas": [
+    "Baku (Azerbaijão), em novembro de 2024",
+    "Dubai (Emirados Árabes), em dezembro de 2023",
+    "Sharm el-Sheikh (Egito), em novembro de 2022",
+    "Glasgow (Escócia), em novembro de 2021"
+   ],
+   "explicacao": "A COP30 ocorreu em Belém, no Pará, em novembro de 2025, a primeira realizada na Amazônia. As demais alternativas são sedes de edições anteriores: COP29, COP28, COP27 e COP26.",
+   "porques": [
+    "Baku sediou a COP29.",
+    "Dubai sediou a COP28.",
+    "Sharm el-Sheikh sediou a COP27.",
+    "Glasgow sediou a COP26."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "cop30",
+    "meio ambiente",
+    "clima"
+   ]
+  },
+  {
+   "enunciado": "O resultado político final da COP30, em Belém, ficou conhecido como:",
+   "certa": "Pacote de Belém, com a decisão \"Mutirão\" global",
+   "erradas": [
+    "Protocolo de Kyoto, aprovado em 1997, sobre emissões",
+    "Acordo de Paris, aprovado em 2015, sobre metas climáticas",
+    "Declaração do Rio, aprovada em 1992, sobre meio ambiente",
+    "Agenda 21, aprovada em 1992, sobre o desenvolvimento sustentável"
+   ],
+   "explicacao": "A COP30 aprovou o chamado Pacote de Belém, com decisões por consenso, entre elas a decisão Mutirão, sobre mobilização global. Entre os pontos, está o compromisso de triplicar o financiamento à adaptação até 2035.",
+   "porques": [
+    "O Protocolo de Kyoto é de 1997.",
+    "O Acordo de Paris é de 2015.",
+    "A Declaração do Rio é de 1992.",
+    "A Agenda 21 é de 1992."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "cop30",
+    "meio ambiente",
+    "pacote de belém"
+   ]
+  },
+  {
+   "enunciado": "A Emenda Constitucional nº 132/2023, a reforma tributária sobre o consumo, criou:",
+   "certa": "o IBS, a CBS e o Imposto Seletivo",
+   "erradas": [
+    "o IPVA, o ITR e o IOF sobre operações",
+    "o ISS, o ICMS e o IPI sobre produtos",
+    "o IRPJ, a CSLL e o PIS sobre o lucro",
+    "o ITBI, o ITCMD e a Cofins sobre bens"
+   ],
+   "explicacao": "A EC 132/2023 criou o IBS (de estados e municípios), a CBS (federal) e o Imposto Seletivo, em substituição gradual a tributos sobre o consumo (PIS, Cofins, IPI, ICMS e ISS). A LC 214/2025 regulamenta a reforma.",
+   "porques": [
+    "IPVA, ITR e IOF já existiam e não foram criados pela emenda.",
+    "ISS, ICMS e IPI já existiam, e serão substituídos.",
+    "IRPJ, CSLL e PIS já existiam, e não são tributos criados pela emenda.",
+    "ITBI, ITCMD e Cofins já existiam."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "reforma tributária",
+    "economia"
+   ]
+  },
+  {
+   "enunciado": "Na transição da reforma tributária sobre o consumo, o ICMS e o ISS:",
+   "certa": "serão reduzidos a partir de 2029 e extintos em 2033",
+   "erradas": [
+    "foram extintos em janeiro de 2026",
+    "continuarão existindo sem alterações por tempo indeterminado",
+    "foram substituídos em 2024 pelo Imposto de Renda",
+    "serão extintos em 2026, sem período de transição"
+   ],
+   "explicacao": "O calendário prevê 2026 como ano de teste, com alíquotas de 0,9% (CBS) e 0,1% (IBS), a transição entre 2029 e 2032 (redução do ICMS e do ISS e aumento do IBS) e a extinção do ICMS e do ISS em 2033.",
+   "porques": [
+    "2026 é ano de teste, e os tributos antigos seguem em vigor.",
+    "A reforma prevê a extinção gradual, e não a manutenção.",
+    "O Imposto de Renda não substitui o ICMS e o ISS.",
+    "Há período de transição."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "reforma tributária",
+    "icms",
+    "iss"
+   ]
+  },
+  {
+   "enunciado": "O Projeto de Lei nº 2338/2023, aprovado pelo Senado Federal e enviado à Câmara dos Deputados, trata:",
+   "certa": "da regulação da inteligência artificial, com base em níveis de risco",
+   "erradas": [
+    "da reforma do sistema eleitoral e da adoção do voto distrital misto",
+    "da criação do imposto sobre grandes fortunas e heranças de alto valor",
+    "da proteção de dados pessoais, que já estava prevista na própria LGPD",
+    "da privatização de empresas estatais do setor de energia elétrica"
+   ],
+   "explicacao": "O PL 2338/2023 propõe um marco legal para o desenvolvimento e o uso da inteligência artificial, inspirado na abordagem de classificação de riscos, com obrigações proporcionais ao risco do sistema.",
+   "porques": [
+    "O PL não trata de sistema eleitoral.",
+    "O PL não trata de imposto sobre fortunas.",
+    "A LGPD (Lei 13.709/2018) é outra lei, já em vigor.",
+    "O PL não trata de privatização de estatais."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "inteligência artificial",
+    "regulação"
+   ]
+  },
+  {
+   "enunciado": "As eleições gerais de 2026, no Brasil, tiveram o primeiro turno em outubro e servem para eleger:",
+   "certa": "presidente, governadores, dois terços do Senado e deputados",
+   "erradas": [
+    "prefeitos, vereadores e vice-prefeitos de todos os municípios do país",
+    "apenas o presidente e o vice-presidente da República e seus ministros",
+    "somente os senadores e os governadores dos estados e do Distrito Federal",
+    "deputados federais e ministros do Supremo Tribunal Federal e do STJ"
+   ],
+   "explicacao": "As eleições gerais ocorrem a cada quatro anos e escolhem presidente, governadores, senadores (renovação de dois terços em 2026), deputados federais e estaduais. As municipais, de prefeitos e vereadores, ocorrem em anos distintos (2024, 2028).",
+   "porques": [
+    "Prefeitos e vereadores são eleitos nas eleições municipais.",
+    "Há outros cargos em disputa.",
+    "Também se elegem presidente e deputados.",
+    "Os ministros do STF são nomeados, e não eleitos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "eleições",
+    "política"
+   ]
+  },
+  {
+   "enunciado": "Mato Grosso é o maior produtor de soja do país. Na safra 2025/26, o Imea estimou uma produção recorde de, aproximadamente:",
+   "certa": "51 milhões de toneladas",
+   "erradas": [
+    "5 milhões de toneladas",
+    "15 milhões de toneladas",
+    "27 milhões de toneladas",
+    "120 milhões de toneladas"
+   ],
+   "explicacao": "O Imea apontou, para a safra 2025/26, uma produção recorde de cerca de 51,5 milhões de toneladas de soja em Mato Grosso, com produtividade de 66 sacas por hectare.",
+   "porques": [
+    "Esse valor é muito inferior à produção do estado.",
+    "Esse valor é inferior à produção do estado.",
+    "Esse valor é inferior à produção recorde estimada.",
+    "Esse valor aproxima-se do total nacional, e não da produção de um estado."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "mato grosso",
+    "agronegócio",
+    "soja"
+   ]
+  },
+  {
+   "enunciado": "A Ferrogrão (EF-170) é um projeto ferroviário que pretende ligar:",
+   "certa": "Sinop (MT) a Miritituba (PA), para escoar grãos pelo Arco Norte",
+   "erradas": [
+    "Cuiabá (MT) a Vitória (ES), para o transporte de minério",
+    "Cáceres (MT) a Corumbá (MS), para o turismo no Pantanal",
+    "Porto Velho (RO) a Manaus (AM), para o transporte de passageiros",
+    "Rondonópolis (MT) a Campo Grande (MS), para o transporte de gado"
+   ],
+   "explicacao": "A Ferrogrão é um projeto de ferrovia entre Sinop, em Mato Grosso, e Miritituba, no Pará, paralela à BR-163, para escoar grãos do Centro-Oeste pelos portos do Arco Norte.",
+   "porques": [
+    "Não é o trecho do projeto, e a carga é de grãos.",
+    "Não é o trecho do projeto.",
+    "O projeto não tem finalidade de passageiros, e o trecho é outro.",
+    "Não é o trecho do projeto, e a carga é de grãos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "mato grosso",
+    "logística",
+    "ferrogrão"
+   ]
+  },
+  {
+   "enunciado": "A tese do \"marco temporal\", sobre a demarcação de terras indígenas, sustenta que só seriam demarcadas as terras ocupadas pelos indígenas em:",
+   "certa": "5 de outubro de 1988, data da Constituição, tese rejeitada pelo STF em 2023",
+   "erradas": [
+    "15 de novembro de 1889, data da Proclamação da República, aceita pelo STF em 2023",
+    "7 de setembro de 1822, data da Independência, aceita pelo STF em 2023",
+    "13 de maio de 1888, data da Lei Áurea, tese rejeitada pelo STF em 2023",
+    "31 de dezembro de 2000, data do último censo do século, aceita pelo STF em 2023"
+   ],
+   "explicacao": "O marco temporal condicionava o direito à terra à ocupação em 5/10/1988. Em setembro de 2023, o STF julgou a tese inconstitucional (Tema 1031), o que importa para Mato Grosso, onde há muitas terras indígenas e conflitos fundiários.",
+   "porques": [
+    "A data da tese não é a da Proclamação da República, e o STF não a aceitou.",
+    "A data da tese não é a da Independência, e o STF não a aceitou.",
+    "A data da tese não é a da Lei Áurea.",
+    "A data da tese não é essa, e o STF não a aceitou."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "terras indígenas",
+    "stf",
+    "marco temporal"
+   ]
+  },
+  {
+   "enunciado": "O filme brasileiro \"Ainda Estou Aqui\", de Walter Salles, recebeu em 2025:",
+   "certa": "o Oscar de melhor filme internacional",
+   "erradas": [
+    "a Palma de Ouro, no Festival de Cannes",
+    "o Oscar de melhor filme, entre todos os concorrentes",
+    "o Leão de Ouro, no Festival de Veneza",
+    "o Urso de Ouro, no Festival de Berlim"
+   ],
+   "explicacao": "O filme, baseado no livro de Marcelo Rubens Paiva e centrado na história de Eunice Paiva durante a ditadura militar, conquistou o Oscar de melhor filme internacional em março de 2025, o primeiro para o Brasil nessa categoria.",
+   "porques": [
+    "O filme não ganhou a Palma de Ouro.",
+    "O prêmio foi o de melhor filme internacional, e não o de melhor filme.",
+    "O filme não recebeu o Leão de Ouro.",
+    "O filme não recebeu o Urso de Ouro."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "cultura",
+    "cinema",
+    "ainda estou aqui"
+   ]
+  },
+  {
+   "enunciado": "A cúpula do BRICS de 2025, sob a presidência brasileira, foi realizada em:",
+   "certa": "Rio de Janeiro",
+   "erradas": [
+    "Brasília (DF)",
+    "Belém (PA)",
+    "Cuiabá (MT)",
+    "São Paulo (SP)"
+   ],
+   "explicacao": "O Brasil presidiu o BRICS em 2025, e a cúpula de líderes foi realizada no Rio de Janeiro, em julho.",
+   "porques": [
+    "A cúpula não foi sediada em Brasília.",
+    "Belém sediou a COP30, e não a cúpula do BRICS.",
+    "Cuiabá não sediou a cúpula.",
+    "São Paulo não sediou a cúpula."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "política internacional",
+    "brics"
+   ]
+  },
+  {
+   "enunciado": "O arcabouço fiscal brasileiro (Lei Complementar nº 200/2023) estabelece que o crescimento real das despesas:",
+   "certa": "até 70% da variação da receita (50% se a meta anterior falhar)",
+   "erradas": [
+    "livre, sem nenhum limite, desde que haja superávit primário no ano",
+    "limitado a 100% da variação do PIB do ano anterior, sem banda",
+    "fixado apenas pela inflação do período, sem parâmetro de receita",
+    "congelado por vinte anos em termos reais, como no antigo teto de gastos"
+   ],
+   "explicacao": "O arcabouço fiscal substituiu o teto de gastos: o crescimento real das despesas fica limitado a 70% da variação da receita, se a meta de resultado primário do ano anterior foi cumprida (50% se não foi), dentro de uma banda de 0,6% a 2,5% ao ano.",
+   "porques": [
+    "Há limite ao crescimento da despesa.",
+    "O parâmetro é a receita, e não o PIB.",
+    "O limite considera a receita, e não apenas a inflação.",
+    "O congelamento por vinte anos foi o do teto de gastos da EC 95/2016."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "economia",
+    "arcabouço fiscal"
+   ]
+  },
+  {
+   "enunciado": "A meta de inflação do Brasil, em vigor desde 2025, é:",
+   "certa": "contínua, de 3%, com tolerância de 1,5 ponto percentual",
+   "erradas": [
+    "anual, de 6%, sem intervalo de tolerância",
+    "contínua, de 10%, com tolerância de 5 pontos percentuais",
+    "anual, de 0%, com tolerância de 1 ponto percentual",
+    "trienal, de 4,5%, com tolerância de 3 pontos percentuais"
+   ],
+   "explicacao": "Desde 2025, a meta é contínua: 3% com intervalo de tolerância de 1,5 ponto percentual, avaliada em horizonte relevante, e não mais por ano-calendário.",
+   "porques": [
+    "A meta não é anual, e há tolerância.",
+    "O valor de 10% está muito acima da meta.",
+    "A meta não é de 0%.",
+    "A meta não é trienal, e o valor não é 4,5%."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "economia",
+    "inflação",
+    "banco central"
+   ]
+  },
+  {
+   "enunciado": "Em 2024, o Pantanal sofreu uma das piores temporadas de incêndios de sua história, associada principalmente a:",
+   "certa": "seca severa e prolongada, calor intenso e uso do fogo na terra",
+   "erradas": [
+    "ao excesso de chuvas, que tornou a vegetação mais inflamável que o normal",
+    "à ausência total de vegetação seca em toda a planície pantaneira",
+    "a queimadas ordenadas pelo poder público para reduzir o turismo no bioma",
+    "ao congelamento do solo durante o inverno nas áreas de planície"
+   ],
+   "explicacao": "A estiagem severa, as temperaturas altas e o acúmulo de material seco, somados à ocorrência de fogo de origem humana, favoreceram os incêndios no Pantanal, mais um sinal dos efeitos das mudanças climáticas sobre o bioma.",
+   "porques": [
+    "O excesso de chuvas não explica incêndios.",
+    "Havia grande quantidade de vegetação seca.",
+    "Não houve queimadas oficiais para reduzir o turismo.",
+    "Não há congelamento de solo no Pantanal."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "pantanal",
+    "queimadas",
+    "meio ambiente",
+    "mato grosso"
+   ]
+  }
+ ]
+}

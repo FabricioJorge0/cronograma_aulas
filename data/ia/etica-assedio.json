@@ -1,0 +1,236 @@
+{
+ "disciplina": "Ética e Filosofia",
+ "assunto": "Ética",
+ "prefixo": "etassed",
+ "tags": [
+  "assédio"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O assédio sexual é crime previsto no art. 216-A do Código Penal quando praticado por quem:",
+   "certa": "se prevalece da condição de superior hierárquico ou ascendência para obter vantagem sexual",
+   "erradas": [
+    "tem apenas contato físico com colegas do mesmo nível hierárquico, no ambiente de trabalho",
+    "age somente fora do ambiente de trabalho, em locais públicos, sem relação com o cargo",
+    "provoca lesão corporal grave na vítima durante a jornada de trabalho no órgão",
+    "atua exclusivamente contra servidores públicos concursados, em estágio probatório"
+   ],
+   "explicacao": "O art. 216-A (incluído pela Lei 10.224/2001) pune quem constrange alguém, com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se de sua condição de superior hierárquico ou de ascendência inerentes ao exercício de emprego, cargo ou função.",
+   "porques": [
+    "O tipo penal exige a relação de superioridade ou ascendência, e não o simples contato entre colegas do mesmo nível.",
+    "O crime se liga ao exercício do emprego, cargo ou função, e não ao local público.",
+    "A lesão corporal é outro crime, e não elemento do assédio sexual.",
+    "A vítima não precisa ser servidora concursada; vale para emprego, cargo ou função."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "assédio sexual",
+    "código penal",
+    "art. 216-A"
+   ]
+  },
+  {
+   "enunciado": "A pena prevista no Código Penal para o crime de assédio sexual (art. 216-A) é de:",
+   "certa": "detenção de um a dois anos",
+   "erradas": [
+    "multa, sem pena privativa de liberdade",
+    "reclusão de cinco a dez anos",
+    "detenção de seis meses a um ano",
+    "reclusão de dois a quatro anos"
+   ],
+   "explicacao": "O art. 216-A comina a pena de detenção de 1 (um) a 2 (dois) anos, aumentada em até um terço se a vítima é menor de 18 anos.",
+   "porques": [
+    "O crime tem pena privativa de liberdade, e não apenas multa.",
+    "A pena não é de reclusão de cinco a dez anos.",
+    "O mínimo não é seis meses, e o máximo é de dois anos.",
+    "A pena é de detenção, e não de reclusão de dois a quatro anos."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "assédio sexual",
+    "código penal",
+    "pena"
+   ]
+  },
+  {
+   "enunciado": "O assédio moral no trabalho caracteriza-se por:",
+   "certa": "conduta abusiva, repetitiva e prolongada, que humilha e atinge a dignidade do trabalhador",
+   "erradas": [
+    "uma única crítica isolada, feita de forma respeitosa pelo chefe, durante uma reunião",
+    "a cobrança legítima de metas, feita de modo regular, respeitoso e dentro do expediente",
+    "o exercício normal do poder diretivo, como a distribuição de tarefas entre os servidores",
+    "um conflito pontual e eventual entre colegas, sem repetição e sem intenção de humilhar"
+   ],
+   "explicacao": "O assédio moral exige conduta abusiva, em regra reiterada e prolongada, que expõe a pessoa a humilhações e constrangimentos e degrada o ambiente de trabalho. Críticas pontuais, cobranças legítimas e o poder diretivo exercido com respeito não configuram assédio.",
+   "porques": [
+    "Uma crítica isolada e respeitosa não configura assédio.",
+    "Metas legítimas, cobradas com respeito, estão dentro do poder diretivo.",
+    "A distribuição de tarefas é exercício regular do poder diretivo.",
+    "O conflito pontual, sem reiteração e sem intenção de humilhar, não é assédio moral."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "assédio moral",
+    "conceito"
+   ]
+  },
+  {
+   "enunciado": "Quando um grupo de subordinados pratica o assédio moral contra o seu chefe, trata-se de assédio moral:",
+   "certa": "vertical ascendente",
+   "erradas": [
+    "vertical descendente",
+    "horizontal",
+    "organizacional",
+    "sexual por intimidação"
+   ],
+   "explicacao": "No assédio vertical ascendente, a vítima é o superior, e os autores são subordinados. No descendente, o assédio vai do superior ao subordinado; no horizontal, ocorre entre colegas do mesmo nível.",
+   "porques": [
+    "No descendente, o autor é o superior hierárquico.",
+    "No horizontal, autor e vítima estão no mesmo nível.",
+    "O organizacional decorre de práticas e políticas da própria organização.",
+    "O assédio sexual tem outro objeto, a vantagem sexual."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "assédio moral",
+    "tipos"
+   ]
+  },
+  {
+   "enunciado": "Quando um superior condiciona a manutenção do emprego, uma promoção ou uma vantagem ao atendimento de favores sexuais, configura-se o assédio sexual:",
+   "certa": "por chantagem",
+   "erradas": [
+    "por intimidação",
+    "por reciprocidade consentida",
+    "por cortesia profissional",
+    "por liberdade de expressão"
+   ],
+   "explicacao": "No assédio sexual por chantagem (quid pro quo), o agente usa o poder para condicionar benefícios ou prejuízos à submissão da vítima.",
+   "porques": [
+    "Na intimidação, o ambiente hostil é criado por atos e insinuações, sem condicionar vantagens.",
+    "O comportamento não é consentido: há constrangimento.",
+    "Cortesia profissional não envolve favores sexuais.",
+    "A liberdade de expressão não autoriza constranger sexualmente alguém."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "assédio sexual",
+    "chantagem"
+   ]
+  },
+  {
+   "enunciado": "Piadas e insinuações de cunho sexual, repetidas e indesejadas, que criam um ambiente de trabalho hostil, caracterizam o assédio sexual:",
+   "certa": "por intimidação, também chamado de ambiental",
+   "erradas": [
+    "por chantagem, pois sempre há troca de favores",
+    "por omissão, pois ninguém praticou ato algum",
+    "por delegação, pois exige autorização da chefia",
+    "por acordo, pois a vítima pode ignorar os comentários"
+   ],
+   "explicacao": "O assédio por intimidação (ambiental) ocorre quando comentários, gestos e investidas indesejadas tornam o ambiente hostil e humilhante, mesmo sem exigir favores em troca de benefício.",
+   "porques": [
+    "A chantagem exige condicionar um benefício ou prejuízo, o que não é o caso.",
+    "A conduta é ativa, e não omissiva.",
+    "O assédio não depende de autorização da chefia.",
+    "A conduta é indesejada, e a vítima não precisa tolerá-la."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "assédio sexual",
+    "intimidação"
+   ]
+  },
+  {
+   "enunciado": "O assédio moral no trabalho ofende, entre outros, o princípio constitucional da:",
+   "certa": "dignidade da pessoa humana (art. 1º, III, da CF)",
+   "erradas": [
+    "separação dos Poderes (art. 2º da Constituição Federal)",
+    "legalidade tributária (art. 150, I, da Constituição Federal)",
+    "soberania popular (art. 1º, parágrafo único, da Constituição)",
+    "anterioridade penal (art. 5º, XXXIX, da Constituição Federal)"
+   ],
+   "explicacao": "A dignidade da pessoa humana é fundamento da República (art. 1º, III). O art. 5º, III, também veda o tratamento desumano ou degradante, e o assédio moral atinge a dignidade e a integridade psíquica do trabalhador.",
+   "porques": [
+    "A separação dos Poderes organiza o Estado, e não trata da relação de trabalho.",
+    "A legalidade tributária trata de impostos.",
+    "A soberania popular trata da origem do poder político.",
+    "A anterioridade penal trata de crimes e penas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "assédio moral",
+    "constituição",
+    "dignidade"
+   ]
+  },
+  {
+   "enunciado": "Entre as medidas adequadas de prevenção e enfrentamento ao assédio na administração pública, está:",
+   "certa": "criar canais seguros de denúncia e apurar os fatos com sigilo, sem retaliação",
+   "erradas": [
+    "transferir a vítima de setor, sem apurar os fatos, para evitar o contato com o agressor",
+    "aguardar que a própria vítima resolva o conflito diretamente com o agressor",
+    "descartar as denúncias anônimas sem análise, em qualquer hipótese",
+    "divulgar o nome do denunciante para pressionar o agressor"
+   ],
+   "explicacao": "O enfrentamento envolve ações educativas e de prevenção, canais seguros de denúncia, apuração imparcial com sigilo, acolhimento da vítima e proteção contra retaliação.",
+   "porques": [
+    "Transferir a vítima sem apuração a pune e não resolve a causa.",
+    "A administração tem o dever de apurar, sem transferir à vítima o ônus de resolver.",
+    "Denúncias anônimas podem ser analisadas quando trazem elementos mínimos de prova.",
+    "A identidade do denunciante deve ser protegida."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "assédio",
+    "enfrentamento",
+    "prevenção"
+   ]
+  },
+  {
+   "enunciado": "A Lei 14.457/2022 (Programa Emprega + Mulheres) determina que as empresas com CIPA adotem, entre outras medidas:",
+   "certa": "ações de prevenção e combate ao assédio sexual e a outras formas de violência",
+   "erradas": [
+    "o desconto automático do valor de eventuais multas na folha de pagamento da vítima",
+    "a rescisão obrigatória do contrato da empregada que denunciar o assédio no trabalho",
+    "a proibição de contratar mulheres para cargos de chefia e de gerência",
+    "a criação de adicional de periculosidade para o setor de recursos humanos"
+   ],
+   "explicacao": "A lei prevê que a CIPA passe a tratar da prevenção ao assédio sexual e demais formas de violência, com regras de conduta, canais de denúncia, orientação e capacitação.",
+   "porques": [
+    "A lei não prevê desconto na folha da vítima.",
+    "A denúncia não pode ser motivo de punição ou de rescisão.",
+    "A lei busca ampliar a inserção feminina, e não proibi-la.",
+    "A lei não cria adicional de periculosidade para o RH."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "assédio",
+    "lei 14.457",
+    "cipa"
+   ]
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Funcional do Servidor Público de Mato Grosso (LC 112/2002), tratar mal uma pessoa que paga tributos significa:",
+   "certa": "causar-lhe dano moral",
+   "erradas": [
+    "exercer regularmente o poder disciplinar",
+    "cumprir ordem legal do superior hierárquico",
+    "aplicar penalidade de advertência ao usuário",
+    "prestar o serviço com a presteza devida"
+   ],
+   "explicacao": "O art. 2º, X, da LC 112/2002 afirma que tratar mal uma pessoa que paga seus tributos, direta ou indiretamente, significa causar-lhe dano moral. O servidor deve tratar com cortesia e urbanidade os usuários, sem preconceito ou distinção.",
+   "porques": [
+    "Tratar mal não é exercício do poder disciplinar.",
+    "Ordem legal não autoriza maus-tratos ao usuário.",
+    "A advertência é cominação aplicável ao servidor, e não ao usuário.",
+    "Tratar mal é o oposto de prestar o serviço com presteza."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "assédio",
+    "lc 112",
+    "dano moral"
+   ]
+  }
+ ]
+}

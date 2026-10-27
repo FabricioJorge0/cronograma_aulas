@@ -1,0 +1,369 @@
+{
+ "disciplina": "Ética e Filosofia",
+ "assunto": "Filosofia",
+ "prefixo": "filos",
+ "tags": [
+  "epistemologia",
+  "conhecimento"
+ ],
+ "questoes": [
+  {
+   "enunciado": "A filosofia, em sua origem na Grécia antiga, é associada à passagem:",
+   "certa": "do pensamento mítico para a explicação racional (logos)",
+   "erradas": [
+    "da explicação racional para o pensamento religioso e as explicações míticas",
+    "da escrita para a tradição exclusivamente oral, sem registro de ideias",
+    "do conhecimento científico para o senso comum e as crenças populares",
+    "da democracia ateniense para a monarquia absolutista de Esparta"
+   ],
+   "explicacao": "A filosofia surge na Grécia antiga como busca racional pela verdade, em lugar de explicações apenas míticas: a razão (logos) passa a justificar as respostas.",
+   "porques": [
+    "O movimento foi o inverso: dos mitos à razão.",
+    "A tradição oral dava lugar também à escrita, e não o contrário.",
+    "A ciência moderna surgiu muito depois.",
+    "A filosofia não é consequência da passagem à monarquia."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "filosofia",
+    "mito e logos"
+   ]
+  },
+  {
+   "enunciado": "O conhecimento empírico, também chamado popular ou de senso comum, caracteriza-se por:",
+   "certa": "ser adquirido pela experiência cotidiana e transmitido pela tradição, sem método",
+   "erradas": [
+    "ser obtido por métodos rigorosos e experimentos controlados, com resultados verificáveis",
+    "ser formulado por reflexão crítica sobre os fundamentos do próprio conhecimento",
+    "ser demonstrado apenas por meio de cálculos matemáticos e raciocínios formais",
+    "ser revelado a poucos escolhidos, sem qualquer ligação com a experiência comum"
+   ],
+   "explicacao": "O conhecimento empírico vem da vivência e da tradição, é assistemático e, em geral, não passa por verificação metódica. O científico usa método e verificação; o filosófico faz reflexão crítica sobre fundamentos.",
+   "porques": [
+    "Essa é a descrição do conhecimento científico.",
+    "Essa é a descrição do conhecimento filosófico.",
+    "O conhecimento empírico não depende de cálculo formal.",
+    "O conhecimento empírico tem origem na experiência."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "conhecimento empírico",
+    "senso comum"
+   ]
+  },
+  {
+   "enunciado": "O conhecimento científico distingue-se do senso comum principalmente por ser:",
+   "certa": "sistemático, metódico e verificável, sujeito a revisão",
+   "erradas": [
+    "infalível e definitivo, sem possibilidade de revisão posterior",
+    "baseado exclusivamente na tradição e na autoridade dos mais velhos",
+    "intuitivo e pessoal, sem exigência de qualquer tipo de verificação",
+    "restrito a verdades reveladas por especialistas e sacerdotes"
+   ],
+   "explicacao": "A ciência trabalha com métodos, hipóteses testáveis e verificação, e seus resultados são provisórios: podem ser revistos diante de novas evidências.",
+   "porques": [
+    "A ciência é falível e se revisa.",
+    "A autoridade e a tradição são critérios do senso comum.",
+    "A ciência exige verificação.",
+    "O conhecimento científico é público e testável, e não revelado."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "conhecimento científico",
+    "método"
+   ]
+  },
+  {
+   "enunciado": "O conhecimento filosófico distingue-se por:",
+   "certa": "questionar criticamente pressupostos e fundamentos, pela razão",
+   "erradas": [
+    "depender de experimentos de laboratório para validar todas as suas teses",
+    "aceitar sem discussão as explicações da tradição e da autoridade",
+    "buscar apenas aplicações técnicas imediatas para os problemas práticos",
+    "ter como método a observação sistemática e a medição de fenômenos naturais"
+   ],
+   "explicacao": "A filosofia é reflexão crítica e racional sobre as questões fundamentais do conhecimento, da existência e dos valores, e examina inclusive os pressupostos de outras formas de saber.",
+   "porques": [
+    "O experimento de laboratório é típico da ciência experimental.",
+    "A filosofia questiona, e não aceita sem discussão.",
+    "A filosofia não se limita a aplicações técnicas.",
+    "A medição sistemática é típica da ciência."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "conhecimento filosófico",
+    "reflexão crítica"
+   ]
+  },
+  {
+   "enunciado": "O racionalismo, cujo principal representante moderno é Descartes, sustenta que:",
+   "certa": "a razão é a fonte principal do conhecimento, e a dúvida metódica busca certezas",
+   "erradas": [
+    "todo conhecimento vem da experiência sensível, e a mente é uma tábula rasa ao nascer",
+    "o conhecimento é impossível, e devemos suspender qualquer juízo sobre as coisas",
+    "o conhecimento resulta da síntese entre a experiência e as formas a priori da razão",
+    "a verdade é aquilo que funciona na prática e traz resultados úteis às pessoas"
+   ],
+   "explicacao": "Para o racionalismo, a razão é a principal fonte do saber. Descartes usa a dúvida metódica para chegar a uma verdade indubitável (cogito).",
+   "porques": [
+    "Essa é a tese do empirismo.",
+    "Essa é a posição do ceticismo.",
+    "Essa é a síntese do criticismo de Kant.",
+    "Essa é a ideia central do pragmatismo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "racionalismo",
+    "descartes"
+   ]
+  },
+  {
+   "enunciado": "A expressão \"penso, logo existo\" (cogito, ergo sum) é de Descartes e expressa:",
+   "certa": "a primeira certeza indubitável: ao duvidar, penso e, portanto, existo",
+   "erradas": [
+    "a defesa de que todo conhecimento vem da experiência dos sentidos e da observação",
+    "a negação da existência do pensamento e da consciência de quem duvida",
+    "a ideia de que a existência de alguém depende da opinião dos outros sobre ele",
+    "a prova de que o mundo exterior é apenas uma ilusão coletiva dos sentidos"
+   ],
+   "explicacao": "Depois de duvidar de tudo, Descartes encontra uma certeza que resiste à dúvida: enquanto pensa, ele existe.",
+   "porques": [
+    "A defesa da experiência dos sentidos é do empirismo.",
+    "O cogito afirma a existência do pensamento.",
+    "A existência do eu não depende da opinião alheia.",
+    "O cogito afirma o eu pensante; não prova que o mundo exterior seja ilusão."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "racionalismo",
+    "cogito"
+   ]
+  },
+  {
+   "enunciado": "O empirismo defende que:",
+   "certa": "o conhecimento vem da experiência sensível, e a mente nasce como tábula rasa",
+   "erradas": [
+    "existem ideias inatas, que a razão descobre sem recorrer aos sentidos ou à experiência",
+    "o conhecimento depende apenas de deduções matemáticas puras, sem observação",
+    "a experiência é enganosa e não permite conhecer coisa alguma com segurança",
+    "a realidade é formada somente por ideias existentes na mente de um ser divino"
+   ],
+   "explicacao": "Para filósofos empiristas, como Locke, Berkeley e Hume, o conhecimento deriva da experiência, e a mente é inicialmente uma folha em branco (tábula rasa).",
+   "porques": [
+    "A tese das ideias inatas é do racionalismo.",
+    "As deduções matemáticas puras são típicas do racionalismo.",
+    "Essa é a posição cética, e não a empirista.",
+    "Essa é a ideia de um idealismo extremo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "empirismo",
+    "locke"
+   ]
+  },
+  {
+   "enunciado": "David Hume, empirista, defendeu que a ideia de causalidade:",
+   "certa": "nasce do hábito de ver fatos se sucederem, e não de uma necessidade percebida",
+   "erradas": [
+    "é uma verdade inata, presente na mente de todas as pessoas desde o nascimento",
+    "pode ser demonstrada de modo necessário por meio da lógica matemática",
+    "decorre sempre da vontade de uma divindade que ordena todos os acontecimentos",
+    "é apenas uma invenção da física moderna, sem relação alguma com a experiência"
+   ],
+   "explicacao": "Hume argumenta que observamos fatos que se sucedem, mas não percebemos a ligação necessária entre eles; a ideia de causa nasce do hábito e da expectativa.",
+   "porques": [
+    "As ideias inatas são rejeitadas pelo empirismo.",
+    "Hume afirma que a causalidade não é demonstrável logicamente.",
+    "Hume não explica a causalidade por um ato divino.",
+    "Hume liga a causalidade à experiência e ao hábito."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "empirismo",
+    "hume",
+    "causalidade"
+   ]
+  },
+  {
+   "enunciado": "Francis Bacon é reconhecido na história da filosofia da ciência por defender:",
+   "certa": "o método indutivo, baseado na observação, e a crítica aos \"ídolos\"",
+   "erradas": [
+    "o método exclusivamente dedutivo, a partir de princípios evidentes e indiscutíveis",
+    "a superioridade da autoridade de Aristóteles em qualquer tipo de investigação",
+    "o abandono de toda observação em favor da intuição e da revelação pessoal",
+    "a existência de ideias inatas, que dispensam a experiência e a observação"
+   ],
+   "explicacao": "Bacon propõe um método indutivo, que parte da observação para chegar a leis gerais, e alerta contra os ídolos (preconceitos e falsas noções) que obstruem o conhecimento.",
+   "porques": [
+    "A dedução pura é característica do racionalismo.",
+    "Bacon criticou o princípio da autoridade, que dispensa a observação.",
+    "Bacon valorizava a observação e a experimentação.",
+    "As ideias inatas são defendidas por racionalistas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "empirismo",
+    "bacon",
+    "indução"
+   ]
+  },
+  {
+   "enunciado": "O criticismo de Immanuel Kant propõe que o conhecimento resulta:",
+   "certa": "da combinação entre a experiência e as formas a priori da razão",
+   "erradas": [
+    "apenas da razão, que dispensa qualquer participação da experiência sensível",
+    "apenas da experiência, sem qualquer participação das formas da razão",
+    "da dúvida permanente, que impede qualquer certeza sobre as coisas",
+    "da revelação divina, aceita pela fé e não pela razão crítica"
+   ],
+   "explicacao": "Kant busca conciliar racionalismo e empirismo: a experiência fornece a matéria do conhecimento, e a razão a organiza por formas a priori (como espaço e tempo e categorias).",
+   "porques": [
+    "Essa é a posição do racionalismo clássico.",
+    "Essa é a posição do empirismo clássico.",
+    "Kant não defende o ceticismo.",
+    "O criticismo trata da razão, e não da revelação."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "criticismo",
+    "kant"
+   ]
+  },
+  {
+   "enunciado": "Para Karl Popper, uma teoria é científica quando:",
+   "certa": "pode ser testada e potencialmente refutada pela experiência",
+   "erradas": [
+    "foi confirmada muitas vezes e é considerada definitivamente verdadeira",
+    "é aceita pela maioria dos especialistas e pela tradição",
+    "não admite nenhuma observação que a contradiga",
+    "foi formulada por um cientista de grande prestígio"
+   ],
+   "explicacao": "Popper propõe a falseabilidade como critério de demarcação: teorias científicas fazem previsões que podem ser testadas e refutadas.",
+   "porques": [
+    "Para Popper, nenhuma teoria é definitivamente verdadeira, e a confirmação isolada não basta.",
+    "A aceitação da maioria e a tradição não definem a cientificidade.",
+    "Uma teoria que não admite refutação não é científica.",
+    "O prestígio do autor não torna a teoria científica."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "conhecimento científico",
+    "popper",
+    "falseabilidade"
+   ]
+  },
+  {
+   "enunciado": "O termo \"pós-verdade\" designa circunstâncias em que:",
+   "certa": "fatos objetivos pesam menos na opinião pública que emoções e crenças",
+   "erradas": [
+    "a verdade é descoberta somente depois de longos processos de pesquisa científica",
+    "os fatos são sempre determinantes para a formação da opinião de todas as pessoas",
+    "a verdade deixa de existir e todo conhecimento passa a ser impossível de obter",
+    "a imprensa passa a divulgar somente informações previamente verificadas e checadas"
+   ],
+   "explicacao": "A pós-verdade, eleita palavra do ano pelo Dicionário Oxford em 2016, refere-se ao contexto em que emoções e crenças pesam mais do que os fatos na formação das opiniões, o que é potencializado pelas redes sociais.",
+   "porques": [
+    "A pós-verdade não se refere ao tempo de produção científica.",
+    "Na pós-verdade, os fatos pesam menos.",
+    "O termo não nega a existência da verdade; descreve o peso de emoções e crenças.",
+    "A pós-verdade tem relação com a circulação de desinformação."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "pós-verdade",
+    "desinformação"
+   ]
+  },
+  {
+   "enunciado": "Entre os desafios éticos e epistemológicos trazidos pela inteligência artificial generativa, está:",
+   "certa": "a produção de conteúdos convincentes, mas falsos, que dificultam checar a verdade",
+   "erradas": [
+    "a eliminação completa de qualquer erro nas informações produzidas pelos sistemas",
+    "a impossibilidade de que sistemas de IA reproduzam vieses presentes nos dados",
+    "a substituição total do julgamento humano, dispensada qualquer revisão posterior",
+    "o fim das discussões sobre autoria, privacidade e responsabilidade pelos conteúdos"
+   ],
+   "explicacao": "A IA generativa pode produzir respostas plausíveis, mas falsas (alucinações), e imagens, áudios e vídeos falsos (deepfakes). Também levanta questões de vieses, privacidade, autoria e responsabilidade, o que exige verificação crítica.",
+   "porques": [
+    "Esses sistemas cometem erros e precisam de conferência.",
+    "Os sistemas podem reproduzir e amplificar vieses dos dados.",
+    "A revisão humana continua necessária.",
+    "Autoria, privacidade e responsabilidade seguem em debate."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "inteligência artificial",
+    "ética",
+    "pós-verdade"
+   ]
+  },
+  {
+   "enunciado": "A diferença entre ética e moral é corretamente apresentada em:",
+   "certa": "a moral é o conjunto de normas e costumes; a ética é a reflexão filosófica sobre eles",
+   "erradas": [
+    "a ética é o conjunto de leis penais, e a moral é a pena aplicada a quem as descumpre",
+    "a moral é a reflexão filosófica, e a ética é o costume transmitido em cada família",
+    "ambas são palavras de sentidos opostos, sem nenhuma relação entre si na filosofia",
+    "a ética é exclusiva dos filósofos, e a moral é exclusiva dos líderes religiosos"
+   ],
+   "explicacao": "A moral designa normas, costumes e valores de um grupo; a ética é a reflexão crítica sobre a moral e seus fundamentos, ou a ética aplicada de uma profissão.",
+   "porques": [
+    "Leis penais não são ética, e a pena não é a moral.",
+    "A relação está invertida.",
+    "Os termos se relacionam: a ética reflete sobre a moral.",
+    "Ética e moral não são exclusivas de filósofos ou religiosos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ética",
+    "moral"
+   ]
+  },
+  {
+   "enunciado": "O imperativo categórico de Kant, uma das bases da ética deontológica, orienta a agir:",
+   "certa": "apenas segundo uma máxima que possa valer como lei universal",
+   "erradas": [
+    "sempre buscando o maior prazer para o maior número de pessoas",
+    "segundo o meio-termo entre dois vícios opostos",
+    "conforme as consequências mais vantajosas para o agente",
+    "de acordo com a opinião da maioria em cada situação"
+   ],
+   "explicacao": "Pelo imperativo categórico, o agente deve agir de modo que a regra de sua ação possa valer como lei universal, e tratar a humanidade sempre como fim, nunca apenas como meio.",
+   "porques": [
+    "Esse é o princípio do utilitarismo.",
+    "O meio-termo é a virtude aristotélica.",
+    "Kant rejeita agir apenas pelas consequências vantajosas ao próprio agente.",
+    "A opinião da maioria não é critério do dever em Kant."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "ética",
+    "kant",
+    "deontologia"
+   ]
+  },
+  {
+   "enunciado": "Para Aristóteles, a virtude moral consiste, em geral:",
+   "certa": "em um meio-termo entre extremos, como a coragem entre covardia e temeridade",
+   "erradas": [
+    "na obediência cega às ordens do governante, sem qualquer questionamento pessoal",
+    "no maior prazer possível, sem qualquer limite imposto pela razão ou pelo hábito",
+    "na renúncia a todos os bens e desejos materiais, em uma vida de ascese",
+    "no cumprimento de regras universais, sem considerar as circunstâncias do caso"
+   ],
+   "explicacao": "Na ética das virtudes de Aristóteles, a virtude é uma disposição adquirida pelo hábito, que busca o meio-termo entre o excesso e a falta, guiado pela prudência (phronesis).",
+   "porques": [
+    "A virtude é uma escolha racional, e não obediência cega.",
+    "A virtude aristotélica rejeita o excesso, inclusive o de prazer.",
+    "Aristóteles não prega a renúncia a todos os bens.",
+    "Aristóteles considera as circunstâncias e a prudência."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ética",
+    "aristóteles",
+    "virtudes"
+   ]
+  }
+ ]
+}
