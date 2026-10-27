@@ -18,9 +18,11 @@
   --resumo-bg: #fff3bf;   --resumo-fg: #854d0e;
 }
 
-/* ===== Modo escuro automático ===== */
+/* ===== Modo escuro =====
+ * Segue o tema do sistema, a menos que você escolha pelo botão ☀️/🌙 (js/tema.js grava data-tema no <html>).
+ * As cores escuras estão duas vezes: uma para o automático e outra para quando você escolhe "escuro". */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-tema="claro"]) {
     --bg: #11141b;
     --card: #1a1f2a;
     --texto: #e8ecf5;
@@ -36,6 +38,22 @@
     --questoes-bg: #4d1f1f; --questoes-fg: #ffc4c4;
     --resumo-bg: #47390f;   --resumo-fg: #ffe69a;
   }
+}
+:root[data-tema="escuro"] {
+  --bg: #11141b;
+  --card: #1a1f2a;
+  --texto: #e8ecf5;
+  --suave: #9aa5bf;
+  --borda: #2a3142;
+  --destaque: #7c93ff;
+  --ok: #51cf66;
+
+  --ti-bg: #1e2f5c;       --ti-fg: #b7ccff;
+  --gerais-bg: #173d27;   --gerais-fg: #b5ecc5;
+  --basicos-bg: #4a2a12;  --basicos-fg: #ffd0a1;
+  --redacao-bg: #3b1d57;  --redacao-fg: #e3c6ff;
+  --questoes-bg: #4d1f1f; --questoes-fg: #ffc4c4;
+  --resumo-bg: #47390f;   --resumo-fg: #ffe69a;
 }
 
 * { box-sizing: border-box; }

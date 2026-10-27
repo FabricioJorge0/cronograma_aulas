@@ -20,7 +20,7 @@
     const ehQuestoes = v === 'questoes';
     $('#vista-cronograma').hidden = ehQuestoes;
     $('#vista-questoes').hidden = !ehQuestoes;
-    document.querySelectorAll('#vistas button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.vista === v)));
+    document.querySelectorAll('#vistas button[data-vista]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.vista === v)));
     if (ehQuestoes) {
       if (!location.hash.startsWith('#questoes')) history.replaceState(null, '', '#questoes');
       Q.interface.iniciar(params);
@@ -29,7 +29,7 @@
     atual = v;
   }
 
-  document.querySelectorAll('#vistas button').forEach((b) => b.addEventListener('click', () => mostrarVista(b.dataset.vista)));
+  document.querySelectorAll('#vistas button[data-vista]').forEach((b) => b.addEventListener('click', () => mostrarVista(b.dataset.vista)));
   window.addEventListener('hashchange', () => {
     const p = parametrosDoHash();
     if (p) mostrarVista('questoes', p);

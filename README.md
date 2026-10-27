@@ -112,5 +112,6 @@ As regras (que título vira que disciplina, assunto e tags) ficam na lista `REGR
 **Busca por texto:** palavras separadas por espaço precisam aparecer todas; `|` separa alternativas ("ou"), como em `sql|normalização`. Palavras de até 4 letras só valem no começo de uma palavra (`ip` não pega "tipo").
 
 ## Outros ajustes
-- Cores e visual: `css/style.css` e `css/questoes.css` (variáveis no topo).
+- **Tema claro/escuro:** o botão ☀️/🌙, no canto da barra do topo, alterna entre os dois. Sem escolha sua, o site segue o tema do sistema (por isso pode aparecer claro num computador e escuro em outro). Ao clicar, a escolha fica salva neste navegador e vale nas duas telas. Quem cuida disso é `js/tema.js`.
+- Cores e visual: `css/style.css` e `css/questoes.css` (variáveis no topo; as cores escuras estão em dois blocos, o do tema automático e o do tema escolhido no botão, e devem ser editadas juntas).
 - Comportamento: `js/app.js` (cronograma) e `js/questoes/` (aba Questões), ambos comentados.

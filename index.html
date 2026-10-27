@@ -7,12 +7,14 @@
   <title>Cronograma SEMA-MT</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/questoes.css">
+  <script src="js/tema.js"></script>
 </head>
 <body>
   <!-- Troca entre as duas telas: Cronograma e Questões -->
   <nav id="vistas" class="vistas" aria-label="Telas do site">
     <button type="button" data-vista="cronograma" aria-selected="true">📅 Cronograma</button>
     <button type="button" data-vista="questoes" aria-selected="false">📝 Questões</button>
+    <button type="button" id="btn-tema" class="tema-btn" title="Mudar para o tema escuro" aria-label="Mudar para o tema escuro">🌙</button>
   </nav>
 
   <div id="vista-cronograma">

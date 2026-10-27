@@ -8,8 +8,9 @@
   --amarelo-bg: #fff3bf;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --erro: #ff6b6b; --erro-bg: #4d1f1f; --ok-bg: #173d27; --amarelo: #fcc419; --amarelo-bg: #47390f; }
+  :root:not([data-tema="claro"]) { --erro: #ff6b6b; --erro-bg: #4d1f1f; --ok-bg: #173d27; --amarelo: #fcc419; --amarelo-bg: #47390f; }
 }
+:root[data-tema="escuro"] { --erro: #ff6b6b; --erro-bg: #4d1f1f; --ok-bg: #173d27; --amarelo: #fcc419; --amarelo-bg: #47390f; }
 [hidden] { display: none !important; }
 
 /* ===== Barra de telas (Cronograma | Questões) ===== */
@@ -22,6 +23,7 @@
   flex: 1; font-weight: 600; background: var(--card); border: 1px solid var(--borda); border-radius: 10px; padding: .35rem .6rem; cursor: pointer;
 }
 .vistas button[aria-selected="true"] { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+.vistas button.tema-btn { flex: 0 0 auto; width: 2.8rem; padding: .35rem 0; font-size: 1.1rem; line-height: 1.2; }
 
 /* ===== Base da tela de questões ===== */
 .q-vista { max-width: 760px; margin: 0 auto; padding: .75rem 1rem 3rem; }
