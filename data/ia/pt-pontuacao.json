@@ -1,0 +1,100 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptpont",
+ "tags": [
+  "pontuação"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Está corretamente pontuada a frase:",
+   "certa": "O servidor, que chegou atrasado, perdeu a reunião.",
+   "erradas": [
+    "Os candidatos aprovados na primeira fase, receberão a convocação.",
+    "O diretor disse, que o prazo terminou.",
+    "Compramos canetas, lápis, borrachas, e papel para o setor.",
+    "Maria, e João chegaram cedo ao evento."
+   ],
+   "explicacao": "A oração adjetiva explicativa (que chegou atrasado) vem entre vírgulas. Não se separa sujeito de verbo, verbo de seu complemento, nem se usa vírgula antes do e numa enumeração ou no sujeito composto.",
+   "porques": [
+    "Há vírgula entre o sujeito e o verbo.",
+    "Há vírgula entre o verbo e a oração que o completa.",
+    "A vírgula antes do e final da enumeração é indevida.",
+    "O e do sujeito composto não leva vírgula."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "pontuação",
+    "vírgula"
+   ]
+  },
+  {
+   "enunciado": "Assinale a frase em que a vírgula isola corretamente um aposto:",
+   "certa": "Cuiabá, capital de Mato Grosso, recebeu o evento.",
+   "erradas": [
+    "Cuiabá capital de Mato Grosso, recebeu o evento.",
+    "Cuiabá, capital de Mato Grosso recebeu o evento.",
+    "Cuiabá capital, de Mato Grosso recebeu o evento.",
+    "Cuiabá, capital, de Mato Grosso, recebeu o evento."
+   ],
+   "explicacao": "O aposto explicativo é isolado por vírgulas nos dois lados: Cuiabá, capital de Mato Grosso, recebeu o evento.",
+   "porques": [
+    "Falta a vírgula antes do aposto.",
+    "Falta a vírgula depois do aposto.",
+    "As vírgulas cortam o aposto de forma indevida.",
+    "Há vírgulas a mais, separando termos que formam um bloco."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "pontuação",
+    "aposto"
+   ]
+  },
+  {
+   "enunciado": "Está corretamente pontuada, quanto ao uso da conjunção adversativa, a frase:",
+   "certa": "O prazo é curto, mas o conteúdo é viável.",
+   "erradas": [
+    "O prazo é curto mas, o conteúdo é viável.",
+    "O prazo é curto mas o conteúdo, é viável.",
+    "O prazo é, curto mas o conteúdo é viável.",
+    "O prazo é curto, mas, o conteúdo é viável."
+   ],
+   "explicacao": "A conjunção adversativa mas é antecedida de vírgula e não é seguida de vírgula quando liga orações simples. Não se separa sujeito de verbo (o conteúdo é).",
+   "porques": [
+    "A vírgula depois do mas é indevida; falta a antes.",
+    "A vírgula separa o sujeito do verbo.",
+    "A vírgula separa o verbo do seu predicativo.",
+    "A vírgula depois do mas é indevida."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "pontuação",
+    "vírgula",
+    "adversativa"
+   ]
+  },
+  {
+   "enunciado": "Na frase \"Os servidores, que chegaram atrasados, perderam a reunião\", as vírgulas indicam que:",
+   "certa": "todos os servidores chegaram atrasados e perderam a reunião",
+   "erradas": [
+    "apenas alguns servidores chegaram atrasados e perderam a reunião",
+    "os servidores perderam a reunião por motivo alheio ao atraso",
+    "a oração entre vírgulas restringe o sentido de servidores",
+    "nenhum servidor perdeu a reunião, apesar do atraso"
+   ],
+   "explicacao": "A oração adjetiva entre vírgulas é explicativa: acrescenta uma informação que vale para todos os servidores. Sem vírgulas (restritiva), só os que chegaram atrasados perderam a reunião.",
+   "porques": [
+    "Essa é a leitura da oração restritiva, sem vírgulas.",
+    "O texto liga o atraso à perda da reunião.",
+    "A oração entre vírgulas explica, e não restringe.",
+    "A frase afirma que os servidores perderam a reunião."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "pontuação",
+    "oração adjetiva",
+    "vírgula"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
- "versao": "c40a1daa74",
- "geradoEm": "2026-10-27T14:34:58.064Z",
+ "versao": "de495bf461",
+ "geradoEm": "2026-10-27T14:50:06.291Z",
  "itens": {
   "1027-b1-1": {
    "rotulo": "Segurança da Informação: Conceitos 1",
@@ -215,12 +215,15 @@
    "rotulo": "Português: Morfologia III",
    "disciplina": "Português",
    "assunto": "Gramática",
+   "tags": [
+    "morfologia"
+   ],
    "rel": {
     "disciplina": "Português",
     "assunto": "Interpretação e linguagens (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 120
+   "nivel": "exato",
+   "qtd": 11
   },
   "1102-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -396,12 +399,15 @@
    "rotulo": "Português: Morfologia IV",
    "disciplina": "Português",
    "assunto": "Gramática",
+   "tags": [
+    "morfologia"
+   ],
    "rel": {
     "disciplina": "Português",
     "assunto": "Interpretação e linguagens (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 120
+   "nivel": "exato",
+   "qtd": 11
   },
   "1105-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -456,12 +462,15 @@
    "rotulo": "Português: Morfologia V",
    "disciplina": "Português",
    "assunto": "Gramática",
+   "tags": [
+    "morfologia"
+   ],
    "rel": {
     "disciplina": "Português",
     "assunto": "Interpretação e linguagens (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 120
+   "nivel": "exato",
+   "qtd": 11
   },
   "1106-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -599,12 +608,16 @@
    "rotulo": "Português: Sintaxe 13",
    "disciplina": "Português",
    "assunto": "Gramática",
+   "tags": [
+    "sintaxe",
+    "sujeito"
+   ],
    "rel": {
     "disciplina": "Português",
     "assunto": "Interpretação e linguagens (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 120
+   "nivel": "exato",
+   "qtd": 10
   },
   "1111-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -750,12 +763,16 @@
    "rotulo": "Português: Sujeito 14",
    "disciplina": "Português",
    "assunto": "Gramática",
+   "tags": [
+    "sintaxe",
+    "sujeito"
+   ],
    "rel": {
     "disciplina": "Português",
     "assunto": "Interpretação e linguagens (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 120
+   "nivel": "exato",
+   "qtd": 10
   },
   "1116-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -989,12 +1006,15 @@
    "rotulo": "Português: Pontuação 42",
    "disciplina": "Português",
    "assunto": "Gramática",
+   "tags": [
+    "pontuação"
+   ],
    "rel": {
     "disciplina": "Português",
     "assunto": "Interpretação e linguagens (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 120
+   "nivel": "exato",
+   "qtd": 4
   },
   "1123-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -1095,12 +1115,15 @@
    "rotulo": "Português: Regência",
    "disciplina": "Português",
    "assunto": "Gramática",
+   "tags": [
+    "regência"
+   ],
    "rel": {
     "disciplina": "Português",
     "assunto": "Interpretação e linguagens (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 120
+   "nivel": "exato",
+   "qtd": 4
   },
   "1125-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -1173,12 +1196,15 @@
    "rotulo": "Português: Crase",
    "disciplina": "Português",
    "assunto": "Gramática",
+   "tags": [
+    "crase"
+   ],
    "rel": {
     "disciplina": "Português",
     "assunto": "Interpretação e linguagens (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 120
+   "nivel": "exato",
+   "qtd": 5
   },
   "1127-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -1344,12 +1370,15 @@
    "rotulo": "Português: Colocação Pronominal",
    "disciplina": "Português",
    "assunto": "Gramática",
+   "tags": [
+    "colocação pronominal"
+   ],
    "rel": {
     "disciplina": "Português",
     "assunto": "Interpretação e linguagens (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 120
+   "nivel": "exato",
+   "qtd": 4
   },
   "1202-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -1406,12 +1435,15 @@
    "rotulo": "Português: Concordância 65",
    "disciplina": "Português",
    "assunto": "Gramática",
+   "tags": [
+    "concordância"
+   ],
    "rel": {
     "disciplina": "Português",
     "assunto": "Interpretação e linguagens (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 120
+   "nivel": "exato",
+   "qtd": 6
   },
   "1203-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",

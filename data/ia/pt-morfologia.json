@@ -1,0 +1,256 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptmorf",
+ "tags": [
+  "morfologia"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Em \"Os servidores trabalharam bastante\", a palavra \"bastante\" é classificada como:",
+   "certa": "advérbio",
+   "erradas": [
+    "adjetivo",
+    "pronome indefinido",
+    "substantivo",
+    "preposição"
+   ],
+   "explicacao": "Bastante modifica o verbo trabalharam, indicando intensidade, e fica invariável: advérbio.",
+   "porques": [
+    "O adjetivo modifica substantivo.",
+    "O pronome indefinido acompanha substantivo.",
+    "Não nomeia ser algum.",
+    "Não liga termos."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "morfologia",
+    "advérbio"
+   ]
+  },
+  {
+   "enunciado": "Em \"Estude, pois a prova está próxima\", a palavra \"pois\" é uma conjunção:",
+   "certa": "coordenativa explicativa",
+   "erradas": [
+    "subordinativa causal",
+    "coordenativa conclusiva",
+    "coordenativa adversativa",
+    "coordenativa aditiva"
+   ],
+   "explicacao": "Pois, antes do verbo, introduz a explicação de uma ordem dada (estude porque a prova está próxima): explicativa.",
+   "porques": [
+    "A causal liga oração subordinada, e aqui a ordem vem de uma oração independente.",
+    "A conclusiva vem depois do verbo (estude, portanto).",
+    "Não indica oposição.",
+    "Não apenas soma ideias."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "morfologia",
+    "conjunção"
+   ]
+  },
+  {
+   "enunciado": "Em \"Espero que ele venha\", a palavra \"que\" é classificada como:",
+   "certa": "conjunção subordinativa integrante",
+   "erradas": [
+    "pronome relativo",
+    "pronome interrogativo",
+    "advérbio de intensidade",
+    "conjunção coordenativa"
+   ],
+   "explicacao": "O que introduz uma oração substantiva (que ele venha), que completa o verbo esperar: conjunção integrante.",
+   "porques": [
+    "O relativo retoma um termo antecedente, o que não ocorre.",
+    "Não há pergunta.",
+    "Não modifica adjetivo ou advérbio.",
+    "Liga orações dependentes, e não coordenadas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "morfologia",
+    "que",
+    "conjunção"
+   ]
+  },
+  {
+   "enunciado": "Em \"Se eu fosse aprovado, assumiria o cargo\", a forma verbal \"fosse\" está no:",
+   "certa": "pretérito imperfeito do subjuntivo",
+   "erradas": [
+    "pretérito imperfeito do indicativo",
+    "presente do subjuntivo",
+    "futuro do subjuntivo",
+    "pretérito perfeito do indicativo"
+   ],
+   "explicacao": "Fosse (de ser) indica hipótese no passado em oração com se: pretérito imperfeito do subjuntivo.",
+   "porques": [
+    "O imperfeito do indicativo seria era.",
+    "O presente do subjuntivo seria seja.",
+    "O futuro do subjuntivo seria for.",
+    "O pretérito perfeito do indicativo seria fui."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "morfologia",
+    "verbo",
+    "subjuntivo"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa corretamente: \"Quando ele ______ o resultado do concurso, comemorará.\"",
+   "certa": "vir",
+   "erradas": [
+    "ver",
+    "vê",
+    "viu",
+    "vier"
+   ],
+   "explicacao": "O futuro do subjuntivo de ver é vir (quando eu vir, tu vires, ele vir). Vier é do verbo vir.",
+   "porques": [
+    "Ver é o infinitivo e não se usa nesse contexto.",
+    "Vê é presente do indicativo.",
+    "Viu é pretérito perfeito do indicativo.",
+    "Vier é futuro do subjuntivo de vir (chegar), e não de ver."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "morfologia",
+    "verbo",
+    "ver"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa corretamente: \"Quando o gerente ______ no processo, as falhas serão corrigidas.\"",
+   "certa": "intervier",
+   "erradas": [
+    "intervir",
+    "intervém",
+    "interviesse",
+    "intervenha"
+   ],
+   "explicacao": "Intervir conjuga-se como vir: o futuro do subjuntivo é intervier. Intervir é o infinitivo.",
+   "porques": [
+    "Intervir é infinitivo, e aqui se exige o futuro do subjuntivo.",
+    "Intervém é presente do indicativo.",
+    "Interviesse é pretérito imperfeito do subjuntivo.",
+    "Intervenha é presente do subjuntivo."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "morfologia",
+    "verbo",
+    "intervir"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa corretamente: \"O segredo ficou entre ______ e você.\"",
+   "certa": "mim",
+   "erradas": [
+    "eu",
+    "me",
+    "si",
+    "lhe"
+   ],
+   "explicacao": "Depois de preposição (entre), usa-se o pronome oblíquo tônico: entre mim e você.",
+   "porques": [
+    "Eu é pronome reto e não se usa depois de entre.",
+    "Me é pronome átono, e não se usa depois de preposição.",
+    "Si é reflexivo de 3ª pessoa.",
+    "Lhe é átono e não se usa após preposição."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "morfologia",
+    "pronome"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa corretamente: \"Trouxeram um relatório para ______ analisar.\"",
+   "certa": "eu",
+   "erradas": [
+    "mim",
+    "me",
+    "mi",
+    "si"
+   ],
+   "explicacao": "Quando o pronome é sujeito de um verbo no infinitivo (eu vou analisar), usa-se o pronome reto: para eu analisar.",
+   "porques": [
+    "Mim não funciona como sujeito de verbo.",
+    "Me é átono e não vem após preposição.",
+    "Mi não existe na norma-padrão.",
+    "Si é reflexivo e não cabe aqui."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "morfologia",
+    "pronome"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa corretamente: \"Estudou bastante ______ ser aprovado.\"",
+   "certa": "a fim de",
+   "erradas": [
+    "afim de",
+    "a fim",
+    "à fim de",
+    "afim"
+   ],
+   "explicacao": "A fim de é locução prepositiva de finalidade (com o mesmo sentido de para). Afim é adjetivo e significa semelhante.",
+   "porques": [
+    "Afim, junto, é adjetivo (ideias afins).",
+    "A locução exige a preposição de depois de fim.",
+    "Não há crase antes de fim (masculino).",
+    "Afim é adjetivo e não introduz finalidade."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "morfologia",
+    "a fim de"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa corretamente: \"______ você não me avisou do prazo?\"",
+   "certa": "Por que",
+   "erradas": [
+    "Porque",
+    "Porquê",
+    "Por quê",
+    "Porqué"
+   ],
+   "explicacao": "Em frases interrogativas diretas, escreve-se por que (separado e sem acento) quando está no início ou no meio da pergunta. Por quê é usado ao final.",
+   "porques": [
+    "Porque é conjunção, e não introduz pergunta.",
+    "Porquê é substantivo (o porquê).",
+    "Por quê, com acento, só ocorre no fim da frase.",
+    "Porqué não existe na língua portuguesa."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "morfologia",
+    "por que"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa corretamente: \"Ele é um ______ servidor, pois trabalha ______.\"",
+   "certa": "mau; mal",
+   "erradas": [
+    "mal; mau",
+    "mau; mau",
+    "mal; mal",
+    "má; mau"
+   ],
+   "explicacao": "Mau é adjetivo (oposto de bom) e acompanha substantivo; mal é advérbio (oposto de bem) e modifica o verbo: mau servidor, trabalha mal.",
+   "porques": [
+    "Estão trocadas: mau acompanha o substantivo; mal modifica o verbo.",
+    "Trabalha pede advérbio: mal.",
+    "Servidor pede adjetivo: mau.",
+    "Má não concorda com servidor (masculino), e mau não modifica o verbo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "morfologia",
+    "mal e mau"
+   ]
+  }
+ ]
+}

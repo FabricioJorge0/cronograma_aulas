@@ -1,0 +1,186 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptsint",
+ "tags": [
+  "sintaxe",
+  "sujeito"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Na frase \"Precisa-se de analistas de TI\", o sujeito é classificado como:",
+   "certa": "indeterminado",
+   "erradas": [
+    "simples",
+    "composto",
+    "oculto",
+    "inexistente"
+   ],
+   "explicacao": "Com verbo transitivo indireto (precisar de) acompanhado de se, o se é índice de indeterminação do sujeito, e o verbo fica no singular: sujeito indeterminado.",
+   "porques": [
+    "O sujeito não aparece nem pode ser identificado: é indeterminado.",
+    "Não há sujeito expresso; o termo de analistas é objeto indireto, e não sujeito.",
+    "Não há mais de um núcleo.",
+    "Não há desinência que revele o sujeito."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sujeito",
+    "indeterminado"
+   ]
+  },
+  {
+   "enunciado": "Em qual das frases o sujeito é inexistente (oração sem sujeito)?",
+   "certa": "Faz dois meses que o edital foi publicado.",
+   "erradas": [
+    "Fizeram dois relatórios ontem.",
+    "Alugam-se casas na periferia.",
+    "Dormimos cedo na véspera da prova.",
+    "Os alunos chegaram atrasados."
+   ],
+   "explicacao": "Verbos que indicam tempo decorrido, como fazer, são impessoais e formam orações sem sujeito. As demais frases têm sujeito: indeterminado (fizeram), simples (casas, os alunos) ou oculto (nós).",
+   "porques": [
+    "O sujeito de fizeram é indeterminado, e não inexistente.",
+    "O sujeito é casas.",
+    "O sujeito é nós, oculto.",
+    "O sujeito é os alunos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sujeito",
+    "oração sem sujeito"
+   ]
+  },
+  {
+   "enunciado": "Em \"Vendem-se casas na orla do rio\", o pronome se é:",
+   "certa": "partícula apassivadora, e casas é o sujeito",
+   "erradas": [
+    "índice de indeterminação do sujeito, e o sujeito é indeterminado",
+    "pronome reflexivo, e o sujeito é simples",
+    "parte integrante do verbo, e o sujeito é oculto",
+    "conjunção integrante, e a oração é subordinada"
+   ],
+   "explicacao": "Com verbo transitivo direto, o se é partícula apassivadora; o sujeito (casas) é paciente e o verbo concorda com ele: casas são vendidas.",
+   "porques": [
+    "O índice de indeterminação ocorre com verbos sem objeto direto, como em precisa-se de.",
+    "As casas não vendem a si mesmas: não é reflexivo.",
+    "Vender não é verbo pronominal.",
+    "O se não liga orações."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sujeito",
+    "partícula apassivadora"
+   ]
+  },
+  {
+   "enunciado": "Em \"O processo parece lento\", o predicado é:",
+   "certa": "nominal, pois parece é verbo de ligação e lento é predicativo do sujeito",
+   "erradas": [
+    "verbal, pois parece é verbo transitivo direto",
+    "verbo-nominal, pois há verbo significativo e predicativo",
+    "verbal, pois lento é objeto direto do verbo parecer",
+    "nominal, pois lento é complemento nominal do verbo"
+   ],
+   "explicacao": "Parecer, nesse uso, liga o sujeito a uma qualidade (lento). O predicado é nominal, e o núcleo é o predicativo do sujeito.",
+   "porques": [
+    "Parecer, aqui, não tem objeto direto.",
+    "Não há verbo significativo: parece apenas liga.",
+    "Lento é predicativo, e não objeto.",
+    "O complemento nominal completa nome, e não verbo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "predicado",
+    "verbo de ligação"
+   ]
+  },
+  {
+   "enunciado": "Em \"A necessidade de reformas é evidente\", o termo \"de reformas\" exerce a função de:",
+   "certa": "complemento nominal",
+   "erradas": [
+    "objeto indireto",
+    "adjunto adnominal",
+    "agente da passiva",
+    "aposto"
+   ],
+   "explicacao": "O termo completa o sentido de um substantivo abstrato (necessidade) e tem valor passivo (reformas são necessárias): complemento nominal.",
+   "porques": [
+    "Objeto indireto completa verbo, e necessidade é substantivo.",
+    "O adjunto adnominal tem valor de posse ou qualidade, não completa o sentido.",
+    "Não há verbo na voz passiva.",
+    "O aposto explica ou resume outro termo, o que não ocorre."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "complemento nominal"
+   ]
+  },
+  {
+   "enunciado": "Em \"Espero que todos sejam aprovados\", a oração destacada (que todos sejam aprovados) é classificada como:",
+   "certa": "subordinada substantiva objetiva direta",
+   "erradas": [
+    "subordinada substantiva subjetiva",
+    "subordinada adjetiva restritiva",
+    "subordinada adverbial final",
+    "subordinada substantiva completiva nominal"
+   ],
+   "explicacao": "A oração completa o verbo esperar (esperar algo) sem preposição e pode ser substituída por isto: objetiva direta.",
+   "porques": [
+    "Subjetiva seria o sujeito do verbo da principal, o que não ocorre.",
+    "Não há substantivo antecedente que a oração qualifique.",
+    "Não indica finalidade.",
+    "Completiva nominal completa um nome, e esperar é verbo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "período composto",
+    "oração subordinada"
+   ]
+  },
+  {
+   "enunciado": "Em \"Embora estivesse cansado, concluiu o relatório\", a oração iniciada por embora é:",
+   "certa": "subordinada adverbial concessiva",
+   "erradas": [
+    "subordinada adverbial causal",
+    "subordinada adverbial condicional",
+    "subordinada adverbial final",
+    "subordinada adverbial temporal"
+   ],
+   "explicacao": "Embora introduz uma ideia contrária à expectativa, mas que não impede o fato da principal: concessão.",
+   "porques": [
+    "Causal indicaria motivo, o que não ocorre.",
+    "Condicional indicaria hipótese (se).",
+    "Final indicaria finalidade (para que).",
+    "Temporal indicaria tempo (quando)."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "período composto",
+    "concessiva"
+   ]
+  },
+  {
+   "enunciado": "Em \"O candidato que estudou muito foi aprovado\", a oração destacada é:",
+   "certa": "subordinada adjetiva restritiva",
+   "erradas": [
+    "subordinada adjetiva explicativa",
+    "subordinada substantiva subjetiva",
+    "subordinada adverbial consecutiva",
+    "coordenada sindética explicativa"
+   ],
+   "explicacao": "A oração qualifica o substantivo candidato e restringe seu sentido (não é qualquer candidato), sem vírgulas: adjetiva restritiva.",
+   "porques": [
+    "A explicativa viria entre vírgulas, valendo para todos.",
+    "Não é sujeito de nenhum verbo.",
+    "Não exprime consequência.",
+    "Não é coordenada: depende da principal."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "período composto",
+    "oração adjetiva"
+   ]
+  }
+ ]
+}

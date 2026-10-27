@@ -1,0 +1,122 @@
+{
+ "disciplina": "Português",
+ "assunto": "Interpretação e coesão",
+ "prefixo": "ptcoes",
+ "tags": [
+  "coesão",
+  "interpretação"
+ ],
+ "questoes": [
+  {
+   "enunciado": "No trecho \"O diretor reuniu a equipe. Ele explicou as novas regras\", o pronome \"Ele\" é um recurso de coesão que:",
+   "certa": "retoma o diretor, por referência anafórica",
+   "erradas": [
+    "antecipa a equipe, por referência catafórica",
+    "retoma as novas regras, por elipse",
+    "substitui o verbo reuniu, por coesão lexical",
+    "liga as duas frases por meio de uma conjunção"
+   ],
+   "explicacao": "A coesão referencial por anáfora ocorre quando um termo retoma outro já mencionado: Ele retoma o diretor.",
+   "porques": [
+    "A catáfora antecipa algo que ainda será dito, o que não ocorre.",
+    "Ele não retoma as regras.",
+    "O pronome não substitui o verbo.",
+    "Pronome não é conjunção."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "coesão",
+    "anáfora"
+   ]
+  },
+  {
+   "enunciado": "Em \"Os dados foram perdidos; logo, será necessário refazer o backup\", o conectivo \"logo\" estabelece relação de:",
+   "certa": "conclusão",
+   "erradas": [
+    "causa",
+    "oposição",
+    "concessão",
+    "adição"
+   ],
+   "explicacao": "Logo introduz uma conclusão: perda dos dados, portanto refazer o backup.",
+   "porques": [
+    "A causa seria indicada por porque.",
+    "A oposição seria indicada por mas.",
+    "A concessão seria indicada por embora.",
+    "A adição seria indicada por e."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "coesão",
+    "conectivos"
+   ]
+  },
+  {
+   "enunciado": "A frase \"Embora o prazo seja curto, a equipe entregou o projeto\" mantém o sentido ao se substituir \"Embora\" por:",
+   "certa": "Ainda que",
+   "erradas": [
+    "Porque",
+    "Caso",
+    "Para que",
+    "Logo que"
+   ],
+   "explicacao": "Embora e ainda que são conjunções concessivas.",
+   "porques": [
+    "Porque indica causa.",
+    "Caso indica condição.",
+    "Para que indica finalidade.",
+    "Logo que indica tempo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "coesão",
+    "conectivos",
+    "concessão"
+   ]
+  },
+  {
+   "enunciado": "Leia o texto. \"O teletrabalho no serviço público cresceu nos últimos anos. Para gestores, a medida reduz custos com espaço físico; para sindicatos, exige regras claras sobre jornada e direito à desconexão. Há consenso, porém, de que a avaliação por resultados deve substituir o controle de presença.\" Segundo o texto, há consenso quanto:",
+   "certa": "à substituição do controle de presença pela avaliação por resultados",
+   "erradas": [
+    "à redução de custos como único benefício do teletrabalho",
+    "à rejeição do teletrabalho pelos sindicatos",
+    "à proibição do teletrabalho no serviço público",
+    "à desnecessidade de regras sobre jornada"
+   ],
+   "explicacao": "O consenso está na última frase: a avaliação por resultados deve substituir o controle de presença.",
+   "porques": [
+    "O texto cita custos como argumento dos gestores, sem dizer que são o único benefício.",
+    "Os sindicatos pedem regras, e não rejeitam a medida.",
+    "O texto informa que o teletrabalho cresceu.",
+    "Os sindicatos exigem regras claras sobre jornada."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "interpretação",
+    "compreensão"
+   ]
+  },
+  {
+   "enunciado": "Leia o texto. \"O teletrabalho no serviço público cresceu nos últimos anos. Para gestores, a medida reduz custos com espaço físico; para sindicatos, exige regras claras sobre jornada e direito à desconexão. Há consenso, porém, de que a avaliação por resultados deve substituir o controle de presença.\" No texto, o conectivo \"porém\" introduz uma ideia de:",
+   "certa": "contraste, ao reunir as posições divergentes em um ponto comum",
+   "erradas": [
+    "causa, ao explicar por que o teletrabalho cresceu",
+    "conclusão, ao resumir a posição dos gestores",
+    "adição, ao somar um argumento dos sindicatos",
+    "condição, ao limitar o crescimento do teletrabalho"
+   ],
+   "explicacao": "O porém marca oposição à divergência apresentada: apesar de gestores e sindicatos divergirem, há um ponto de consenso.",
+   "porques": [
+    "Não explica o crescimento do teletrabalho.",
+    "Não conclui o argumento dos gestores.",
+    "Não soma argumento: opõe-se a ele.",
+    "Não impõe condição."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "interpretação",
+    "conectivos"
+   ]
+  }
+ ]
+}

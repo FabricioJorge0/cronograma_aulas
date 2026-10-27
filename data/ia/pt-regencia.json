@@ -1,0 +1,98 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptreg",
+ "tags": [
+  "regência"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Está de acordo com a regência da norma-padrão a frase:",
+   "certa": "O candidato aspira a um cargo de analista.",
+   "erradas": [
+    "Prefiro estudar do que viajar nas férias.",
+    "Esqueci do prazo de entrega do relatório.",
+    "Chegamos no escritório às oito horas.",
+    "Assistimos o jogo de ontem pela televisão."
+   ],
+   "explicacao": "Aspirar no sentido de desejar pede a. Preferir pede a (prefiro estudar a viajar); esquecer, sem pronome, é direto (esqueci o prazo) ou, com pronome, pede de (esqueci-me do prazo); chegar pede a; assistir (ver) pede a.",
+   "porques": [
+    "Preferir exige a, e não do que.",
+    "Esquecer pede esqueci o prazo ou esqueci-me do prazo.",
+    "Chegar pede a: chegamos ao escritório.",
+    "Assistir no sentido de ver pede a: assistimos ao jogo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "regência",
+    "aspirar"
+   ]
+  },
+  {
+   "enunciado": "Há desvio da norma-padrão quanto à regência em:",
+   "certa": "A nova norma implicará em mudanças profundas no setor.",
+   "erradas": [
+    "O servidor aspira a um cargo de chefia.",
+    "Prefiro o trabalho remoto ao presencial.",
+    "O filho obedeceu ao pai sem hesitar.",
+    "Os candidatos assistiram à palestra de abertura."
+   ],
+   "explicacao": "Implicar no sentido de acarretar é transitivo direto: implicará mudanças. As demais frases seguem a regência: aspirar a, preferir a, obedecer a, assistir a.",
+   "porques": [
+    "Está correta: aspirar pede a.",
+    "Está correta: preferir pede a.",
+    "Está correta: obedecer pede a.",
+    "Está correta: assistir no sentido de ver pede a."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "regência",
+    "implicar"
+   ]
+  },
+  {
+   "enunciado": "Há desvio quanto à regência verbal na frase:",
+   "certa": "Simpatizamos pelo novo coordenador do setor.",
+   "erradas": [
+    "Ele se dirigiu ao setor de protocolo.",
+    "Esqueci-me do endereço da reunião.",
+    "Ela é aficionada por história de Mato Grosso.",
+    "O diretor pediu aos técnicos que revisassem o plano."
+   ],
+   "explicacao": "Simpatizar rege a preposição com: simpatizamos com o novo coordenador. As demais frases estão corretas.",
+   "porques": [
+    "Simpatizar pede com, e não por.",
+    "Dirigir-se pede a: ao setor.",
+    "Esquecer-se pede de: do endereço.",
+    "Aficionado pede por; pedir algo a alguém é regência correta."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "regência",
+    "simpatizar"
+   ]
+  },
+  {
+   "enunciado": "Em qual das frases a regência do pronome relativo está de acordo com a norma-padrão?",
+   "certa": "O cargo a que aspiro exige experiência comprovada.",
+   "erradas": [
+    "O cargo que aspiro exige experiência comprovada.",
+    "A reunião que assisti ontem foi muito longa.",
+    "O servidor cujo o cargo foi extinto foi remanejado.",
+    "Este é o funcionário que me referi ontem."
+   ],
+   "explicacao": "A preposição exigida pelo verbo antecede o relativo: aspirar a (a que), assistir a (a que assisti), referir-se a (a quem me referi). Depois de cujo não se usa artigo.",
+   "porques": [
+    "Falta a preposição: a que aspiro.",
+    "Falta a preposição: a que assisti.",
+    "Depois de cujo não se usa artigo: cujo cargo.",
+    "Falta a preposição: a quem me referi."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "regência",
+    "pronome relativo"
+   ]
+  }
+ ]
+}

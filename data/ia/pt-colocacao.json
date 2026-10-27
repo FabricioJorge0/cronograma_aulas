@@ -1,0 +1,100 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptcol",
+ "tags": [
+  "colocação pronominal"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Está de acordo com a colocação pronominal da norma-padrão a frase:",
+   "certa": "Não me disseram a verdade sobre o caso.",
+   "erradas": [
+    "Não disseram-me a verdade sobre o caso.",
+    "Nunca esqueci-me do prazo de entrega.",
+    "Ninguém avisou-me sobre a mudança de sala.",
+    "Alguém falou-me do problema ontem."
+   ],
+   "explicacao": "Palavras de sentido negativo (não, nunca, ninguém) e pronomes indefinidos (alguém) atraem o pronome oblíquo para antes do verbo: próclise.",
+   "porques": [
+    "Depois de não, a próclise é obrigatória: não me disseram.",
+    "Depois de nunca, a próclise é obrigatória: nunca me esqueci.",
+    "Ninguém atrai o pronome: ninguém me avisou.",
+    "Alguém atrai o pronome: alguém me falou."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "colocação pronominal",
+    "próclise"
+   ]
+  },
+  {
+   "enunciado": "Está de acordo com a norma-padrão quanto à colocação pronominal a frase:",
+   "certa": "Entregaram-me o documento ontem.",
+   "erradas": [
+    "Me entregaram o documento ontem.",
+    "Lhe devolvi os livros emprestados.",
+    "Me avise quando o relatório ficar pronto.",
+    "Entregaremos-lhe o processo amanhã."
+   ],
+   "explicacao": "Na norma-padrão não se inicia oração com pronome oblíquo átono: usa-se ênclise (entregaram-me, devolvi-lhe, avise-me). Com verbo no futuro do presente, usa-se próclise ou mesóclise (lhe entregaremos; entregar-lhe-emos), nunca ênclise.",
+   "porques": [
+    "Não se começa oração com pronome oblíquo: entregaram-me.",
+    "Não se começa oração com pronome oblíquo: devolvi-lhe.",
+    "O imperativo afirmativo pede ênclise: avise-me.",
+    "No futuro do presente a ênclise é inadequada: entregar-lhe-emos ou lhe entregaremos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "colocação pronominal",
+    "ênclise",
+    "mesóclise"
+   ]
+  },
+  {
+   "enunciado": "Em locuções verbais com particípio, a norma-padrão admite a colocação pronominal em:",
+   "certa": "Tinham-me avisado do prazo final.",
+   "erradas": [
+    "Tinham avisado-me do prazo final.",
+    "Haviam entregado-lhe o documento.",
+    "Tinha visto-a na reunião de ontem.",
+    "Havia dito-lhe a verdade sobre o caso."
+   ],
+   "explicacao": "O pronome não se coloca depois de verbo no particípio. Ele fica junto ao auxiliar: tinham-me avisado (ou me tinham avisado, quando há fator de próclise).",
+   "porques": [
+    "O pronome não pode ficar depois do particípio.",
+    "O pronome não pode ficar depois do particípio.",
+    "O pronome não pode ficar depois do particípio.",
+    "O pronome não pode ficar depois do particípio."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "colocação pronominal",
+    "locução verbal",
+    "particípio"
+   ]
+  },
+  {
+   "enunciado": "Está de acordo com a colocação pronominal da norma-padrão a frase:",
+   "certa": "Espero que me chamem para a entrevista.",
+   "erradas": [
+    "Espero que chamem-me para a entrevista.",
+    "Tudo que disseram-me era verdade.",
+    "Embora tenha-me esforçado, não passei.",
+    "Como disse-me o chefe, o prazo acabou."
+   ],
+   "explicacao": "Conjunções subordinativas (que, embora, como) e pronome relativo (que) atraem o pronome átono: que me chamem; tudo que me disseram; embora me tenha esforçado; como me disse o chefe.",
+   "porques": [
+    "Depois de que, a próclise se impõe: que me chamem.",
+    "O relativo que atrai o pronome: que me disseram.",
+    "Embora atrai o pronome: embora me tenha esforçado.",
+    "Como, conjunção, atrai o pronome: como me disse."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "colocação pronominal",
+    "próclise"
+   ]
+  }
+ ]
+}

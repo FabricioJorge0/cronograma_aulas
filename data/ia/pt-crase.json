@@ -1,0 +1,117 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptcrase",
+ "tags": [
+  "crase"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Está correto o emprego do acento indicativo de crase na frase:",
+   "certa": "Referiu-se à funcionária que atendeu o protocolo.",
+   "erradas": [
+    "Ela começou a trabalhar à partir de segunda-feira.",
+    "O curso é destinado à todos os servidores do órgão.",
+    "Entregue o documento à Vossa Senhoria ainda hoje.",
+    "Os dois ficaram frente à frente com o diretor."
+   ],
+   "explicacao": "Há crase quando se juntam a preposição a (exigida por referir-se) e o artigo a (de a funcionária). Não há crase antes de palavra masculina, de pronome de tratamento ou entre palavras repetidas.",
+   "porques": [
+    "A partir de é locução masculina: sem crase.",
+    "Todos é masculino plural: sem crase.",
+    "Antes de pronome de tratamento não se usa crase.",
+    "Em expressões com palavras repetidas (frente a frente) não há crase."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "crase"
+   ]
+  },
+  {
+   "enunciado": "Assinale a frase em que o acento grave está empregado corretamente:",
+   "certa": "Os servidores trabalharam às pressas para fechar o balanço.",
+   "erradas": [
+    "Ele vai ao trabalho à pé todos os dias.",
+    "Pagou o carro a vista, com desconto.",
+    "Falou a vontade durante toda a reunião.",
+    "Seguiu em frente e dobrou a direita."
+   ],
+   "explicacao": "Locuções adverbiais femininas levam crase: às pressas, à vista, à vontade, à direita. A pé é exceção (palavra masculina).",
+   "porques": [
+    "A pé não tem crase, pois pé é masculino.",
+    "À vista é locução adverbial feminina e leva crase.",
+    "À vontade é locução adverbial feminina e leva crase.",
+    "À direita é locução adverbial feminina e leva crase."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "crase",
+    "locução adverbial"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa em que o acento indicativo de crase está empregado de acordo com a norma-padrão:",
+   "certa": "Viajarei à Bahia no fim do ano.",
+   "erradas": [
+    "Viajarei à Cuiabá em março.",
+    "Cheguei à Brasília na noite de ontem.",
+    "Fui à Roma conhecer os museus.",
+    "Irei à Várzea Grande amanhã."
+   ],
+   "explicacao": "Nomes de lugar que não admitem artigo (Cuiabá, Brasília, Roma, Várzea Grande) não têm crase, a menos que venham modificados. Bahia admite o artigo (a Bahia), por isso à Bahia.",
+   "porques": [
+    "Cuiabá não admite artigo: vou a Cuiabá.",
+    "Brasília não admite artigo: cheguei a Brasília.",
+    "Roma sem modificador não admite artigo: fui a Roma.",
+    "Várzea Grande não admite artigo: irei a Várzea Grande."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "crase",
+    "nomes de lugar"
+   ]
+  },
+  {
+   "enunciado": "Está correto o uso do acento grave em:",
+   "certa": "Entregou o documento a ela, sem demora.",
+   "erradas": [
+    "Começou à estudar para o concurso em março.",
+    "Entregou o documento à ela, sem demora.",
+    "Falaram à várias pessoas sobre o edital.",
+    "Referiu-se à essa questão na reunião."
+   ],
+   "explicacao": "Não há crase antes de verbo, de pronome pessoal, de pronome indefinido plural (várias) ou de demonstrativo no singular (essa), pois não aceitam artigo feminino.",
+   "porques": [
+    "Antes de verbo não ocorre crase: começou a estudar.",
+    "Antes de pronome pessoal não ocorre crase: a ela.",
+    "Várias, no plural indefinido, não admite artigo: a várias.",
+    "Essa não admite artigo: referiu-se a essa questão."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "crase"
+   ]
+  },
+  {
+   "enunciado": "Em qual alternativa a ausência do acento grave está de acordo com a norma-padrão?",
+   "certa": "O atendimento ocorreu de segunda a sexta, a partir das oito horas.",
+   "erradas": [
+    "O atendimento foi destinado as pessoas com deficiência.",
+    "Ela se dirigiu a secretária do órgão.",
+    "Refiro-me aquela proposta enviada ontem.",
+    "Entregou o processo a diretora do órgão."
+   ],
+   "explicacao": "Em de segunda a sexta e a partir das, o a é só preposição. Nas demais frases se juntam preposição e artigo (ou demonstrativo): às pessoas, à secretária, àquela proposta, à diretora.",
+   "porques": [
+    "Há preposição e artigo antes de pessoas: às pessoas.",
+    "Dirigir-se exige a, e a secretária leva artigo: à secretária.",
+    "Referir-se exige a, e aquela é a + aquela: àquela.",
+    "Entregar exige a, e diretora do órgão leva artigo: à diretora."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "crase"
+   ]
+  }
+ ]
+}

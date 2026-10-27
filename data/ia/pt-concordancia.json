@@ -1,0 +1,145 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptconc",
+ "tags": [
+  "concordância"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Está de acordo com a norma-padrão quanto à concordância verbal a frase:",
+   "certa": "Deve haver soluções para esse impasse.",
+   "erradas": [
+    "Houveram muitas reclamações sobre o atendimento.",
+    "Fazem dois anos que o servidor se aposentou.",
+    "Existe vários problemas na rede do prédio.",
+    "Podem haver novas inscrições até sexta-feira."
+   ],
+   "explicacao": "Haver no sentido de existir ou ocorrer é impessoal e fica na 3ª pessoa do singular; o auxiliar de uma locução com haver impessoal também fica no singular (deve haver). Fazer indicando tempo decorrido também é impessoal.",
+   "porques": [
+    "Haver impessoal não vai ao plural: houve muitas reclamações.",
+    "Fazer indicando tempo é impessoal: faz dois anos.",
+    "Existir concorda com o sujeito: existem vários problemas.",
+    "O auxiliar acompanha o haver impessoal: pode haver."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "concordância verbal",
+    "haver",
+    "fazer"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa corretamente a frase: \"Eu e os demais candidatos ______ aprovados na primeira fase.\"",
+   "certa": "fomos",
+   "erradas": [
+    "foram",
+    "foi",
+    "fui",
+    "fostes"
+   ],
+   "explicacao": "No sujeito composto que inclui a 1ª pessoa, o verbo vai para a 1ª pessoa do plural (nós): eu e os demais candidatos = nós, fomos.",
+   "porques": [
+    "Foram seria a 3ª pessoa, que não inclui o falante.",
+    "O sujeito é composto, e o verbo não pode ficar no singular.",
+    "Fui é 1ª pessoa do singular e ignora os demais candidatos.",
+    "Fostes é 2ª pessoa do plural (vós)."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "concordância verbal",
+    "sujeito composto"
+   ]
+  },
+  {
+   "enunciado": "Está de acordo com a concordância nominal da norma-padrão a frase:",
+   "certa": "É proibida a entrada de pessoas não autorizadas.",
+   "erradas": [
+    "É proibido a entrada de pessoas não autorizadas.",
+    "Seguem anexo os documentos solicitados pela chefia.",
+    "Ela mesmo resolveu a pendência do protocolo.",
+    "Elas estavam meias cansadas depois da longa viagem."
+   ],
+   "explicacao": "Com o substantivo determinado por artigo, o adjetivo concorda (proibida a entrada). Anexo é adjetivo e concorda com o substantivo (anexos); mesmo concorda (mesma); meio, como advérbio, é invariável.",
+   "porques": [
+    "Com artigo, é proibida: o adjetivo concorda com entrada.",
+    "Anexo concorda com documentos: seguem anexos.",
+    "Mesmo, nesse caso, concorda com ela: ela mesma.",
+    "Meio é advérbio e fica invariável: meio cansadas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "concordância nominal",
+    "proibido",
+    "anexo",
+    "meio"
+   ]
+  },
+  {
+   "enunciado": "Está correta a concordância na frase:",
+   "certa": "Mais de um candidato foi eliminado na primeira fase.",
+   "erradas": [
+    "Mais de um candidatos foi eliminado na primeira fase.",
+    "Foi eliminado mais de dois candidatos na prova.",
+    "Eliminou-se vários candidatos na primeira fase.",
+    "Cerca de mil candidatos foi eliminado na prova."
+   ],
+   "explicacao": "Mais de um pede verbo no singular e substantivo no singular. Já mais de dois, cerca de mil e a voz passiva sintética pedem verbo no plural, concordando com o sujeito (foram eliminados; eliminaram-se).",
+   "porques": [
+    "Mais de um é seguido de substantivo no singular: candidato.",
+    "Mais de dois exige plural: foram eliminados.",
+    "Na passiva sintética o verbo concorda com o sujeito: eliminaram-se.",
+    "O sujeito é mil candidatos, e o verbo vai ao plural: foram."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "concordância verbal",
+    "mais de um"
+   ]
+  },
+  {
+   "enunciado": "Em qual das frases a concordância verbal está de acordo com a norma-padrão?",
+   "certa": "Chegaram ao final da prova os candidatos mais preparados.",
+   "erradas": [
+    "Chegou ao final da prova os candidatos mais preparados.",
+    "Foi aprovado todos os inscritos da lista.",
+    "Faltou, na sala, os fiscais de prova.",
+    "Resta poucos dias para o fim das inscrições."
+   ],
+   "explicacao": "Quando o sujeito vem depois do verbo (sujeito posposto), o verbo continua concordando com ele: os candidatos chegaram; foram aprovados todos os inscritos; faltaram os fiscais; restam poucos dias.",
+   "porques": [
+    "O sujeito, no plural, está posposto e o verbo deve concordar: chegaram.",
+    "O sujeito todos os inscritos pede foram aprovados.",
+    "O sujeito os fiscais pede faltaram.",
+    "O sujeito poucos dias pede restam."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "concordância verbal",
+    "sujeito posposto"
+   ]
+  },
+  {
+   "enunciado": "Quanto à voz passiva sintética (com o pronome se), está correta a frase:",
+   "certa": "Alugam-se salas comerciais no centro da cidade.",
+   "erradas": [
+    "Aluga-se salas comerciais no centro da cidade.",
+    "Vende-se terrenos urbanos em Cuiabá.",
+    "Compra-se livros usados e revistas antigas.",
+    "Fez-se reparos urgentes na rede elétrica."
+   ],
+   "explicacao": "Na passiva sintética, o pronome se é partícula apassivadora e o verbo concorda com o sujeito paciente: salas comerciais são alugadas, logo alugam-se.",
+   "porques": [
+    "O sujeito salas está no plural e o verbo deve acompanhá-lo.",
+    "O sujeito terrenos pede vendem-se.",
+    "O sujeito livros usados pede compram-se.",
+    "O sujeito reparos pede fizeram-se."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "concordância verbal",
+    "passiva sintética"
+   ]
+  }
+ ]
+}

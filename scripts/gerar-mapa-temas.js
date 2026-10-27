@@ -116,6 +116,13 @@ const REGRAS = [
   [/Epistemologias|Racionalismo/, ger('Ética e Filosofia', 'Filosofia', ['racionalismo', 'empirismo', 'conhecimento'])],
   // Português
   [/Compreensão e Interpretação|Coesão/, ger('Português', 'Interpretação e linguagens (ENEM)', [])],
+  [/^Português: Concordância/, ger('Português', 'Gramática', ['concordância'], PT_GERAL)],
+  [/^Português: Crase/, ger('Português', 'Gramática', ['crase'], PT_GERAL)],
+  [/^Português: Regência/, ger('Português', 'Gramática', ['regência'], PT_GERAL)],
+  [/^Português: Pontuação/, ger('Português', 'Gramática', ['pontuação'], PT_GERAL)],
+  [/^Português: Colocação Pronominal/, ger('Português', 'Gramática', ['colocação pronominal'], PT_GERAL)],
+  [/^Português: (Sintaxe|Sujeito)/, ger('Português', 'Gramática', ['sintaxe', 'sujeito'], PT_GERAL)],
+  [/^Português: Morfologia/, ger('Português', 'Gramática', ['morfologia'], PT_GERAL)],
   [/^Português:/, ger('Português', 'Gramática', [], PT_GERAL)]
 ];
 
