@@ -17,6 +17,20 @@
     ].join(' '))));
   }
 
+  // Palavras curtas (até 4 letras, como "sql") só valem no começo de uma palavra: assim "ip" não casa com "tipo".
+  const regexCurta = new Map();
+  function contem(alvo, p) {
+    if (p.length > 4) return alvo.includes(p);
+    if (!regexCurta.has(p)) regexCurta.set(p, new RegExp('(^|[^a-z0-9])' + p.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')));
+    return regexCurta.get(p).test(alvo);
+  }
+  /** Busca por texto: as palavras separadas por espaço precisam aparecer todas; "|" separa alternativas (um "ou"). */
+  function casaTexto(alvo, texto) {
+    const grupos = semAcento(texto).split('|').map((g) => g.split(/\s+/).filter(Boolean)).filter((g) => g.length);
+    return !grupos.length || grupos.some((g) => g.every((p) => contem(alvo, p)));
+  }
+  const combinaTexto = (q, texto) => casaTexto(indice.get(q.id) || '', texto);
+
   const vazio = () => ({ disciplina: '', assunto: '', banca: '', ano: '', orgao: '', tipo: '', dificuldade: '', texto: '', status: '', origem: '' });
   const CAMPOS_LISTA = ['disciplina', 'assunto', 'banca', 'ano', 'orgao', 'tipo', 'dificuldade'];
 
@@ -38,10 +52,7 @@
       if (f.status === 'favoritas' && !e.favorita) return false;
       if (f.status === 'duvidosas' && !e.duvidosa) return false;
     }
-    if (f.texto) {
-      const alvo = indice.get(q.id) || '';
-      if (!semAcento(f.texto).split(/\s+/).filter(Boolean).every((p) => alvo.includes(p))) return false;
-    }
+    if (f.texto && !combinaTexto(q, f.texto)) return false;
     return true;
   }
 
@@ -87,5 +98,5 @@
     return lista.map((q) => [h(q.id), q]).sort((a, b) => a[0] - b[0]).map((p) => p[1]);
   }
 
-  Q.filtro = { vazio, preparar, passa, aplicar, opcoes, ativos, contarStatus, ordenar, semAcento, ORDEM_DISCIPLINAS };
+  Q.filtro = { vazio, preparar, passa, aplicar, opcoes, ativos, contarStatus, ordenar, semAcento, combinaTexto, ORDEM_DISCIPLINAS };
 })();

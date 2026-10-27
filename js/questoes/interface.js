@@ -19,8 +19,15 @@
     lista: [], porId: new Map(), origem: '', aviso: '',
     ctx: { ultima: new Map(), estado: new Map() }, respostas: [],
     refazendo: new Set(), resultado: [], mostrados: 0,
-    sim: null, resultadoSim: null, timer: null, observador: null, debounce: null
+    sim: null, resultadoSim: null, timer: null, observador: null, debounce: null,
+    rotuloTema: '', avisoTema: '',     // faixa "Tema da aula" quando a aba é aberta por um botão do cronograma
+    conjunto: null,                    // modo "10 questões do dia": { data, ids, titulo, temas, avisos }
+    simPre: null                       // valores que já vêm preenchidos no simulado (botão "Fazer o simulado")
   };
+
+  const CHAVE_HOJE = 'cronograma-hoje-v1';     // conjuntos do dia já montados (assim não mudam ao recarregar)
+  const lerHoje = () => { try { return JSON.parse(localStorage.getItem(CHAVE_HOJE)) || {}; } catch (e) { return {}; } };
+  const salvarHoje = (m) => { try { localStorage.setItem(CHAVE_HOJE, JSON.stringify(m)); } catch (e) { /* sem armazenamento: vale só nesta sessão */ } };
 
   // ---------- carregamento ----------
   async function recarregarHistorico() {
@@ -59,13 +66,94 @@
     mostrarAba(S.aba);
   }
 
-  /** Aceita filtros vindos do endereço (#questoes?disciplina=TI&texto=docker), usado pelos botões do cronograma. */
+  /** Aceita o que vem do endereço, usado pelos botões do cronograma:
+   *  #questoes?disciplina=TI&assunto=DevOps&texto=docker|pod   filtros (tags separadas por "|" = "ou")
+   *  &rotulo=Docker 1   nome da aula, mostrado na faixa de tema
+   *  &rd=TI&ra=Segurança...   "tema próximo", usado se não houver questões do tema
+   *  #questoes?hoje=2026-11-03    conjunto das 10 questões do dia
+   *  #questoes?aba=simulado&disciplina=TI&qtd=40   simulado já preenchido */
   function aplicarParametros(params) {
-    const novo = F().vazio();
+    S.rotuloTema = ''; S.avisoTema = ''; S.conjunto = null; S.simPre = null;
+    if (params.get('aba') === 'simulado') {
+      S.aba = 'simulado';
+      S.simPre = { disciplina: params.get('disciplina') || '', qtd: params.get('qtd') || '' };
+      return;
+    }
+    if (params.get('hoje')) { montarConjuntoDoDia(params.get('hoje'), false); S.aba = 'praticar'; return; }
+
+    const base = F().vazio();
     let achou = false;
-    Object.keys(novo).forEach((k) => { if (params.get(k)) { novo[k] = params.get(k); achou = true; } });
-    if (achou) { S.filtro = novo; S.aba = 'praticar'; S.semente = Math.floor(Math.random() * 1e9); }
+    Object.keys(base).forEach((k) => { if (params.get(k)) { base[k] = params.get(k); achou = true; } });
+    if (!achou && !params.get('rotulo')) return;
+    S.aba = 'praticar';
+    S.semente = Math.floor(Math.random() * 1e9);
+    S.rotuloTema = params.get('rotulo') || '';
+
+    // do mais específico para o mais amplo, parando no primeiro que tiver questões
+    const nome = base.assunto || base.disciplina || 'este tema';
+    const termo = base.texto ? base.texto.split('|')[0] : '';
+    const tentativas = [{ f: base, aviso: '' }];
+    if (base.assunto && base.texto) tentativas.push({ f: Object.assign({}, base, { texto: '' }), aviso: `Nenhuma questão cita «${termo}». Mostrando o assunto «${base.assunto}».` });
+    if (params.get('rd')) {
+      const rd = params.get('rd'), ra = params.get('ra') || '';
+      tentativas.push({ f: Object.assign(F().vazio(), { disciplina: rd, assunto: ra, status: base.status }), aviso: `Ainda não há questões de «${nome}». Mostrando «${ra || rd}» como treino de um tema próximo.` });
+    }
+    for (const t of tentativas) {
+      if (F().aplicar(S.lista, t.f, S.ctx).length) { S.filtro = t.f; S.avisoTema = t.aviso; return; }
+    }
+    S.filtro = base;
+    S.avisoTema = base.status === 'erradas' ? 'Seu caderno de erros está vazio. Responda algumas questões: as que você errar aparecem aqui.'
+      : `Ainda não há questões de «${nome}» no banco. Elas entram quando o banco do edital crescer.`;
   }
+
+  // ---------- conjunto "10 questões do dia" ----------
+  function montarConjuntoDoDia(data, novo) {
+    const salvos = lerHoje();
+    const temas = (window.Cronograma && window.Cronograma.temasDoDia(data)) || [];
+    let reg = !novo ? salvos[data] : null;
+    if (reg) reg.ids = (reg.ids || []).filter((id) => S.porId.has(id));
+    if (!reg || !reg.ids.length) {
+      const semente = novo ? Math.floor(Math.random() * 1e9) : Number(data.replace(/-/g, '')) || 1;
+      reg = Q.hoje.montar(temas, S.lista, S.ctx, semente, 10);
+      salvos[data] = reg;
+      salvarHoje(salvos);
+    }
+    const [, m, d] = data.split('-');
+    S.conjunto = { data, ids: reg.ids, avisos: reg.avisos || [], temas: temas.map((t) => t.rotulo), titulo: `Questões do dia ${d}/${m}` };
+  }
+
+  function atualizarProgresso() {
+    const el = $('#q-prog');
+    if (!el || !S.conjunto) return;
+    const ids = S.conjunto.ids;
+    const feitas = ids.filter((id) => S.ctx.ultima.has(id));
+    const acertos = feitas.filter((id) => S.ctx.ultima.get(id).correta).length;
+    el.textContent = `${feitas.length} de ${ids.length} respondidas · ${acertos} acertos` + (feitas.length === ids.length ? ' · 🎉 conjunto concluído!' : '');
+  }
+
+  function viewConjunto() {
+    const c = S.conjunto;
+    corpo().innerHTML = `
+      <section class="q-conjunto">
+        <h3>🎯 ${esc(c.titulo)}</h3>
+        <p class="q-sub">Temas das aulas do dia: ${c.temas.length ? c.temas.map(esc).join(' · ') : 'TI em geral'}</p>
+        ${c.avisos.map((a) => `<p class="q-aviso">${esc(a)}</p>`).join('')}
+        <p class="q-progresso" id="q-prog"></p>
+        <div class="q-botoes"><button type="button" data-acao="conjunto-novo">🔄 Gerar outras 10</button>
+          <button type="button" data-acao="conjunto-sair">Ver todas as questões</button></div>
+      </section>
+      <div id="q-lista"></div><div id="q-mais"></div>`;
+    atualizarLista();
+    atualizarProgresso();
+  }
+
+  function atualizarBannerTema() {
+    const el = $('#q-tema');
+    if (!el) return;
+    el.innerHTML = (S.rotuloTema ? `<p class="q-tema-rotulo">📚 Tema da aula: <b>${esc(S.rotuloTema)}</b></p>` : '')
+      + (S.avisoTema ? `<p class="q-aviso">${esc(S.avisoTema)}</p>` : '');
+  }
+  function limparTema() { S.rotuloTema = ''; S.avisoTema = ''; atualizarBannerTema(); }
 
   // ---------- estrutura geral ----------
   function montarCasca() {
@@ -164,7 +252,9 @@
   }
 
   function viewPraticar() {
+    if (S.conjunto) return viewConjunto();
     corpo().innerHTML = `
+      <div id="q-tema"></div>
       <section class="q-filtros">
         <details id="q-det"${S.filtrosAbertos ? ' open' : ''}>
           <summary>🔎 Filtros <span id="q-nfiltros" class="q-badge"></span></summary>
@@ -177,7 +267,7 @@
             <label class="q-campo"><span>Origem</span><select data-filtro="origem">
               <option value="">Todas</option><option value="aberto">Banco aberto</option><option value="ia">Gerada por IA</option></select></label>
             <label class="q-campo q-largo"><span>Buscar no texto</span>
-              <input type="search" data-filtro="texto" placeholder="ex.: criptografia, LGPD, filosofia…" value="${esc(S.filtro.texto)}"></label>
+              <input type="search" data-filtro="texto" placeholder="ex.: criptografia (use | para &quot;ou&quot;)" value="${esc(S.filtro.texto)}"></label>
           </div>
         </details>
         <div class="q-atalhos" id="q-atalhos"></div>
@@ -188,6 +278,7 @@
       <div id="q-lista"></div><div id="q-mais"></div>`;
     $('select[data-filtro="status"]').value = S.filtro.status;
     $('select[data-filtro="origem"]').value = S.filtro.origem;
+    atualizarBannerTema();
     atualizarOpcoes();
     atualizarAtalhos();
     atualizarLista();
@@ -226,11 +317,14 @@
   }
 
   function atualizarLista() {
-    S.resultado = F().ordenar(F().aplicar(S.lista, S.filtro, S.ctx), S.semente);
+    S.resultado = S.conjunto ? S.conjunto.ids.map((id) => S.porId.get(id)).filter(Boolean)
+      : F().ordenar(F().aplicar(S.lista, S.filtro, S.ctx), S.semente);
     const n = S.resultado.length;
-    $('#q-total').textContent = n + (n === 1 ? ' questão' : ' questões');
+    const total = $('#q-total');
+    if (total) total.textContent = n + (n === 1 ? ' questão' : ' questões');
     const nf = F().ativos(S.filtro);
-    $('#q-nfiltros').textContent = nf ? nf + ' ativo' + (nf > 1 ? 's' : '') : '';
+    const badge = $('#q-nfiltros');
+    if (badge) badge.textContent = nf ? nf + ' ativo' + (nf > 1 ? 's' : '') : '';
     S.mostrados = 0;
     $('#q-lista').innerHTML = '';
     if (S.observador) S.observador.disconnect();
@@ -271,6 +365,7 @@
     S.refazendo.delete(id);
     substituirCartao(id);
     atualizarAtalhos();
+    atualizarProgresso();
   }
 
   async function alternarEstado(id, campo) {
@@ -319,6 +414,12 @@
       </div>
       <p id="sim-msg" class="q-aviso" hidden></p>
       <div class="q-botoes"><button type="button" class="q-primario" data-acao="sim-iniciar">Começar simulado</button></div></section>`;
+    if (S.simPre) {       // veio do botão "Fazer o simulado" do cronograma: já preenche disciplina e quantidade
+      const sel = $('#sim-disc');
+      if (S.simPre.disciplina && Array.from(sel.options).some((o) => o.value === S.simPre.disciplina)) sel.value = S.simPre.disciplina;
+      if (S.simPre.qtd) $('#sim-qtd').value = S.simPre.qtd;
+      S.simPre = null;
+    }
   }
 
   function iniciarSimulado() {
@@ -517,8 +618,10 @@
       if (acao === 'refazer') { S.refazendo.add(cartaoId(el)); return substituirCartao(cartaoId(el)); }
       if (acao === 'mais') return mostrarMais();
       if (acao === 'embaralhar') { S.semente = Math.floor(Math.random() * 1e9); return atualizarLista(); }
-      if (acao === 'limpar-filtros') { S.filtro = F().vazio(); viewPraticar(); return; }
-      if (acao === 'atalho') { S.filtro.status = S.filtro.status === el.dataset.status ? '' : el.dataset.status; return viewPraticar(); }
+      if (acao === 'limpar-filtros') { S.filtro = F().vazio(); S.rotuloTema = ''; S.avisoTema = ''; viewPraticar(); return; }
+      if (acao === 'atalho') { S.rotuloTema = ''; S.avisoTema = ''; S.filtro.status = S.filtro.status === el.dataset.status ? '' : el.dataset.status; return viewPraticar(); }
+      if (acao === 'conjunto-novo') { montarConjuntoDoDia(S.conjunto.data, true); return viewPraticar(); }
+      if (acao === 'conjunto-sair') { S.conjunto = null; return viewPraticar(); }
       if (acao === 'sim-iniciar') return iniciarSimulado();
       if (acao === 'sim-continuar') { S.sim = Q.simulado.carregar(); return renderSim(); }
       if (acao === 'sim-descartar') { if (confirm('Descartar o simulado em andamento?')) { Q.simulado.descartar(); viewSimulado(); } return; }
@@ -543,14 +646,14 @@
     sec.addEventListener('change', (ev) => {
       const el = ev.target;
       if (el.id === 'q-arquivo' && el.files[0]) { importar(el.files[0]); el.value = ''; return; }
-      if (el.matches('select[data-filtro]')) { S.filtro[el.dataset.filtro] = el.value; atualizarOpcoes(); atualizarAtalhos(); atualizarLista(); }
+      if (el.matches('select[data-filtro]')) { limparTema(); S.filtro[el.dataset.filtro] = el.value; atualizarOpcoes(); atualizarAtalhos(); atualizarLista(); }
     });
 
     sec.addEventListener('input', (ev) => {
       const el = ev.target;
       if (el.matches('input[data-filtro="texto"]')) {
         clearTimeout(S.debounce);
-        S.debounce = setTimeout(() => { S.filtro.texto = el.value.trim(); atualizarOpcoes(); atualizarLista(); }, 250);
+        S.debounce = setTimeout(() => { limparTema(); S.filtro.texto = el.value.trim(); atualizarOpcoes(); atualizarLista(); }, 250);
       }
     });
 

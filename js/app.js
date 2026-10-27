@@ -24,6 +24,7 @@
   const abertas = new Set();             // semanas abertas
   const filtro = { cats: new Set(), sub: '', pend: false };
   let destaqueData = '';                 // dia destacado ao abrir
+  let mapa = {};                         // data/mapa-temas.json: id do item -> tema (botões "Praticar questões")
 
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g,
@@ -79,7 +80,41 @@
     </div>`;
   }
 
-  function htmlItem(i) {
+  // Botões que levam à aba Questões. O tema de cada item vem de data/mapa-temas.json (gerado por scripts/gerar-mapa-temas.js).
+  function linkQuestoes(t) {
+    const p = new URLSearchParams();
+    if (t.rotulo) p.set('rotulo', t.rotulo);
+    ['disciplina', 'assunto', 'status'].forEach((k) => { if (t[k]) p.set(k, t[k]); });
+    if (t.tags && t.tags.length) p.set('texto', t.tags.join('|'));
+    if (t.rel) { p.set('rd', t.rel.disciplina); if (t.rel.assunto) p.set('ra', t.rel.assunto); }
+    return '#questoes?' + p.toString();
+  }
+
+  function htmlPraticar(i, data) {
+    const t = mapa[i.id];
+    if (!t) return '';
+    if (t.acao === 'hoje') {
+      return `<a class="praticar hoje" href="#questoes?hoje=${esc(data)}">🎯 Gerar as 10 questões de hoje</a>`
+        + '<a class="praticar" href="#questoes?status=erradas&rotulo=Caderno%20de%20erros">📕 Caderno de erros</a>';
+    }
+    if (t.acao === 'simulado') return `<a class="praticar" href="#questoes?aba=simulado&disciplina=${encodeURIComponent(t.disciplina)}&qtd=${t.qtd}">⏱️ Fazer o simulado</a>`;
+    if (t.nivel === 'nenhum') return '<span class="praticar vazio" title="O banco ainda não tem questões deste tema">📝 Sem questões ainda</span>';
+    if (t.status) return `<a class="praticar" href="${esc(linkQuestoes(t))}">📕 Abrir o caderno de erros</a>`;
+    const aprox = t.nivel === 'assunto' || t.nivel === 'proximo';
+    const dica = t.nivel === 'assunto' ? 'Não há questões que citem este tema; abre o assunto geral'
+      : t.nivel === 'proximo' ? 'Não há questões deste assunto; abre um tema próximo como treino' : 'Questões deste tema';
+    return `<a class="praticar${aprox ? ' aprox' : ''}" href="${esc(linkQuestoes(t))}" title="${esc(dica)}">📝 Praticar questões${t.qtd ? ' (' + t.qtd + ')' : ''}</a>`;
+  }
+
+  /** Itens de TI de um dia que têm tema no mapa: usado pelo botão "10 questões do dia" na aba Questões. */
+  function temasDoDia(data) {
+    const dia = todosDias().find((d) => d.data === data);
+    if (!dia) return [];
+    return itensDoDia(dia).map((i) => (mapa[i.id] ? Object.assign({}, mapa[i.id], { rotulo: i.titulo }) : null))
+      .filter((t) => t && !t.acao && !t.status && t.disciplina === 'TI');
+  }
+
+  function htmlItem(i, data) {
     const c = CATS[i.categoria] || { css: '', icone: '', rotulo: i.categoria };
     const ok = /^https?:\/\//i.test(i.url || '');
     const titulo = ok
@@ -93,6 +128,7 @@
           <span class="selo ${c.css}">${c.icone} ${esc(c.rotulo)}</span>
           ${i.subarea ? `<span>${esc(i.subarea)}</span>` : ''}
           ${i.duracaoMin ? `<span>~${i.duracaoMin} min</span>` : ''}
+          ${htmlPraticar(i, data)}
         </div>
         ${i.obs ? `<div class="obs">${esc(i.obs)}</div>` : ''}
       </div>
@@ -122,7 +158,7 @@
     if (filtrando() && !blocos.length) return '';
 
     const corpo = blocos.map(({ b, its }) =>
-      `<section class="bloco"><h4>${esc(b.nome)}${b.minutos ? ' · ' + b.minutos + ' min' : ''}</h4><ul>${its.map(htmlItem).join('')}</ul></section>`
+      `<section class="bloco"><h4>${esc(b.nome)}${b.minutos ? ' · ' + b.minutos + ' min' : ''}</h4><ul>${its.map((x) => htmlItem(x, dia.data)).join('')}</ul></section>`
     ).join('');
     return `<article class="dia${ehDestaque ? ' hoje' : ''}" id="dia-${dia.data}">
       <div class="dia-topo">${cab}
@@ -287,11 +323,21 @@
     }
   }
 
+  // O mapa de temas é opcional: se não carregar (ou ao abrir por duplo clique), o cronograma funciona igual, só sem os botões de questões.
+  async function carregarMapa() {
+    try {
+      const r = await fetch('data/mapa-temas.json', { cache: 'no-cache' });
+      if (!r.ok) throw new Error(r.status);
+      return (await r.json()).itens || {};
+    } catch (e) { return {}; }
+  }
+
   async function iniciar() {
-    try { dados = await carregarDados(); } catch (e) {
+    try { [dados, mapa] = await Promise.all([carregarDados(), carregarMapa()]); } catch (e) {
       $('conteudo').innerHTML = '<p class="vazio">Não foi possível carregar o cronograma. Rode atualizar-dados.bat (veja o README).</p>';
       return;
     }
+    window.Cronograma = { temasDoDia };      // a aba Questões usa isto para montar as "10 questões do dia"
     carregarProgresso();
     atualizarContagem();
     montarFiltros();

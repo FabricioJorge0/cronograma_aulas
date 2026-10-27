@@ -84,6 +84,22 @@ Escreva em `data/questoes-ia.json` (troque `versao` a cada edição, para os apa
 ```
 Questões com `"geradaPorIA": true` ganham o selo "Gerada por IA: confira com o material oficial".
 
+### Botões nas aulas do cronograma
+- **📝 Praticar questões (N):** abre a aba Questões já filtrada pelo tema da aula, com uma faixa "Tema da aula". O número é quantas questões existem.
+  - Contorno **cheio**: há questões daquele tema.
+  - Contorno **tracejado**: não há do tema, então abre o assunto geral ou um "tema próximo" (por exemplo, História de MT abre as de Humanas do ENEM). A faixa avisa o que está sendo mostrado.
+  - **Sem questões ainda:** o banco não tem nada daquele tema (hoje: DevOps, ITIL, COBIT, Legislação, entre outros). Quando você acrescentar questões desse assunto, o botão passa a funcionar.
+- **🎯 Gerar as 10 questões de hoje** (no Bloco 4): monta 10 questões de TI revezando entre os temas das aulas do dia. Prefere as que você ainda não respondeu e depois as que errou. O conjunto do dia fica salvo; **🔄 Gerar outras 10** sorteia outro. Se o dia não tiver questões do tema, completa com TI em geral e avisa.
+- **📕 Caderno de erros** e **⏱️ Fazer o simulado** (já com a disciplina e a quantidade do item).
+
+O que liga cada item a um tema é `data/mapa-temas.json`. Ele é gerado, e deve ser gerado de novo sempre que você mudar o cronograma ou acrescentar questões:
+```
+node scripts/gerar-mapa-temas.js
+```
+As regras (que título vira que disciplina, assunto e tags) ficam na lista `REGRAS` do script. Para ajustar um item na mão, edite o JSON e acrescente `"manual": true` nele; o script não sobrescreve. O botão só aparece no site publicado (a aba Questões precisa dele).
+
+**Busca por texto:** palavras separadas por espaço precisam aparecer todas; `|` separa alternativas ("ou"), como em `sql|normalização`. Palavras de até 4 letras só valem no começo de uma palavra (`ip` não pega "tipo").
+
 ## Outros ajustes
 - Cores e visual: `css/style.css` e `css/questoes.css` (variáveis no topo).
 - Comportamento: `js/app.js` (cronograma) e `js/questoes/` (aba Questões), ambos comentados.

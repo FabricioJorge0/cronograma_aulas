@@ -149,4 +149,21 @@
 .q-sim-nav { display: flex; justify-content: space-between; gap: .5rem; margin-top: .4rem; }
 .q-sim-nav button:disabled { opacity: .4; }
 
-@media print { #vistas, #vista-questoes { display: none !important; } }
+/* ===== Botões "Praticar questões" no cronograma ===== */
+.praticar {
+  display: inline-flex; align-items: center; gap: .25rem; font-size: .78rem; font-weight: 600; text-decoration: none;
+  padding: .1rem .6rem; border-radius: 999px; border: 1px solid var(--destaque); color: var(--destaque); background: transparent;
+}
+.praticar:hover, .praticar:focus-visible { background: var(--destaque); color: #fff; outline: none; }
+.praticar.aprox { border-style: dashed; }
+.praticar.vazio { border-color: var(--borda); color: var(--suave); font-weight: 400; cursor: default; }
+.praticar.vazio:hover { background: transparent; color: var(--suave); }
+.praticar.hoje { background: var(--destaque); color: #fff; }
+
+/* ===== Faixa de tema e conjunto do dia (aba Questões) ===== */
+.q-tema-rotulo { margin: 0 0 .4rem; }
+.q-conjunto { background: var(--card); border: 1px solid var(--destaque); border-radius: var(--raio); padding: .8rem; margin-bottom: .8rem; }
+.q-conjunto h3 { margin: 0 0 .3rem; }
+.q-progresso { font-weight: 600; margin: .4rem 0; }
+
+@media print { #vistas, #vista-questoes, .praticar { display: none !important; } }
