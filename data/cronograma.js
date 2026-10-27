@@ -358,12 +358,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1102-b3-1",
-         "titulo": "Atualidades 2",
-         "categoria": "Gerais",
-         "subarea": "Atualidades",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/s3qWsfAdEZI%3D"
+         "id": "1102-b3-1-v3",
+         "titulo": "Português: Morfologia III",
+         "categoria": "Básicos",
+         "subarea": "Português",
+         "duracaoMin": 28,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/mxHPeu1bvqY%3D"
         }
        ]
       },
@@ -568,12 +568,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1105-b3-1-v2",
-         "titulo": "Ética e Filosofia: Epistemologias (Racionalismo)",
-         "categoria": "Gerais",
-         "subarea": "Ética e Filosofia",
-         "duracaoMin": 31,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/GMIG95dc3DM%3D"
+         "id": "1105-b3-1-v2-v3",
+         "titulo": "Português: Morfologia IV",
+         "categoria": "Básicos",
+         "subarea": "Português",
+         "duracaoMin": 28,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/DnbdRyRh%2FMk%3D"
         }
        ]
       },
@@ -638,12 +638,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1106-b3-1",
-         "titulo": "Legislação: LC 04/90 aula 1",
-         "categoria": "Gerais",
-         "subarea": "Legislação",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/DpP88mqIQAY%3D"
+         "id": "1106-b3-1-v3",
+         "titulo": "Português: Morfologia V",
+         "categoria": "Básicos",
+         "subarea": "Português",
+         "duracaoMin": 29,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/m1nInbCYzP8%3D"
         }
        ]
       },
@@ -1017,12 +1017,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1113-b3-1",
-         "titulo": "Legislação: LC 04/90 aula 2",
+         "id": "1113-b3-1-v3",
+         "titulo": "Legislação: LC 04/90 aula 1",
          "categoria": "Gerais",
          "subarea": "Legislação",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/K76GjhYX%2Fp0%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/DpP88mqIQAY%3D"
         }
        ]
       },
@@ -1597,12 +1597,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1124-b3-1-v2",
-         "titulo": "Ética e Filosofia: Assédio moral e sexual",
+         "id": "1124-b3-1-v2-v3",
+         "titulo": "Legislação: LC 04/90 aula 2",
          "categoria": "Gerais",
-         "subarea": "Ética e Filosofia",
-         "duracaoMin": 32,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/HmvhbH5WC8g%3D"
+         "subarea": "Legislação",
+         "duracaoMin": 35,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/K76GjhYX%2Fp0%3D"
         }
        ]
       },
@@ -2321,7 +2321,8 @@ window.CRONOGRAMA = {
          "categoria": "Questões e Revisão",
          "subarea": "",
          "duracaoMin": 50,
-         "url": ""
+         "url": "",
+         "obs": "Inclua também revisão de Ética (epistemologia, assédio moral e sexual) e de Atualidades de MT (notícias de 2026)."
         }
        ]
       },
