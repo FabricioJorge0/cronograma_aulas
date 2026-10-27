@@ -1,0 +1,394 @@
+{
+ "disciplina": "Legislação",
+ "assunto": "LC 04/90",
+ "prefixo": "lc04",
+ "tags": [
+  "estatuto",
+  "servidor",
+  "regime disciplinar"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Segundo o Estatuto dos Servidores de MT (LC 04/1990), a investidura em cargo público ocorre com:",
+   "certa": "a posse",
+   "erradas": [
+    "a nomeação",
+    "o exercício",
+    "a publicação do resultado do concurso",
+    "a aprovação no estágio probatório"
+   ],
+   "explicacao": "O art. 10 dispõe que a investidura em cargo público ocorre com a posse. A posse é a aceitação expressa das atribuições, deveres e responsabilidades do cargo, formalizada com a assinatura do termo (art. 16).",
+   "porques": [
+    "A nomeação é a forma de provimento, mas a investidura se dá com a posse.",
+    "Exercício é o efetivo desempenho das atribuições do cargo (art. 18).",
+    "O resultado do concurso apenas habilita o candidato à nomeação.",
+    "O estágio probatório é posterior à entrada em exercício."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "posse",
+    "investidura",
+    "art. 10"
+   ]
+  },
+  {
+   "enunciado": "De acordo com a LC 04/1990, o prazo para o servidor tomar posse é de 30 dias, contados:",
+   "certa": "da publicação do ato de provimento, sendo improrrogável",
+   "erradas": [
+    "da data da homologação do concurso, podendo ser prorrogado uma vez",
+    "da data do exame médico admissional, sem possibilidade de prorrogação",
+    "da convocação por carta pelo órgão de pessoal, prorrogável por igual prazo",
+    "da entrada em exercício, prorrogável por motivo de saúde"
+   ],
+   "explicacao": "O art. 16, § 1º, fixa o prazo improrrogável de 30 dias contados da publicação do ato de provimento. Não ocorrendo a posse nesse prazo, o ato de provimento é tornado sem efeito (§ 6º).",
+   "porques": [
+    "O prazo conta da publicação do ato de provimento, e é improrrogável.",
+    "O marco inicial não é o exame médico, e o prazo é improrrogável.",
+    "O marco inicial não é uma convocação por carta, e não há prorrogação.",
+    "A posse ocorre antes do exercício; o exercício é que vem depois da posse."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "posse",
+    "prazo",
+    "art. 16"
+   ]
+  },
+  {
+   "enunciado": "Pela LC 04/1990, o servidor empossado em cargo efetivo deve entrar em exercício no prazo de 15 dias, contados da data da posse. Se isso não ocorrer, o servidor será:",
+   "certa": "exonerado",
+   "erradas": [
+    "demitido",
+    "colocado em disponibilidade",
+    "readaptado",
+    "removido de ofício"
+   ],
+   "explicacao": "O art. 18, § 1º, dá 15 dias para a entrada em exercício, contados da posse, e o § 2º determina a exoneração do empossado que não entrar em exercício no prazo.",
+   "porques": [
+    "A demissão é penalidade disciplinar, aplicada em processo; aqui a consequência legal é a exoneração.",
+    "A disponibilidade não é consequência da falta de exercício no prazo.",
+    "A readaptação refere-se à investidura em cargo compatível com limitação física ou mental.",
+    "A remoção é o deslocamento do servidor, e não sanção pela falta de exercício."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "exercício",
+    "prazo",
+    "art. 18"
+   ]
+  },
+  {
+   "enunciado": "O Estatuto dos Servidores de MT estabelece que, no ato da posse, o servidor apresentará obrigatoriamente:",
+   "certa": "declaração de bens e valores e declaração sobre outro cargo, emprego ou função pública",
+   "erradas": [
+    "certidão negativa de débitos fiscais e comprovante de residência fixa na capital do Estado",
+    "declaração de bens e comprovante de filiação a regime de previdência complementar privada",
+    "atestado de antecedentes e declaração de que não possui parentes lotados no mesmo órgão",
+    "diploma devidamente registrado e carta de recomendação de duas autoridades públicas"
+   ],
+   "explicacao": "O art. 16, § 5º, exige, no ato da posse, a declaração dos bens e valores que constituem o patrimônio do servidor e a declaração quanto ao exercício ou não de outro cargo, emprego ou função pública.",
+   "porques": [
+    "A lei não exige certidão fiscal nem residência na capital.",
+    "A lei não exige comprovante de previdência privada.",
+    "A lei não exige declaração sobre parentes no órgão no ato da posse.",
+    "A lei não exige carta de recomendação."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "posse",
+    "declaração de bens",
+    "art. 16"
+   ]
+  },
+  {
+   "enunciado": "Conforme a LC 04/1990, a nomeação para cargo de carreira depende de:",
+   "certa": "habilitação prévia em concurso público de provas ou de provas e títulos",
+   "erradas": [
+    "indicação do chefe do órgão, depois aprovada pela Assembleia Legislativa do Estado",
+    "processo seletivo simplificado, com dispensa de concurso para os cargos de nível médio",
+    "análise curricular, a critério da autoridade competente de cada um dos Poderes",
+    "aprovação em entrevista pessoal, desde que exista vaga disponível no quadro do órgão"
+   ],
+   "explicacao": "O art. 13 exige prévia habilitação em concurso público de provas ou provas e títulos, obedecidas a ordem de classificação e a validade do concurso. Já a nomeação em comissão é para cargos de confiança, de livre exoneração (art. 12, II).",
+   "porques": [
+    "Indicação política é o critério dos cargos em comissão, e não dos de carreira.",
+    "O Estatuto não dispensa o concurso para cargos de nível médio.",
+    "A análise curricular não substitui o concurso para cargos de carreira.",
+    "Entrevista isolada não substitui o concurso público."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "nomeação",
+    "concurso",
+    "art. 13"
+   ]
+  },
+  {
+   "enunciado": "Segundo o art. 11 do Estatuto, são formas de provimento de cargo público:",
+   "certa": "nomeação, ascensão, transferência, readaptação, reversão, aproveitamento, reintegração e recondução",
+   "erradas": [
+    "nomeação, promoção, progressão, acesso, permuta, cessão, requisição e designação",
+    "nomeação, cessão, requisição, permuta, remoção, redistribuição, substituição, licença e vacância",
+    "nomeação, remoção, redistribuição, substituição, aposentadoria, exoneração, demissão e vacância",
+    "nomeação, licença, aposentadoria, exoneração, demissão, disponibilidade e cassação"
+   ],
+   "explicacao": "O art. 11 lista oito formas de provimento: nomeação, ascensão, transferência, readaptação, reversão, aproveitamento, reintegração e recondução. Remoção e redistribuição são movimentações (Título II, Capítulo IV), não formas de provimento.",
+   "porques": [
+    "Promoção não é forma de provimento no rol do art. 11, e a lista tem oito formas.",
+    "Cessão e requisição não constam do art. 11.",
+    "Remoção e redistribuição são movimentações do servidor, e não formas de provimento.",
+    "Licença e aposentadoria não são formas de provimento."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "provimento",
+    "art. 11"
+   ]
+  },
+  {
+   "enunciado": "Entre as penalidades disciplinares previstas no art. 154 da LC 04/1990, está:",
+   "certa": "a destituição de cargo em comissão",
+   "erradas": [
+    "a multa em dobro sobre a remuneração do mês",
+    "o rebaixamento de classe na carreira do servidor",
+    "a exoneração a bem do serviço público",
+    "a perda dos adicionais por cinco anos"
+   ],
+   "explicacao": "O art. 154 lista: repreensão, suspensão, demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão. A multa só aparece como conversão da suspensão (art. 157, § 2º).",
+   "porques": [
+    "A multa não é penalidade autônoma; apenas converte a suspensão em certos casos.",
+    "O rebaixamento de classe não consta do rol.",
+    "A exoneração não é penalidade disciplinar.",
+    "A perda de adicionais não consta do rol."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "penalidades",
+    "art. 154"
+   ]
+  },
+  {
+   "enunciado": "De acordo com o art. 157 da LC 04/1990, a penalidade de suspensão:",
+   "certa": "não pode exceder noventa dias",
+   "erradas": [
+    "não pode exceder trinta dias",
+    "não pode exceder sessenta dias",
+    "não pode exceder cento e vinte dias",
+    "não pode exceder cento e oitenta dias"
+   ],
+   "explicacao": "O art. 157 prevê a suspensão para a reincidência de faltas punidas com repreensão e para a violação das demais proibições que não ensejem demissão, com limite de 90 dias.",
+   "porques": [
+    "O limite é de noventa dias; trinta dias é o limite que define a competência de aplicação (art. 168).",
+    "O limite é de noventa dias, e não de sessenta.",
+    "O limite é de noventa dias, e não de cento e vinte.",
+    "O limite é de noventa dias, e não de cento e oitenta."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "suspensão",
+    "art. 157"
+   ]
+  },
+  {
+   "enunciado": "Segundo o Estatuto, configura abandono de cargo:",
+   "certa": "a ausência intencional ao serviço por mais de trinta dias consecutivos",
+   "erradas": [
+    "a falta ao serviço, sem justificativa, por mais de quinze dias consecutivos",
+    "a ausência do servidor por sessenta dias, interpoladamente, em doze meses",
+    "a recusa em cumprir ordem superior, mesmo que manifestamente ilegal",
+    "a falta ao serviço, por motivo de doença, por mais de trinta dias"
+   ],
+   "explicacao": "O art. 165 define abandono de cargo como a ausência intencional ao serviço por mais de 30 dias consecutivos. A falta sem justa causa por 60 dias interpoladamente, em 12 meses, é a inassiduidade habitual (art. 166). Ambas são hipóteses de demissão (art. 159).",
+   "porques": [
+    "O prazo do abandono é de mais de trinta dias consecutivos, e a ausência precisa ser intencional.",
+    "Essa é a definição de inassiduidade habitual, e não de abandono de cargo.",
+    "O servidor tem o dever de cumprir ordens superiores, exceto as manifestamente ilegais; isso não define abandono.",
+    "A ausência por doença é justificada e não configura abandono, que exige intenção."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "abandono de cargo",
+    "art. 165"
+   ]
+  },
+  {
+   "enunciado": "Pela LC 04/1990, a inassiduidade habitual consiste na falta ao serviço, sem causa justificada, por:",
+   "certa": "sessenta dias, interpoladamente, durante o período de doze meses",
+   "erradas": [
+    "trinta dias, consecutivamente, durante o período de seis meses",
+    "noventa dias, interpoladamente, durante o período de vinte e quatro meses",
+    "quarenta e cinco dias, consecutivamente, durante o período de doze meses",
+    "quinze dias, interpoladamente, durante o período de três meses"
+   ],
+   "explicacao": "O art. 166 define inassiduidade habitual como a falta ao serviço, sem causa justificada, por 60 dias, interpoladamente, durante o período de 12 meses.",
+   "porques": [
+    "Trinta dias consecutivos remetem ao abandono de cargo, que tem outra definição.",
+    "O período considerado é de doze meses, e os dias são sessenta.",
+    "A lei fala em dias interpolados, e não consecutivos, e em sessenta dias.",
+    "Os números não correspondem aos fixados em lei."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "inassiduidade habitual",
+    "art. 166"
+   ]
+  },
+  {
+   "enunciado": "Segundo o art. 172 da LC 04/1990, da sindicância poderá resultar:",
+   "certa": "arquivamento, repreensão ou suspensão de até trinta dias, ou instauração de processo disciplinar",
+   "erradas": [
+    "apenas o arquivamento do processo ou a instauração de processo administrativo disciplinar",
+    "aplicação direta de demissão, quando houver confissão formal do servidor investigado",
+    "aplicação de suspensão de até noventa dias, a critério exclusivo do sindicante",
+    "aplicação de qualquer penalidade prevista, dispensado o processo administrativo disciplinar"
+   ],
+   "explicacao": "O art. 172 prevê três desfechos: arquivamento, aplicação de repreensão ou de suspensão de até 30 dias, ou instauração de processo disciplinar. Para suspensão acima de 30 dias, demissão ou destituição, o processo disciplinar é obrigatório (art. 173).",
+   "porques": [
+    "A sindicância também pode terminar com repreensão ou suspensão de até trinta dias.",
+    "Demissão exige processo disciplinar, mesmo havendo confissão.",
+    "O limite de suspensão aplicável como resultado de sindicância é de trinta dias.",
+    "Penalidades mais graves exigem o processo disciplinar."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "sindicância",
+    "art. 172"
+   ]
+  },
+  {
+   "enunciado": "Como medida cautelar, para que o servidor não influa na apuração da irregularidade, a autoridade instauradora do processo disciplinar pode afastá-lo do cargo por até:",
+   "certa": "sessenta dias, sem prejuízo da remuneração, prorrogáveis por igual prazo",
+   "erradas": [
+    "trinta dias, com redução de um terço da remuneração, sem prorrogação",
+    "noventa dias, sem remuneração, improrrogáveis em qualquer hipótese",
+    "sessenta dias, com perda do adicional por tempo de serviço, prorrogáveis",
+    "cento e vinte dias, sem prejuízo da remuneração, improrrogáveis"
+   ],
+   "explicacao": "O art. 174 permite o afastamento preventivo por até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo, findo o qual cessam seus efeitos, ainda que o processo não esteja concluído.",
+   "porques": [
+    "O afastamento preventivo não reduz a remuneração, e o prazo é de sessenta dias.",
+    "O afastamento é remunerado, e pode ser prorrogado por igual prazo.",
+    "A lei mantém a remuneração, sem perda de adicionais.",
+    "O prazo inicial é de sessenta dias, prorrogável por igual prazo, e não de cento e vinte improrrogáveis."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "afastamento preventivo",
+    "art. 174"
+   ]
+  },
+  {
+   "enunciado": "No processo disciplinar regulado pela LC 04/1990, as fases são:",
+   "certa": "instauração, inquérito administrativo e julgamento",
+   "erradas": [
+    "denúncia, sindicância, defesa prévia, julgamento e execução da penalidade",
+    "instauração, julgamento, recurso hierárquico ao Governador e arquivamento",
+    "inquérito policial, denúncia, instrução criminal, sentença e execução",
+    "notificação, defesa prévia, perícia técnica obrigatória e arquivamento"
+   ],
+   "explicacao": "O art. 178 prevê três fases: instauração, com a publicação do ato que constitui a comissão; inquérito administrativo, que compreende instrução, defesa e relatório; e julgamento.",
+   "porques": [
+    "A sindicância é procedimento preliminar, e não fase do processo disciplinar.",
+    "O recurso não é fase do processo disciplinar no art. 178.",
+    "O inquérito policial é procedimento da esfera penal.",
+    "Essas etapas não correspondem às fases do art. 178."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "processo disciplinar",
+    "fases",
+    "art. 178"
+   ]
+  },
+  {
+   "enunciado": "O prazo para a conclusão do processo disciplinar, contado da publicação do ato que constituir a comissão, não excederá sessenta dias, admitida a prorrogação:",
+   "certa": "por igual prazo, quando as circunstâncias o exigirem",
+   "erradas": [
+    "por até trinta dias, uma única vez",
+    "por tempo indeterminado, até a conclusão dos trabalhos",
+    "por até noventa dias, mediante autorização do Governador",
+    "por igual prazo, desde que haja concordância do acusado"
+   ],
+   "explicacao": "O art. 179 fixa 60 dias, prorrogáveis por igual prazo quando as circunstâncias exigirem. Passado o prazo sem relatório, a autoridade determina apurar a responsabilidade dos membros da comissão (§ 1º).",
+   "porques": [
+    "A prorrogação é por igual prazo, e não por trinta dias.",
+    "A lei não permite prorrogação indeterminada.",
+    "A prorrogação é por igual prazo, sem exigir autorização do Governador.",
+    "A prorrogação não depende da concordância do acusado."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "prazo",
+    "art. 179"
+   ]
+  },
+  {
+   "enunciado": "O indiciado, citado por mandado para apresentar defesa escrita no processo disciplinar, tem prazo de:",
+   "certa": "dez dias, com vista do processo na repartição",
+   "erradas": [
+    "cinco dias, com vista do processo no gabinete do Secretário",
+    "quinze dias, sem direito a vista dos autos",
+    "vinte dias, mesmo havendo apenas um indiciado",
+    "trinta dias, improrrogáveis em qualquer hipótese"
+   ],
+   "explicacao": "O art. 188, § 1º, concede 10 dias, assegurada vista do processo na repartição. Havendo dois ou mais indiciados, o prazo é comum e de 20 dias (§ 2º), e pode ser prorrogado pelo dobro para diligências indispensáveis (§ 3º).",
+   "porques": [
+    "O prazo é de dez dias, com vista do processo na repartição.",
+    "A vista dos autos é assegurada, e o prazo é de dez dias.",
+    "Os vinte dias aplicam-se apenas quando há dois ou mais indiciados.",
+    "O prazo é de dez dias e pode ser prorrogado pelo dobro para diligências indispensáveis."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "defesa",
+    "prazo",
+    "art. 188"
+   ]
+  },
+  {
+   "enunciado": "Na hipótese de revelia do indiciado no processo disciplinar, a autoridade instauradora designará:",
+   "certa": "um servidor como defensor dativo, de nível igual ou superior ao do indiciado",
+   "erradas": [
+    "um advogado particular, com honorários custeados pelo órgão de origem do indiciado",
+    "um dos membros da própria comissão de inquérito, para defender o indiciado revel",
+    "um servidor de cargo de nível inferior ao do indiciado, da mesma repartição",
+    "nenhum defensor, prosseguindo o processo sem defesa até o relatório final"
+   ],
+   "explicacao": "O art. 191 considera revel o indiciado que, regularmente citado, não apresenta defesa no prazo legal. A revelia é declarada por termo nos autos e devolve o prazo para a defesa, e o § 2º manda designar servidor como defensor dativo de nível igual ou superior ao do indiciado.",
+   "porques": [
+    "A lei fala em servidor como defensor dativo, e não em advogado particular.",
+    "A comissão apura os fatos e não pode acumular a função de defender o indiciado.",
+    "O defensor dativo deve ter cargo de nível igual ou superior.",
+    "A defesa é obrigatória: a revelia não dispensa o defensor dativo."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "revelia",
+    "defensor dativo",
+    "art. 191"
+   ]
+  },
+  {
+   "enunciado": "Segundo o Estatuto dos Servidores de MT, da revisão de processo disciplinar:",
+   "certa": "não poderá resultar agravamento de penalidade",
+   "erradas": [
+    "poderá resultar agravamento da penalidade, se houver fatos novos",
+    "somente poderá resultar a conversão da penalidade em multa",
+    "poderá resultar a demissão, se a comissão revisora assim entender",
+    "não poderá resultar nenhuma alteração, ainda que haja prova de inocência"
+   ],
+   "explicacao": "O art. 209, parágrafo único, veda o agravamento da penalidade em razão da revisão. Julgada procedente, a penalidade é declarada sem efeito e restabelecidos os direitos do servidor, exceto quanto à destituição de cargo em comissão, que se converte em exoneração.",
+   "porques": [
+    "A revisão não pode agravar a penalidade, ainda que haja fatos novos.",
+    "A lei não prevê conversão em multa como resultado da revisão.",
+    "A revisão não pode resultar em penalidade mais grave, como a demissão.",
+    "A revisão existe justamente para corrigir injustiças quando se aduzem fatos novos que justifiquem a inocência."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "revisão",
+    "art. 209"
+   ]
+  }
+ ]
+}

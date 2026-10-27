@@ -1,0 +1,304 @@
+{
+ "disciplina": "Legislação",
+ "assunto": "LC 38/95",
+ "prefixo": "lc38",
+ "tags": [
+  "meio ambiente",
+  "licenciamento",
+  "código ambiental"
+ ],
+ "questoes": [
+  {
+   "enunciado": "A Lei Complementar nº 38/1995 de Mato Grosso institui:",
+   "certa": "o Código Ambiental do Estado e as bases da Política Estadual do Meio Ambiente",
+   "erradas": [
+    "o Código Florestal Estadual e o sistema de pagamento por serviços ambientais",
+    "a Política Estadual de Recursos Hídricos e o fundo estadual de saneamento",
+    "o Estatuto dos Servidores da Secretaria de Meio Ambiente",
+    "o Zoneamento Socioeconômico e Ecológico do Estado de Mato Grosso"
+   ],
+   "explicacao": "O art. 1º institui o Código Ambiental do Estado de Mato Grosso e estabelece as bases da Política Estadual do Meio Ambiente, enumerando os princípios que a orientam.",
+   "porques": [
+    "A LC 38/95 é o Código Ambiental, e não um Código Florestal estadual.",
+    "Recursos hídricos e saneamento têm legislação própria.",
+    "O estatuto dos servidores é a LC 04/1990.",
+    "O zoneamento é regulado por norma específica."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "art. 1",
+    "política estadual"
+   ]
+  },
+  {
+   "enunciado": "Entre os princípios da Política Estadual do Meio Ambiente (art. 1º da LC 38/1995) está:",
+   "certa": "a ação do governo pelo equilíbrio ecológico, com o ambiente como patrimônio público coletivo",
+   "erradas": [
+    "a exploração irrestrita dos recursos naturais, em favor exclusivo do desenvolvimento econômico regional",
+    "a propriedade privada exclusiva dos recursos hídricos pelos titulares das terras onde se localizam",
+    "a transferência integral da fiscalização ambiental aos proprietários rurais de cada região do Estado",
+    "a dispensa de educação ambiental nas ações de planejamento e de gestão do Estado"
+   ],
+   "explicacao": "O inciso I do art. 1º trata da ação governamental na manutenção do equilíbrio ecológico, considerando o meio ambiente um patrimônio público a ser necessariamente assegurado e protegido, tendo em vista o uso coletivo. Entre os demais princípios estão a racionalização do uso dos recursos e a educação ambiental.",
+   "porques": [
+    "Os princípios apontam para o uso racional dos recursos, e não para a exploração irrestrita.",
+    "O meio ambiente é tratado como patrimônio público de uso coletivo.",
+    "A fiscalização é função do poder público, e não dos proprietários.",
+    "A educação ambiental e a conscientização da comunidade são princípios expressos (inciso IX)."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "princípios",
+    "art. 1"
+   ]
+  },
+  {
+   "enunciado": "Segundo o Código Ambiental de MT, o Sistema Estadual do Meio Ambiente, gerido pela SEMA, é composto por:",
+   "certa": "CONSEMA, CEHIDRO, órgãos estaduais afins e órgãos municipais de fiscalização",
+   "erradas": [
+    "somente o CONSEMA e a Procuradoria-Geral do Estado, sob a coordenação da SEMA",
+    "CONAMA, IBAMA e ICMBio, atuando em âmbito estadual por delegação da União",
+    "apenas os órgãos municipais de meio ambiente, sem participação de órgãos estaduais",
+    "o CONSEMA, o Ministério Público Estadual e o Tribunal de Contas do Estado de MT"
+   ],
+   "explicacao": "O art. 2º integra ao sistema o CONSEMA (Conselho Estadual do Meio Ambiente), o CEHIDRO (Conselho Estadual de Recursos Hídricos), os órgãos e entidades estaduais afins e os órgãos municipais de controle e fiscalização, em suas respectivas jurisdições.",
+   "porques": [
+    "O sistema é mais amplo e inclui o CEHIDRO e órgãos estaduais afins e municipais.",
+    "CONAMA, IBAMA e ICMBio são órgãos federais, e não compõem o sistema estadual conforme o art. 2º.",
+    "O sistema inclui órgãos estaduais; os municipais são apenas parte dele.",
+    "Ministério Público e Tribunal de Contas não integram o sistema, que é estruturado em torno da SEMA."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "sistema estadual",
+    "CONSEMA",
+    "art. 2"
+   ]
+  },
+  {
+   "enunciado": "Compete ao CONSEMA, como última instância administrativa recursal, conforme o art. 3º da LC 38/1995:",
+   "certa": "decidir sobre penalidades e multas aplicadas, mediante depósito prévio",
+   "erradas": [
+    "aplicar multas diretamente aos infratores, sem direito a recurso",
+    "lavrar autos de infração em operações de fiscalização de campo",
+    "conceder todas as licenças ambientais de atividades de pequeno porte",
+    "julgar crimes ambientais praticados no território estadual"
+   ],
+   "explicacao": "O art. 3º, IX, atribui ao CONSEMA decidir, como última instância administrativa recursal, sobre penalidades e multas aplicadas, mediante depósito prévio. Também aprova normas de padrões de qualidade, delibera sobre licenciamento com EIA/RIMA e regulamenta as unidades de conservação.",
+   "porques": [
+    "O CONSEMA é a instância recursal: as multas são aplicadas por autoridades do art. 96, com recurso.",
+    "Quem lavra autos de infração são os agentes do órgão estadual, a Polícia Militar ambiental e o Corpo de Bombeiros.",
+    "O licenciamento ordinário é feito pela SEMA; o CONSEMA delibera sobre casos com EIA/RIMA.",
+    "Crimes ambientais são julgados pelo Poder Judiciário."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "CONSEMA",
+    "recursos",
+    "art. 3"
+   ]
+  },
+  {
+   "enunciado": "Segundo o art. 6º do Código Ambiental de MT, é competência da SEMA:",
+   "certa": "formular, propor e executar a política estadual do meio ambiente",
+   "erradas": [
+    "elaborar o regimento interno do CONSEMA em lugar do próprio Conselho",
+    "legislar sobre normas gerais de proteção ambiental em todo o território nacional",
+    "julgar os recursos contra multas, em última instância administrativa",
+    "aprovar o balancete mensal e o balanço anual do fundo ambiental"
+   ],
+   "explicacao": "O art. 6º, I, atribui à SEMA formular, propor e executar a política estadual do meio ambiente. Ela também exerce o poder de polícia ambiental, por meio do licenciamento, da fiscalização e da aplicação de penalidades (inciso II).",
+   "porques": [
+    "O Regimento Interno é elaborado e aprovado pelo próprio CONSEMA (art. 3º, XVI).",
+    "O Estado não legisla normas gerais em âmbito nacional.",
+    "Julgar recursos contra multas é atribuição do CONSEMA.",
+    "Apreciar o balancete e o balanço do FEMAM é atribuição do CONSEMA."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "SEMA",
+    "competência",
+    "art. 6"
+   ]
+  },
+  {
+   "enunciado": "O poder de polícia ambiental exercido pela SEMA (art. 6º, II, da LC 38/1995) manifesta-se por meio de:",
+   "certa": "licenciamento, fiscalização e aplicação de penalidades",
+   "erradas": [
+    "legislação, tributação e execução orçamentária anual",
+    "perícia, sentença e execução de multas judiciais",
+    "mediação, arbitragem e conciliação ambiental",
+    "desapropriação, tombamento e requisição de bens"
+   ],
+   "explicacao": "O poder de polícia ambiental da SEMA compreende o licenciamento, a fiscalização e a aplicação de penalidades, além do controle da exploração de recursos minerais, hídricos, florestais e faunísticos.",
+   "porques": [
+    "Legislar e tributar não são instrumentos do poder de polícia ambiental descrito na lei.",
+    "Sentença é ato do Poder Judiciário.",
+    "A lei não define o poder de polícia ambiental como mediação ou arbitragem.",
+    "Esses instrumentos não são os enumerados no art. 6º, II."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "poder de polícia",
+    "art. 6"
+   ]
+  },
+  {
+   "enunciado": "De acordo com o art. 12 da LC 38/1995, o objetivo primordial das normas ambientais é:",
+   "certa": "a orientação preventiva, sem prejuízo de medidas corretivas e da responsabilização",
+   "erradas": [
+    "a punição exemplar do infrator, dispensando-se quaisquer medidas de caráter preventivo",
+    "a reparação do dano, apenas depois de ocorrido o prejuízo ao meio ambiente",
+    "o incentivo econômico ao poluidor, em troca da redução gradual de suas emissões",
+    "a delegação integral do controle ambiental à iniciativa privada, sob autorregulação"
+   ],
+   "explicacao": "O art. 12 estabelece que o objetivo primordial das normas é a orientação preventiva, sem prejuízo da adoção de medidas corretivas e da responsabilização pelo dano.",
+   "porques": [
+    "A lei prioriza a prevenção, mas mantém a possibilidade de sanção e correção.",
+    "A reparação é complementar; o objetivo primordial é prevenir.",
+    "A lei não estabelece incentivo econômico ao poluidor como objetivo primordial.",
+    "O controle ambiental é função do poder público."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "prevenção",
+    "art. 12"
+   ]
+  },
+  {
+   "enunciado": "O licenciamento ambiental, segundo o art. 17 da LC 38/1995, tem por finalidade:",
+   "certa": "disciplinar a implantação e o funcionamento de atividades que usam recursos ambientais",
+   "erradas": [
+    "proibir qualquer atividade que utilize recursos naturais no território do Estado",
+    "arrecadar tributos e taxas das atividades econômicas de grande porte instaladas",
+    "substituir a fiscalização posterior das atividades efetiva ou potencialmente degradadoras",
+    "transferir ao empreendedor a responsabilidade por todos os danos causados a terceiros"
+   ],
+   "explicacao": "O licenciamento disciplina a implantação e o funcionamento de atividades que utilizam recursos ambientais e que sejam efetiva ou potencialmente poluidoras ou degradadoras, e é exigido previamente da SEMA (art. 18), sem prejuízo de outras licenças legalmente exigíveis.",
+   "porques": [
+    "O licenciamento disciplina as atividades; não as proíbe.",
+    "A finalidade não é arrecadatória.",
+    "O licenciamento não substitui a fiscalização, que continua após a licença.",
+    "A finalidade é disciplinar as atividades, e não transferir responsabilidades."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "licenciamento",
+    "art. 17"
+   ]
+  },
+  {
+   "enunciado": "Pelo art. 19 da LC 38/1995, a licença ambiental que autoriza o início da operação da atividade é denominada:",
+   "certa": "Licença de Operação (LO)",
+   "erradas": [
+    "Licença Prévia (LP)",
+    "Licença de Instalação (LI)",
+    "Licença Florestal",
+    "Licença de Funcionamento Social"
+   ],
+   "explicacao": "O art. 19 prevê a Licença Prévia (LP), a de Instalação (LI), a de Operação (LO), a Ambiental Única (LAU), a de Operação Provisória (LOP) e a Licença Florestal. A LO autoriza a operação da atividade.",
+   "porques": [
+    "A LP é a fase preliminar de planejamento, que aprova a localização e a concepção.",
+    "A LI autoriza a instalação do empreendimento, e não a operação.",
+    "A Licença Florestal refere-se à atividade florestal, vinculada ao ciclo de corte do plano de manejo.",
+    "Essa licença não existe no rol do art. 19."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "licenças",
+    "LO",
+    "art. 19"
+   ]
+  },
+  {
+   "enunciado": "Quanto à renovação da Licença de Operação (LO), a LC 38/1995 estabelece que o pedido deve ser requerido:",
+   "certa": "com cento e vinte dias de antecedência mínima, com validade prorrogada até a decisão da SEMA",
+   "erradas": [
+    "com antecedência mínima de trinta dias, perdendo a validade na data do vencimento",
+    "após o vencimento da licença, no prazo máximo de noventa dias, mediante nova vistoria técnica",
+    "com antecedência mínima de cento e oitenta dias, sem prorrogação automática de validade",
+    "no mesmo dia do vencimento da licença, mediante pagamento de taxa em dobro"
+   ],
+   "explicacao": "O § 5º do art. 19 exige que a renovação da LO seja requerida com antecedência mínima de 120 dias da expiração do prazo de validade, ficando este automaticamente prorrogado até a manifestação definitiva da SEMA.",
+   "porques": [
+    "A antecedência mínima é de cento e vinte dias, e há prorrogação automática da validade.",
+    "O pedido deve ser feito antes do vencimento, e não depois.",
+    "A antecedência exigida é de cento e vinte dias, e há prorrogação automática.",
+    "O pedido deve ser antecipado, e a lei não prevê taxa em dobro."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "renovação",
+    "LO",
+    "prazo",
+    "art. 19"
+   ]
+  },
+  {
+   "enunciado": "Conforme o art. 96 da LC 38/1995, podem lavrar auto de infração e instaurar processo administrativo ambiental:",
+   "certa": "agentes do órgão estadual, a Polícia Militar especializada e o Corpo de Bombeiros",
+   "erradas": [
+    "exclusivamente os agentes do órgão estadual de meio ambiente, em qualquer hipótese",
+    "qualquer cidadão, mediante assinatura prévia de termo de compromisso perante a SEMA",
+    "o Tribunal de Contas do Estado e a Defensoria Pública, por meio de seus servidores",
+    "apenas o Ministério Público, por meio de ação civil pública ajuizada em juízo"
+   ],
+   "explicacao": "O art. 96 atribui competência a agentes do órgão estadual, à Polícia Militar especializada (Batalhão de Proteção Ambiental) e ao Corpo de Bombeiros Militar, este em casos de queimadas ilegais, incêndios florestais e transporte de produtos perigosos ou nocivos à saúde. Qualquer pessoa pode representar às autoridades (art. 97).",
+   "porques": [
+    "O rol é mais amplo: inclui a Polícia Militar ambiental e o Corpo de Bombeiros.",
+    "O cidadão pode representar contra infrações (art. 97), mas não lavra auto de infração.",
+    "Tribunal de Contas e Defensoria não lavram autos de infração ambiental.",
+    "O Ministério Público atua por ação civil; não lavra o auto de infração administrativo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "auto de infração",
+    "art. 96"
+   ]
+  },
+  {
+   "enunciado": "Segundo os arts. 97 e 98 da LC 38/1995, a infração ambiental:",
+   "certa": "pode ser objeto de representação por qualquer pessoa e é apurada com ampla defesa",
+   "erradas": [
+    "só pode ser denunciada por servidores do órgão ambiental, sendo apurada sem direito de defesa",
+    "é apurada em sigilo absoluto, sem qualquer participação do suposto infrator no processo",
+    "exige prévia condenação judicial para a instauração do processo administrativo próprio",
+    "dispensa a apuração imediata, quando a autoridade tiver apenas conhecimento informal do fato"
+   ],
+   "explicacao": "Qualquer pessoa pode representar às autoridades do art. 96, e a autoridade que tiver conhecimento da infração deve promover sua apuração imediata, sob pena de corresponsabilidade (art. 97). A apuração ocorre em processo administrativo próprio, com ampla defesa e contraditório (art. 98).",
+   "porques": [
+    "Qualquer pessoa pode representar, e a defesa é assegurada.",
+    "O processo assegura ampla defesa e contraditório ao suposto infrator.",
+    "O processo administrativo independe de condenação judicial.",
+    "A autoridade tem o dever de apurar imediatamente, sob pena de corresponsabilidade."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "processo administrativo",
+    "arts. 97 e 98"
+   ]
+  },
+  {
+   "enunciado": "De acordo com o art. 95 da LC 38/1995, considera-se infração administrativa ambiental:",
+   "certa": "toda ação ou omissão que viole as regras de uso, proteção e recuperação ambiental",
+   "erradas": [
+    "somente a ação dolosa que cause dano irreversível aos recursos ambientais do Estado",
+    "apenas o descumprimento de ordem judicial proferida em ação civil pública ambiental",
+    "somente a conduta que resulte em condenação criminal definitiva do infrator ambiental",
+    "exclusivamente a omissão do empreendedor na renovação de sua licença de operação"
+   ],
+   "explicacao": "Infração administrativa é toda ação ou omissão que viole as regras de uso, proteção e recuperação do meio ambiente, ou descumpra a lei complementar e demais normas, inclusive a legislação federal. Respondem, conjunta ou separadamente, quem concorre para a infração ou deixa de adotar medidas preventivas.",
+   "porques": [
+    "O conceito abrange ação ou omissão, e não exige dolo nem dano irreversível.",
+    "O conceito não depende de descumprimento de ordem judicial.",
+    "A infração administrativa independe de condenação criminal.",
+    "A omissão na renovação é apenas uma das possíveis infrações."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "infração administrativa",
+    "art. 95"
+   ]
+  }
+ ]
+}

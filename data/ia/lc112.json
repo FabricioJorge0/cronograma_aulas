@@ -1,0 +1,278 @@
+{
+ "disciplina": "Legislação",
+ "assunto": "LC 112/02",
+ "prefixo": "lc112",
+ "tags": [
+  "ética funcional",
+  "servidor",
+  "código de ética"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Segundo a LC 112/2002 (Código de Ética Funcional do Servidor Público Civil de MT), em cada órgão ou entidade deve ser criada uma Comissão de Ética, por portaria do Secretário de Estado ou do dirigente máximo da entidade. Essa comissão é integrada por:",
+   "certa": "três servidores públicos efetivos e respectivos suplentes",
+   "erradas": [
+    "cinco servidores, sendo dois indicados pelo sindicato da categoria",
+    "três servidores ocupantes de cargo em comissão e seus suplentes",
+    "sete membros, eleitos pelos servidores do órgão a cada dois anos",
+    "dois servidores efetivos e um representante da sociedade civil"
+   ],
+   "explicacao": "O art. 6º manda criar a Comissão de Ética por portaria, integrada por 03 servidores públicos efetivos e respectivos suplentes. A portaria deve ser publicada no Diário Oficial, com os nomes dos titulares e suplentes.",
+   "porques": [
+    "A lei fixa três membros, e não cinco, e não prevê indicação sindical.",
+    "Os membros devem ser servidores efetivos, e não comissionados.",
+    "A lei não prevê sete membros nem eleição pelos servidores.",
+    "São três servidores efetivos; a lei não prevê representante da sociedade civil."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "comissão de ética",
+    "art. 6"
+   ]
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Funcional de MT, a violação das normas do Código acarreta, para o servidor que ainda está no exercício do cargo, a cominação de:",
+   "certa": "advertência",
+   "erradas": [
+    "censura ética",
+    "suspensão de até noventa dias",
+    "demissão a bem do serviço público",
+    "multa de cinquenta por cento da remuneração"
+   ],
+   "explicacao": "O art. 9º prevê duas cominações: advertência, para quem está no exercício de cargo efetivo, em comissão, emprego ou função de confiança; e censura ética, para quem já deixou o cargo, emprego ou função.",
+   "porques": [
+    "A censura ética é aplicável a quem já deixou o cargo, emprego ou função.",
+    "Suspensão é penalidade do Estatuto (LC 04/90), e não cominação do Código de Ética.",
+    "Demissão é penalidade do Estatuto, aplicada em processo administrativo disciplinar.",
+    "O Código de Ética não prevê multa."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "advertência",
+    "censura ética",
+    "art. 9"
+   ]
+  },
+  {
+   "enunciado": "Pelo art. 9º da LC 112/2002, a cominação aplicada pela Comissão de Ética fica transcrita na ficha funcional do faltoso por um período de:",
+   "certa": "cinco anos",
+   "erradas": [
+    "um ano",
+    "dois anos",
+    "três anos",
+    "dez anos"
+   ],
+   "explicacao": "O parágrafo único do art. 9º determina que a cominação aplicada seja transcrita na ficha funcional por 05 (cinco) anos, para todos os efeitos legais.",
+   "porques": [
+    "O prazo previsto é de cinco anos.",
+    "O prazo previsto é de cinco anos.",
+    "O prazo previsto é de cinco anos.",
+    "O prazo previsto é de cinco anos, e não de dez."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ficha funcional",
+    "prazo"
+   ]
+  },
+  {
+   "enunciado": "No processo de apuração conduzido pela Comissão de Ética (art. 8º da LC 112/2002), o servidor é oficiado para se manifestar no prazo de:",
+   "certa": "cinco dias",
+   "erradas": [
+    "dois dias",
+    "dez dias",
+    "quinze dias",
+    "trinta dias"
+   ],
+   "explicacao": "O § 1º do art. 8º fixa 05 dias para a manifestação inicial do servidor. Após as diligências, a Comissão o oficia para nova manifestação, em 03 dias (§ 4º).",
+   "porques": [
+    "O prazo inicial é de cinco dias.",
+    "O prazo inicial é de cinco dias, e não de dez.",
+    "O prazo inicial é de cinco dias, e não de quinze.",
+    "O prazo inicial é de cinco dias, e não de trinta."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "processo de apuração",
+    "prazo"
+   ]
+  },
+  {
+   "enunciado": "Segundo o art. 8º da LC 112/2002, o processo de apuração de desrespeito ao Código de Ética será instaurado pela Comissão de Ética:",
+   "certa": "de ofício ou por denúncia fundamentada de autoridade, servidor, cidadão identificado ou associação",
+   "erradas": [
+    "somente por denúncia anônima, dirigida diretamente ao Governador do Estado de Mato Grosso",
+    "apenas mediante determinação expressa do Tribunal de Contas do Estado de Mato Grosso",
+    "exclusivamente por requerimento formal do superior hierárquico do servidor investigado",
+    "somente depois de condenação anterior em processo administrativo disciplinar regular"
+   ],
+   "explicacao": "A Comissão pode agir de ofício ou em razão de denúncia fundamentada formulada por autoridade, servidor público, qualquer cidadão que se identifique ou entidades associativas regularmente constituídas.",
+   "porques": [
+    "A denúncia deve ser fundamentada e feita por quem se identifica; a lei não trata de denúncia anônima.",
+    "A lei não exige determinação do Tribunal de Contas.",
+    "Qualquer das pessoas indicadas pode denunciar, e a Comissão também age de ofício.",
+    "O processo ético independe de condenação prévia em processo disciplinar."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "instauração",
+    "denúncia"
+   ]
+  },
+  {
+   "enunciado": "A LC 112/2002 estabelece que a Comissão de Ética, ao julgar uma falta ética, NÃO pode se eximir de fundamentar a decisão alegando falta de previsão no Código. Nesse caso, deve recorrer:",
+   "certa": "à analogia, aos costumes e aos princípios éticos e morais de outras profissões",
+   "erradas": [
+    "ao arquivamento do processo, por ausência de norma expressa no Código",
+    "à consulta obrigatória ao Ministério Público Estadual antes de decidir",
+    "à aplicação automática da penalidade de demissão ao servidor investigado",
+    "à decisão discricionária, dispensada a fundamentação do julgamento da falta ética"
+   ],
+   "explicacao": "O art. 12 impede a Comissão de se eximir de fundamentar o julgamento por falta de previsão no Código, cabendo-lhe recorrer à analogia, aos costumes e aos princípios éticos e morais conhecidos em outras profissões.",
+   "porques": [
+    "A lei veda justamente essa saída: a falta de previsão não autoriza o arquivamento.",
+    "A lei não prevê consulta obrigatória ao Ministério Público.",
+    "A demissão é penalidade do Estatuto e não é aplicada pela Comissão de Ética.",
+    "A lei exige fundamentação, e não decisão discricionária."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "analogia",
+    "art. 12"
+   ]
+  },
+  {
+   "enunciado": "Conforme a LC 112/2002, quem toma posse ou é investido em função pública nos órgãos e entidades do Estado deve prestar, perante a Comissão de Ética:",
+   "certa": "compromisso solene de acatamento e observância das regras do Código de Ética",
+   "erradas": [
+    "declaração de bens, a ser arquivada no cartório de registro de imóveis da comarca",
+    "juramento de lealdade pessoal ao Governador do Estado em exercício",
+    "termo de adesão à associação profissional da respectiva categoria",
+    "relatório anual de produtividade, validado pela chefia imediata do servidor"
+   ],
+   "explicacao": "O art. 13 exige compromisso solene de acatamento e observância das regras do Código e dos princípios éticos e morais estabelecidos pela tradição e pelos bons costumes, prestado perante a Comissão de Ética.",
+   "porques": [
+    "A declaração de bens não é o compromisso previsto no art. 13 da LC 112/2002.",
+    "O compromisso é com o Código de Ética, e não com a pessoa do Governador.",
+    "A lei não exige filiação a associação profissional.",
+    "Relatório de produtividade não é exigido no ato da posse."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "compromisso solene",
+    "posse",
+    "art. 13"
+   ]
+  },
+  {
+   "enunciado": "Para fins de apuração do comprometimento ético, a LC 112/2002 considera servidor público quem presta serviços de natureza permanente, temporária ou excepcional:",
+   "certa": "ainda que sem retribuição financeira, se ligado direta ou indiretamente ao Poder estatal",
+   "erradas": [
+    "apenas mediante retribuição financeira e vínculo estatutário efetivo com a administração",
+    "somente se ocupante de cargo efetivo, aprovado em concurso público de provas e títulos",
+    "exclusivamente se vinculado à administração direta do Poder Executivo do Estado de MT",
+    "apenas se estável, após cumprido integralmente o estágio probatório no cargo ocupado"
+   ],
+   "explicacao": "O art. 3º adota conceito amplo: abrange quem preste serviços por força de lei, contrato ou qualquer ato jurídico, ainda que sem retribuição financeira, ligado direta ou indiretamente a autarquias, fundações, paraestatais, empresas públicas, sociedades de economia mista ou qualquer setor onde prevaleça o interesse do Estado.",
+   "porques": [
+    "A lei dispensa a retribuição financeira e não exige vínculo estatutário efetivo.",
+    "O conceito não se restringe a ocupantes de cargo efetivo.",
+    "O conceito alcança também autarquias, fundações, empresas públicas e sociedades de economia mista.",
+    "A estabilidade não é requisito para ser considerado servidor para esse fim."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "conceito de servidor",
+    "art. 3"
+   ]
+  },
+  {
+   "enunciado": "Está entre as vedações ao servidor público previstas no art. 5º da LC 112/2002:",
+   "certa": "usar informações privilegiadas obtidas no serviço em benefício próprio ou de terceiros",
+   "erradas": [
+    "comunicar imediatamente aos superiores todo ato ou fato contrário ao interesse público",
+    "facilitar a fiscalização de todos os atos ou serviços por quem de direito, a qualquer tempo",
+    "apresentar-se ao trabalho com vestimentas adequadas ao exercício da função pública",
+    "manter-se atualizado com as normas de serviço e a legislação pertinente ao órgão"
+   ],
+   "explicacao": "O art. 5º, XII, veda o uso de informações privilegiadas obtidas no serviço em benefício próprio, de parentes, de amigos ou de terceiros. As demais alternativas descrevem deveres do art. 4º.",
+   "porques": [
+    "É dever do servidor, previsto no art. 4º, XII.",
+    "É dever do servidor, previsto no art. 4º, XVIII.",
+    "É dever do servidor, previsto no art. 4º, XV.",
+    "É dever do servidor, previsto no art. 4º, XVI."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "vedações",
+    "art. 5"
+   ]
+  },
+  {
+   "enunciado": "Quando a conduta do servidor ou sua reincidência ensejar a imposição de penalidade, a Comissão de Ética deve encaminhar sua decisão:",
+   "certa": "à autoridade competente para instaurar o processo administrativo disciplinar",
+   "erradas": [
+    "diretamente ao Governador do Estado, para que este aplique a penalidade de demissão",
+    "ao Poder Judiciário, para a propositura de ação por ato de improbidade administrativa",
+    "ao órgão de pessoal, para o arquivamento imediato e definitivo da decisão tomada",
+    "ao sindicato da categoria, para que tome as providências que considerar cabíveis"
+   ],
+   "explicacao": "O art. 10 determina o encaminhamento à autoridade competente para instaurar o processo administrativo disciplinar, nos termos do Estatuto, e, se for o caso, à entidade profissional em que o servidor esteja inscrito. O retardamento implica comprometimento ético da própria Comissão.",
+   "porques": [
+    "A Comissão não aplica demissão nem a encaminha diretamente ao Governador.",
+    "A lei não prevê o envio ao Poder Judiciário.",
+    "A decisão não é arquivada: segue para a instauração do processo disciplinar.",
+    "O sindicato não é destinatário previsto na lei."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "processo disciplinar",
+    "art. 10"
+   ]
+  },
+  {
+   "enunciado": "Segundo o art. 11 da LC 112/2002, as decisões da Comissão de Ética são resumidas em ementa e divulgadas no próprio órgão ou entidade:",
+   "certa": "com a omissão dos nomes dos interessados, sendo remetidas às demais Comissões de Ética",
+   "erradas": [
+    "com a divulgação do nome do servidor, como medida educativa para os demais servidores",
+    "somente à chefia imediata do servidor, em caráter reservado e sem divulgação posterior",
+    "apenas no Diário Oficial do Estado, por extrato completo e com identificação das partes",
+    "somente após o trânsito em julgado da decisão proferida no processo disciplinar"
+   ],
+   "explicacao": "As decisões são resumidas em ementa e divulgadas sem os nomes dos interessados, para formar a consciência ética, e remetidas às demais Comissões de Ética. Para servidor do Poder Executivo, o expediente também vai por translado à Secretaria de Estado de Administração.",
+   "porques": [
+    "Os nomes dos interessados são omitidos.",
+    "A divulgação é no órgão e para as demais Comissões, e não apenas à chefia.",
+    "A lei fala em divulgação no próprio órgão e remessa às demais Comissões, e não só no Diário Oficial.",
+    "A divulgação não depende do desfecho do processo disciplinar."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "ementa",
+    "art. 11"
+   ]
+  },
+  {
+   "enunciado": "A LC 112/2002 prevê que a ausência injustificada do servidor de seu local de trabalho é considerada:",
+   "certa": "fator de desmoralização do serviço público estadual",
+   "erradas": [
+    "falta de menor potencial ofensivo, sem repercussão ética",
+    "causa de aplicação imediata da censura ética",
+    "motivo de perda automática da função de confiança",
+    "irregularidade apenas relevante para o desconto em folha"
+   ],
+   "explicacao": "O art. 2º, XIV, afirma que toda ausência injustificada do servidor de seu local de trabalho é fator de desmoralização do serviço público estadual e quase sempre conduz à desordem nas relações humanas.",
+   "porques": [
+    "O Código atribui relevância ética à ausência injustificada.",
+    "A censura ética só se aplica a quem já deixou o cargo, e não é aplicada de forma automática.",
+    "A lei não prevê perda automática da função de confiança.",
+    "O Código trata o tema como questão de conduta ética, e não apenas de desconto em folha."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "assiduidade",
+    "art. 2"
+   ]
+  }
+ ]
+}

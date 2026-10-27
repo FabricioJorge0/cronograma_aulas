@@ -1,6 +1,6 @@
 {
- "versao": "b761778959",
- "geradoEm": "2026-10-27T14:21:23.560Z",
+ "versao": "c40a1daa74",
+ "geradoEm": "2026-10-27T14:34:58.064Z",
  "itens": {
   "1027-b1-1": {
    "rotulo": "Segurança da Informação: Conceitos 1",
@@ -79,8 +79,8 @@
     "ética funcional",
     "servidor"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 12
   },
   "1028-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -695,8 +695,8 @@
     "estatuto",
     "servidor"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 17
   },
   "1113-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -1046,8 +1046,8 @@
     "estatuto",
     "servidor"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 17
   },
   "1124-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -1140,8 +1140,8 @@
     "meio ambiente",
     "licenciamento"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 13
   },
   "1126-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -1232,8 +1232,8 @@
     "meio ambiente",
     "licenciamento"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 13
   },
   "1130-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -1511,8 +1511,8 @@
    "tags": [
     "ética funcional"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 12
   },
   "1207-b3-1": {
    "rotulo": "Lei seca: LC 04/90 e LC 38/95",
@@ -1521,8 +1521,8 @@
    "tags": [
     "estatuto"
    ],
-   "nivel": "nenhum",
-   "qtd": 0
+   "nivel": "exato",
+   "qtd": 17
   },
   "1208-b1-1": {
    "rotulo": "Revisão de Segurança (resumos)",
