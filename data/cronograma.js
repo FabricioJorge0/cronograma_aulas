@@ -172,12 +172,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1029-b3-1",
-         "titulo": "Português: Morfologia III",
-         "categoria": "Básicos",
-         "subarea": "Português",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/mxHPeu1bvqY%3D"
+         "id": "1029-b3-1-v2",
+         "titulo": "História de MT 10 (Economia pós-guerra)",
+         "categoria": "Gerais",
+         "subarea": "História de MT",
+         "duracaoMin": 30,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/XxiHDndNjIM%3D"
         }
        ]
       },
@@ -235,7 +235,7 @@ window.CRONOGRAMA = {
        "itens": [
         {
          "id": "1030-b3-1",
-         "titulo": "História de MT 1 (Economia pós-guerra)",
+         "titulo": "História de MT 11 (Economia pós-guerra II)",
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 35,
@@ -268,13 +268,13 @@ window.CRONOGRAMA = {
        "minutos": 40,
        "itens": [
         {
-         "id": "1031-b1-1",
-         "titulo": "Redação aula 1",
+         "id": "1031-b1-1-v2",
+         "titulo": "Redação aula 5 (Parágrafos de Desenvolvimento)",
          "categoria": "Redação",
          "subarea": "",
-         "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/RW7lyGLxDRU%3D",
-         "obs": "Bloco de ~40 min: use o restante para rever as anotações."
+         "duracaoMin": 32,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/ECGn5B9%2BRg8%3D",
+         "obs": "Substitui a aula 1, que você já assistiu."
         }
        ]
       },
@@ -298,7 +298,7 @@ window.CRONOGRAMA = {
        "itens": [
         {
          "id": "1031-b3-1",
-         "titulo": "10 questões de Gerais",
+         "titulo": "10 questões de Gerais e Português",
          "categoria": "Questões e Revisão",
          "subarea": "",
          "duracaoMin": 40,
@@ -348,7 +348,8 @@ window.CRONOGRAMA = {
          "categoria": "Resumo",
          "subarea": "Segurança",
          "duracaoMin": 40,
-         "url": ""
+         "url": "",
+         "obs": "Fonte no Gran (curso CRECI DF): Segurança da Informação > Criptografia (conceitos, simétrica, assimétrica), Função de Hash, Assinatura Digital e Certificado Digital."
         }
        ]
       },
@@ -395,8 +396,16 @@ window.CRONOGRAMA = {
          "titulo": "Pentest 1",
          "categoria": "TI",
          "subarea": "Segurança",
-         "duracaoMin": 50,
+         "duracaoMin": 17,
          "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/y7DYorH2eBE%3D"
+        },
+        {
+         "id": "1103-b1-2",
+         "titulo": "Segurança da Informação: Análise de Vulnerabilidades",
+         "categoria": "TI",
+         "subarea": "Segurança",
+         "duracaoMin": 35,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8v5InKKJfOQ%3D"
         }
        ]
       },
@@ -481,12 +490,20 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1104-b3-1",
-         "titulo": "Português: Morfologia IV",
-         "categoria": "Básicos",
-         "subarea": "Português",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/DnbdRyRh%2FMk%3D"
+         "id": "1104-b3-1-v2",
+         "titulo": "História de MT 12 (Cultura Guarani)",
+         "categoria": "Gerais",
+         "subarea": "História de MT",
+         "duracaoMin": 14,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/x60QlMzGHe4%3D"
+        },
+        {
+         "id": "1104-b3-2",
+         "titulo": "História de MT 14 (Economia na Primeira República)",
+         "categoria": "Gerais",
+         "subarea": "História de MT",
+         "duracaoMin": 21,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/ZJN6wMODxSM%3D"
         }
        ]
       },
@@ -519,8 +536,16 @@ window.CRONOGRAMA = {
          "titulo": "IA 7 (Tipos de Aprendizado)",
          "categoria": "TI",
          "subarea": "IA e Dados",
-         "duracaoMin": 50,
+         "duracaoMin": 20,
          "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/skbxieEmAvk%3D"
+        },
+        {
+         "id": "1105-b1-2",
+         "titulo": "Segurança da Informação: Análise de Vulnerabilidades II",
+         "categoria": "TI",
+         "subarea": "Segurança",
+         "duracaoMin": 35,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/v27aOatUwZ0%3D"
         }
        ]
       },
@@ -543,12 +568,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1105-b3-1",
-         "titulo": "Ética 1 (epistemologia, pós-verdade e IA)",
-         "categoria": "Resumo",
+         "id": "1105-b3-1-v2",
+         "titulo": "Ética e Filosofia: Epistemologias (Racionalismo)",
+         "categoria": "Gerais",
          "subarea": "Ética e Filosofia",
-         "duracaoMin": 35,
-         "url": ""
+         "duracaoMin": 31,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/GMIG95dc3DM%3D"
         }
        ]
       },
@@ -684,7 +709,7 @@ window.CRONOGRAMA = {
        "itens": [
         {
          "id": "1107-b3-1",
-         "titulo": "15 questões de Gerais",
+         "titulo": "15 questões de Gerais e Português",
          "categoria": "Questões e Revisão",
          "subarea": "",
          "duracaoMin": 40,
@@ -734,7 +759,8 @@ window.CRONOGRAMA = {
          "categoria": "Resumo",
          "subarea": "Segurança",
          "duracaoMin": 40,
-         "url": ""
+         "url": "",
+         "obs": "Fonte no Gran (curso CRECI DF): Segurança da Informação > Sistemas de Defesa (Firewall, IDS/IPS) e Arquitetura Zero Trust. WAF e GDPR não têm aula."
         }
        ]
       },
@@ -743,12 +769,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1109-b3-1",
-         "titulo": "Português: Morfologia Exercícios 12",
-         "categoria": "Básicos",
-         "subarea": "Português",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/gLaB2q%2FPNDM%3D"
+         "id": "1109-b3-1-v2",
+         "titulo": "História de MT 13 (Coronelismo)",
+         "categoria": "Gerais",
+         "subarea": "História de MT",
+         "duracaoMin": 38,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/PsSVCb4U75A%3D/v/B9Dm%2FP10wKk%3D"
         }
        ]
       },
@@ -930,7 +956,7 @@ window.CRONOGRAMA = {
        "itens": [
         {
          "id": "1112-b3-1",
-         "titulo": "História de MT 5 (Era Vargas)",
+         "titulo": "História de MT 15 (Era Vargas)",
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 35,
@@ -1038,7 +1064,8 @@ window.CRONOGRAMA = {
          "categoria": "Redação",
          "subarea": "",
          "duracaoMin": 20,
-         "url": ""
+         "url": "",
+         "obs": "Tema de TI (a discursiva cobra conhecimentos específicos): LGPD e proteção de dados pessoais na administração pública."
         }
        ]
       },
@@ -1062,7 +1089,7 @@ window.CRONOGRAMA = {
        "itens": [
         {
          "id": "1114-b3-1",
-         "titulo": "15 questões de Gerais",
+         "titulo": "15 questões de Gerais e Português",
          "categoria": "Questões e Revisão",
          "subarea": "",
          "duracaoMin": 40,
@@ -1183,12 +1210,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1117-b3-1",
-         "titulo": "Atualidades 3",
-         "categoria": "Gerais",
-         "subarea": "Atualidades",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/egIAfrfxinw%3D"
+         "id": "1117-b3-1-v2",
+         "titulo": "Português: Compreensão e Interpretação",
+         "categoria": "Básicos",
+         "subarea": "Português",
+         "duracaoMin": 30,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/T54UQAbA%2BDk%3D"
         }
        ]
       },
@@ -1316,7 +1343,7 @@ window.CRONOGRAMA = {
        "itens": [
         {
          "id": "1119-b3-1",
-         "titulo": "História de MT 6 (Política Fundiária)",
+         "titulo": "História de MT 16 (Política Fundiária)",
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 35,
@@ -1377,12 +1404,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1120-b3-1",
-         "titulo": "Legislação: LC 04/90 aula 3",
-         "categoria": "Gerais",
-         "subarea": "Legislação",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/UtbRA0hxmew%3D"
+         "id": "1120-b3-1-v2",
+         "titulo": "Português: Coesão Textual",
+         "categoria": "Básicos",
+         "subarea": "Português",
+         "duracaoMin": 30,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/k7DZ9vtdw4U%3D"
         }
        ]
       },
@@ -1416,7 +1443,8 @@ window.CRONOGRAMA = {
          "categoria": "Redação",
          "subarea": "",
          "duracaoMin": 40,
-         "url": ""
+         "url": "",
+         "obs": "Tema de TI: CI/CD e DevOps, benefícios e desafios de adoção."
         }
        ]
       },
@@ -1440,7 +1468,7 @@ window.CRONOGRAMA = {
        "itens": [
         {
          "id": "1121-b3-1",
-         "titulo": "15 questões de Gerais",
+         "titulo": "15 questões de Gerais e Português",
          "categoria": "Questões e Revisão",
          "subarea": "",
          "duracaoMin": 40,
@@ -1569,12 +1597,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1124-b3-1",
-         "titulo": "Ética 2 (assédio moral e sexual, valores e virtudes)",
-         "categoria": "Resumo",
+         "id": "1124-b3-1-v2",
+         "titulo": "Ética e Filosofia: Assédio moral e sexual",
+         "categoria": "Gerais",
          "subarea": "Ética e Filosofia",
-         "duracaoMin": 35,
-         "url": ""
+         "duracaoMin": 32,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/HmvhbH5WC8g%3D"
         }
        ]
       },
@@ -1607,8 +1635,16 @@ window.CRONOGRAMA = {
          "titulo": "ITIL 4 Introdução",
          "categoria": "TI",
          "subarea": "Emergentes e Gestão",
-         "duracaoMin": 50,
+         "duracaoMin": 32,
          "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/chQx7r%2FgKkU%3D"
+        },
+        {
+         "id": "1125-b1-2",
+         "titulo": "Blockchain II",
+         "categoria": "TI",
+         "subarea": "Emergentes e Gestão",
+         "duracaoMin": 28,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/VbmNPXAtUrg%3D"
         }
        ]
       },
@@ -1631,12 +1667,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1125-b3-1",
-         "titulo": "Legislação: LC 04/90 aula 4",
-         "categoria": "Gerais",
-         "subarea": "Legislação",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/ykxT%2FbOv%2BDM%3D"
+         "id": "1125-b3-1-v2",
+         "titulo": "Português: Regência",
+         "categoria": "Básicos",
+         "subarea": "Português",
+         "duracaoMin": 27,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/6lxnigQKJi8%3D"
         }
        ]
       },
@@ -1755,12 +1791,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1127-b3-1",
-         "titulo": "Atualidades 4",
-         "categoria": "Gerais",
-         "subarea": "Atualidades",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/AUOAVlSajx0%3D"
+         "id": "1127-b3-1-v2",
+         "titulo": "Português: Crase",
+         "categoria": "Básicos",
+         "subarea": "Português",
+         "duracaoMin": 22,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/90HOAQgOMGY%3D"
         }
        ]
       },
@@ -1794,7 +1830,8 @@ window.CRONOGRAMA = {
          "categoria": "Redação",
          "subarea": "",
          "duracaoMin": 40,
-         "url": ""
+         "url": "",
+         "obs": "Tema de TI: governança de TI (COBIT) e gestão de serviços (ITIL) alinhadas ao negócio."
         }
        ]
       },
@@ -1818,7 +1855,7 @@ window.CRONOGRAMA = {
        "itens": [
         {
          "id": "1128-b3-1",
-         "titulo": "20 questões de Gerais",
+         "titulo": "20 questões de Gerais e Português",
          "categoria": "Questões e Revisão",
          "subarea": "",
          "duracaoMin": 40,
@@ -1956,7 +1993,7 @@ window.CRONOGRAMA = {
        "itens": [
         {
          "id": "1201-b3-1",
-         "titulo": "História de MT 7 (Divisão do Estado)",
+         "titulo": "História de MT 17 (Divisão do Estado)",
          "categoria": "Gerais",
          "subarea": "História de MT",
          "duracaoMin": 35,
@@ -1989,12 +2026,12 @@ window.CRONOGRAMA = {
        "minutos": 50,
        "itens": [
         {
-         "id": "1202-b1-1",
-         "titulo": "Microsserviços vs monolito",
-         "categoria": "Resumo",
+         "id": "1202-b1-1-v2",
+         "titulo": "Arquitetura de Microsserviços (Microsserviços vs monolito)",
+         "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
-         "duracaoMin": 25,
-         "url": ""
+         "duracaoMin": 24,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/wNJ2brufhxs%3D"
         },
         {
          "id": "1202-b1-2",
@@ -2025,12 +2062,12 @@ window.CRONOGRAMA = {
        "minutos": 35,
        "itens": [
         {
-         "id": "1202-b3-1",
-         "titulo": "Atualidades 5",
-         "categoria": "Gerais",
-         "subarea": "Atualidades",
+         "id": "1202-b3-1-v2",
+         "titulo": "Português: Colocação Pronominal",
+         "categoria": "Básicos",
+         "subarea": "Português",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/xN8545ylCfQ%3D"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/LXLz%2F6NQrdI%3D"
         }
        ]
       },
@@ -2064,7 +2101,8 @@ window.CRONOGRAMA = {
          "categoria": "Resumo",
          "subarea": "Segurança",
          "duracaoMin": 25,
-         "url": ""
+         "url": "",
+         "obs": "Fonte no Gran (curso CRECI DF): Segurança da Informação > ISO/IEC 22301 (Continuidade de Negócios)."
         },
         {
          "id": "1203-b1-2",
@@ -2086,7 +2124,8 @@ window.CRONOGRAMA = {
          "categoria": "Resumo",
          "subarea": "Sistemas Operacionais",
          "duracaoMin": 20,
-         "url": ""
+         "url": "",
+         "obs": "Fonte no Gran (curso SEMA MT TI): Fundamentos Essenciais e Lógica > Windows Server: Active Directory, Exchange, DNS, DHCP (aulas 1 a 7)."
         },
         {
          "id": "1203-b2-2",
@@ -2235,7 +2274,8 @@ window.CRONOGRAMA = {
          "categoria": "Redação",
          "subarea": "",
          "duracaoMin": 40,
-         "url": ""
+         "url": "",
+         "obs": "Tema de TI: arquitetura de microsserviços x arquitetura monolítica."
         }
        ]
       },
@@ -2501,7 +2541,8 @@ window.CRONOGRAMA = {
          "categoria": "Redação",
          "subarea": "",
          "duracaoMin": 30,
-         "url": ""
+         "url": "",
+         "obs": "Tema de TI: IA e dados na gestão pública."
         }
        ]
       }
@@ -2524,31 +2565,9 @@ window.CRONOGRAMA = {
          "url": ""
         }
        ]
-      },
-      {
-       "nome": "Lembretes",
-       "minutos": 0,
-       "itens": [
-        {
-         "id": "1212-b2-1",
-         "titulo": "Separar documentos e conferir o local da prova",
-         "categoria": "Questões e Revisão",
-         "subarea": "",
-         "duracaoMin": 0,
-         "url": ""
-        },
-        {
-         "id": "1212-b2-2",
-         "titulo": "Dormir cedo",
-         "categoria": "Questões e Revisão",
-         "subarea": "",
-         "duracaoMin": 0,
-         "url": ""
-        }
-       ]
       }
      ],
-     "obs": "Só 45 min de caderno de erros. Separe documentos e o local da prova, e durma cedo."
+     "obs": "Só 45 min de caderno de erros. Separe: documento oficial original com foto, Cartão de Confirmação impresso (disponível desde 08/12) e caneta esferográfica preta de material transparente. Confirme o local da prova, durma cedo e chegue 1 h antes no dia 13."
     }
    ]
   },
