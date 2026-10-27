@@ -1,0 +1,277 @@
+{
+ "disciplina": "Geografia de MT",
+ "assunto": "Geografia de MT",
+ "prefixo": "gmt",
+ "tags": [
+  "geografia de mato grosso"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Os biomas presentes no território de Mato Grosso são:",
+   "certa": "Amazônia, Cerrado e Pantanal",
+   "erradas": [
+    "Caatinga, Cerrado e Pantanal",
+    "Mata Atlântica, Cerrado e Pampa",
+    "Amazônia, Caatinga e Mata Atlântica",
+    "Pantanal, Pampa e Caatinga"
+   ],
+   "explicacao": "Mato Grosso reúne três biomas: Amazônia, no norte; Cerrado, na faixa central; e Pantanal, no sudoeste.",
+   "porques": [
+    "A Caatinga é típica do semiárido nordestino.",
+    "A Mata Atlântica e o Pampa não ocorrem em Mato Grosso.",
+    "A Caatinga e a Mata Atlântica não ocorrem em MT.",
+    "O Pampa e a Caatinga não ocorrem em MT."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "vegetação",
+    "biomas"
+   ]
+  },
+  {
+   "enunciado": "Mato Grosso possui nascentes de rios de três grandes bacias hidrográficas brasileiras. São elas:",
+   "certa": "Amazônica, Tocantins-Araguaia e do Paraguai (Platina)",
+   "erradas": [
+    "Amazônica, São Francisco e Parnaíba, no Nordeste",
+    "Tocantins-Araguaia, Uruguai e Atlântico Sul, no Sul",
+    "Platina, São Francisco e Atlântico Leste, no litoral",
+    "Amazônica, Atlântico Nordeste e Uruguai, no Sul"
+   ],
+   "explicacao": "O estado abriga as bacias Amazônica (rios Xingu, Teles Pires, Juruena), Tocantins-Araguaia (Araguaia) e Platina (rio Paraguai e afluentes).",
+   "porques": [
+    "As bacias do São Francisco e do Parnaíba não incluem MT.",
+    "As bacias do Uruguai e do Atlântico Sul ficam no Sul.",
+    "O São Francisco e o Atlântico Leste não passam por MT.",
+    "O Atlântico Nordeste e o Uruguai não incluem MT."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "hidrografia",
+    "bacias"
+   ]
+  },
+  {
+   "enunciado": "O Pantanal mato-grossense é uma planície que se caracteriza por:",
+   "certa": "inundação sazonal pelo rio Paraguai e seus afluentes, com rica biodiversidade",
+   "erradas": [
+    "relevo montanhoso, com picos acima de 3.000 metros e rios encachoeirados de planalto",
+    "clima árido, com chuvas raras e vegetação de caatinga em toda a extensão",
+    "solos congelados durante o inverno e vegetação de tundra nas áreas mais baixas",
+    "predomínio de floresta densa, sem períodos de cheia e com relevo ondulado"
+   ],
+   "explicacao": "O Pantanal é uma extensa planície que alaga sazonalmente com as cheias do rio Paraguai e dos afluentes, com grande biodiversidade, e é reconhecido pela Unesco como Patrimônio Natural da Humanidade.",
+   "porques": [
+    "O Pantanal é plano, e a maior altitude do estado é de pouco mais de 1.000 metros.",
+    "O clima é tropical, e não árido.",
+    "Não há solos congelados em Mato Grosso.",
+    "O Pantanal tem ciclos de cheia e seca."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "relevo",
+    "pantanal",
+    "hidrografia"
+   ]
+  },
+  {
+   "enunciado": "O clima predominante em Mato Grosso é o tropical, caracterizado por:",
+   "certa": "estação chuvosa no verão e estação seca no inverno",
+   "erradas": [
+    "chuvas bem distribuídas, sem estação seca definida",
+    "inverno rigoroso, com neve nas áreas mais altas",
+    "chuvas escassas o ano inteiro",
+    "verão seco e inverno chuvoso, como no clima mediterrâneo"
+   ],
+   "explicacao": "O clima é tropical, com duas estações bem definidas: chuvosa (aproximadamente de outubro a abril) e seca (no inverno), com temperaturas médias elevadas.",
+   "porques": [
+    "A estação seca é bem definida no inverno.",
+    "A neve não ocorre em Mato Grosso.",
+    "O estado tem chuvas abundantes na estação chuvosa.",
+    "A estação chuvosa é no verão, e não no inverno."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "clima"
+   ]
+  },
+  {
+   "enunciado": "De acordo com o Código Florestal, a área de Reserva Legal exigida nas propriedades rurais situadas em área de floresta na Amazônia Legal é de:",
+   "certa": "80% do imóvel",
+   "erradas": [
+    "50% do imóvel",
+    "35% do imóvel",
+    "20% do imóvel",
+    "10% do imóvel"
+   ],
+   "explicacao": "Na Amazônia Legal, a Reserva Legal é de 80% em áreas de floresta, 35% em áreas de cerrado e 20% em campos gerais.",
+   "porques": [
+    "Esse percentual não corresponde a nenhuma das faixas da lei para a Amazônia Legal.",
+    "O percentual de 35% vale para o cerrado na Amazônia Legal, e não para a floresta.",
+    "O percentual de 20% vale para os campos gerais e fora da Amazônia Legal.",
+    "Esse percentual é inferior ao exigido em floresta."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "gestão ambiental",
+    "reserva legal",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "O chamado \"arco do desmatamento\" da Amazônia Legal, que inclui áreas do norte e do leste de Mato Grosso, relaciona-se principalmente:",
+   "certa": "à expansão da pecuária e da agricultura sobre áreas de floresta e cerrado",
+   "erradas": [
+    "à criação de unidades de conservação de proteção integral em toda a faixa",
+    "ao reflorestamento em larga escala com espécies nativas da região",
+    "à construção de usinas nucleares e polos industriais pesados",
+    "ao abandono da atividade agropecuária e à migração para as cidades"
+   ],
+   "explicacao": "O arco do desmatamento é a faixa da fronteira agrícola na borda sul e leste da Amazônia, onde o avanço da pecuária e dos cultivos, com abertura de estradas, converte a vegetação nativa.",
+   "porques": [
+    "As unidades de proteção integral ajudam a conter o desmatamento.",
+    "O reflorestamento reduz, e não causa, o desmatamento.",
+    "Não há usinas nucleares na região.",
+    "O desmatamento está ligado à expansão agropecuária, e não ao seu abandono."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "gestão ambiental",
+    "desmatamento"
+   ]
+  },
+  {
+   "enunciado": "Na produção agropecuária nacional, Mato Grosso se destaca como líder em:",
+   "certa": "soja, milho, algodão e rebanho bovino",
+   "erradas": [
+    "café, cana-de-açúcar e laranja, apenas",
+    "trigo, uva e maçã, em pequenas propriedades",
+    "arroz irrigado e fumo, com liderança isolada",
+    "borracha e cacau, como principais culturas"
+   ],
+   "explicacao": "O estado lidera a produção nacional de soja e de algodão e de milho (segunda safra) e tem o maior rebanho bovino do país, com a agropecuária de larga escala em grande parte exportada.",
+   "porques": [
+    "O café e a laranja têm liderança em outros estados.",
+    "O trigo, a uva e a maçã são típicos do Sul.",
+    "O arroz irrigado e o fumo são típicos do Sul.",
+    "A borracha e o cacau não são as principais culturas do estado."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "economia",
+    "agropecuária"
+   ]
+  },
+  {
+   "enunciado": "As características do espaço industrial de Mato Grosso são marcadas por:",
+   "certa": "agroindústria, como frigoríficos, beneficiamento de grãos e etanol",
+   "erradas": [
+    "siderurgia pesada baseada em minério de ferro e carvão mineral",
+    "indústria naval de grande porte, voltada à exportação marítima",
+    "montadoras de veículos para exportação a outros continentes",
+    "polos têxteis de grande escala voltados ao mercado externo"
+   ],
+   "explicacao": "A indústria do estado está ligada ao agronegócio: processamento de soja, abate e frigoríficos, usinas de açúcar e etanol, beneficiamento de algodão e de milho.",
+   "porques": [
+    "A siderurgia pesada é típica de outros estados, como Minas Gerais.",
+    "A indústria naval se concentra no litoral.",
+    "As montadoras estão em grandes polos do Sudeste e do Sul.",
+    "Os grandes polos têxteis estão em outros estados."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "indústria",
+    "agroindústria"
+   ]
+  },
+  {
+   "enunciado": "Segundo o Censo 2022 do IBGE, a população de Mato Grosso é de aproximadamente:",
+   "certa": "3,7 milhões de habitantes",
+   "erradas": [
+    "2,1 milhões de habitantes",
+    "5,4 milhões de habitantes",
+    "1,2 milhão de habitantes",
+    "7,8 milhões de habitantes"
+   ],
+   "explicacao": "O Censo 2022 registrou 3.658.649 habitantes em Mato Grosso. É um dos estados menos densamente povoados do país.",
+   "porques": [
+    "A população do estado é maior que 2,1 milhões.",
+    "A população do estado é menor que 5,4 milhões.",
+    "A população do estado é bem maior que 1,2 milhão.",
+    "A população do estado é bem menor que 7,8 milhões."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "população",
+    "censo"
+   ]
+  },
+  {
+   "enunciado": "A partir dos anos 1970, o processo migratório para o norte de Mato Grosso foi marcado pela chegada de:",
+   "certa": "migrantes do Sul e Sudeste, atraídos pela colonização e agricultura",
+   "erradas": [
+    "imigrantes europeus, atraídos pelo ciclo do ouro no século XIX",
+    "refugiados de guerra, acolhidos por programas internacionais de assentamento",
+    "trabalhadores do Nordeste, impedidos de migrar para o Sul e o Sudeste",
+    "colonos japoneses, trazidos para a lavoura de café em fazendas do norte"
+   ],
+   "explicacao": "Programas de colonização oficial e particular atraíram migrantes, sobretudo sulistas, que fundaram cidades como Sinop e impulsionaram a agricultura mecanizada de grãos.",
+   "porques": [
+    "O ciclo do ouro foi no século XVIII.",
+    "Não houve programa de acolhimento a refugiados de guerra.",
+    "Migrantes nordestinos vieram, mas o fluxo dominante foi sulista.",
+    "O café foi para outras regiões e a imigração japonesa ocorreu em São Paulo e Paraná."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "migração",
+    "população",
+    "colonização"
+   ]
+  },
+  {
+   "enunciado": "A maior parte da população mato-grossense vive em áreas urbanas, e as maiores cidades do estado incluem:",
+   "certa": "Cuiabá, Várzea Grande, Rondonópolis e Sinop",
+   "erradas": [
+    "Cáceres, Corumbá, Campo Grande e Dourados",
+    "Cuiabá, Goiânia, Brasília e Palmas",
+    "Sorriso, Campo Grande, Três Lagoas e Ponta Porã",
+    "Corumbá, Aquidauana, Bonito e Dourados"
+   ],
+   "explicacao": "Cuiabá, Várzea Grande, Rondonópolis e Sinop são os municípios mais populosos do estado. Cuiabá e Várzea Grande formam um núcleo conurbado.",
+   "porques": [
+    "Campo Grande, Corumbá e Dourados ficam em Mato Grosso do Sul.",
+    "Goiânia, Brasília e Palmas ficam fora do estado.",
+    "Campo Grande, Três Lagoas e Ponta Porã ficam em MS.",
+    "Todas essas cidades, exceto Sorriso, ficam em Mato Grosso do Sul."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "urbanização",
+    "população",
+    "cidades"
+   ]
+  },
+  {
+   "enunciado": "O Parque Indígena do Xingu, criado em 1961, localiza-se no estado de Mato Grosso e abriga:",
+   "certa": "diversos povos indígenas, em área protegida",
+   "erradas": [
+    "apenas o povo Guarani, em área urbana do sul do estado",
+    "uma reserva de caça destinada aos grandes fazendeiros",
+    "somente as antigas minas de ouro do período colonial",
+    "unidades militares de fronteira com a Bolívia e o Paraguai"
+   ],
+   "explicacao": "O Parque Indígena do Xingu, no norte e leste do estado, é uma das maiores terras indígenas do país, com grande diversidade de povos e cercada pela expansão do agronegócio.",
+   "porques": [
+    "O Xingu abriga vários povos, e o Guarani é do sul do país.",
+    "A caça comercial não é a finalidade da área.",
+    "As minas de Cuiabá estão em outra região, e a finalidade é a proteção.",
+    "O parque não é uma unidade militar."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "terras indígenas",
+    "gestão ambiental"
+   ]
+  }
+ ]
+}

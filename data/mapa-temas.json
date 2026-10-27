@@ -1,6 +1,6 @@
 {
- "versao": "de495bf461",
- "geradoEm": "2026-10-27T14:50:06.291Z",
+ "versao": "2805b56bf1",
+ "geradoEm": "2026-10-27T15:00:38.566Z",
  "itens": {
   "1027-b1-1": {
    "rotulo": "Segurança da Informação: Conceitos 1",
@@ -38,8 +38,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 4
   },
   "1027-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -123,8 +123,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 4
   },
   "1029-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -166,8 +166,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 4
   },
   "1030-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -285,8 +285,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 5
   },
   "1103-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -332,8 +332,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 1
   },
   "1104-b3-2": {
    "rotulo": "História de MT 14 (Economia na Primeira República)",
@@ -346,8 +346,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 3
   },
   "1104-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -523,8 +523,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 2
   },
   "1109-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -571,8 +571,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 3
   },
   "1110-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -663,8 +663,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 4
   },
   "1112-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -889,8 +889,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 4
   },
   "1118-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -932,8 +932,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 2
   },
   "1119-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
@@ -1317,8 +1317,8 @@
     "disciplina": "Humanas (ENEM)",
     "assunto": "Ciências Humanas (ENEM)"
    },
-   "nivel": "proximo",
-   "qtd": 135
+   "nivel": "exato",
+   "qtd": 9
   },
   "1201-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",

@@ -1,0 +1,530 @@
+{
+ "disciplina": "História de MT",
+ "assunto": "História de MT",
+ "prefixo": "hmt",
+ "tags": [
+  "história de mato grosso"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Entre os povos indígenas historicamente associados ao território mato-grossense, antes e durante a chegada dos colonizadores, estão os:",
+   "certa": "Bororo, Paresi e Nambikwara",
+   "erradas": [
+    "Tupinambá, Potiguar e Caeté, do litoral",
+    "Charrua, Minuano e Pampeano, do extremo sul",
+    "Pataxó, Tupiniquim e Aimoré, do sul da Bahia",
+    "Yanomami, Tikuna e Makuxi, do extremo norte"
+   ],
+   "explicacao": "Bororo, Paresi, Nambikwara, Bakairi e Guató são exemplos de povos que habitavam o território de Mato Grosso. Os demais grupos citados ocupavam o litoral, o extremo sul ou o extremo norte do país.",
+   "porques": [
+    "Povos do litoral nordestino e sudeste, e não do interior mato-grossense.",
+    "Povos do sul do continente, fora de Mato Grosso.",
+    "Povos do sul da Bahia, no litoral.",
+    "Povos de Roraima e do Amazonas, no extremo norte."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "povos indígenas",
+    "colonial"
+   ]
+  },
+  {
+   "enunciado": "Os espaços de missão no interior da América portuguesa e espanhola, nos séculos XVI e XVII, tinham como objetivos, além da ocupação do território:",
+   "certa": "catequizar os indígenas aldeados, usados também como mão de obra",
+   "erradas": [
+    "libertar os indígenas do trabalho compulsório e devolver suas terras",
+    "formar exércitos permanentes para a defesa das fronteiras",
+    "estimular a imigração europeia para a lavoura cafeeira",
+    "criar polos industriais com mão de obra assalariada"
+   ],
+   "explicacao": "Nas missões, os religiosos aldeavam e catequizavam os indígenas, que serviam também como mão de obra, em um processo que envolvia disputas entre missionários e colonos pela força de trabalho indígena.",
+   "porques": [
+    "As missões não libertavam os indígenas do trabalho, que era parte do sistema de aldeamento.",
+    "As missões não formavam exércitos permanentes.",
+    "A imigração para o café é do século XIX e do Sudeste.",
+    "Não havia indústria nem trabalho assalariado nas missões."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "missões",
+    "colonial"
+   ]
+  },
+  {
+   "enunciado": "No século XVIII, as bandeiras paulistas que alcançaram a região de Cuiabá tinham como motivações principais:",
+   "certa": "o ouro e a captura de indígenas para escravização",
+   "erradas": [
+    "a fundação de colônias agrícolas de imigrantes alemães",
+    "a defesa do território contra invasores holandeses",
+    "a pesquisa científica da flora e da fauna do Pantanal",
+    "a abertura de ferrovias para o escoamento do café"
+   ],
+   "explicacao": "As bandeiras, expedições de paulistas ao sertão, buscavam ouro e metais preciosos e a captura de indígenas para escravização. Foi nesse contexto que o ouro foi encontrado na região de Cuiabá, no início do século XVIII.",
+   "porques": [
+    "A imigração alemã ocorreu no sul e no século XIX.",
+    "Os holandeses atuaram no Nordeste, no século XVII.",
+    "As bandeiras tinham objetivos econômicos, e não científicos.",
+    "As ferrovias do café são do século XIX."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "bandeiras",
+    "ouro"
+   ]
+  },
+  {
+   "enunciado": "A mineração do ouro em Mato Grosso, no século XVIII, baseou-se principalmente na mão de obra:",
+   "certa": "de africanos escravizados e de indígenas",
+   "erradas": [
+    "de imigrantes italianos assalariados",
+    "de trabalhadores livres contratados em Portugal",
+    "de colonos alemães em pequenas propriedades",
+    "de operários sindicalizados nas minas"
+   ],
+   "explicacao": "A exploração do ouro de aluvião em Cuiabá e na região utilizou a mão de obra de escravizados africanos e de indígenas.",
+   "porques": [
+    "A imigração italiana assalariada é do final do século XIX.",
+    "A mineração não se baseou em trabalhadores livres vindos de Portugal.",
+    "Os colonos alemães não eram a mão de obra da mineração.",
+    "Não havia operários sindicalizados no período colonial."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "mineração",
+    "mão de obra"
+   ]
+  },
+  {
+   "enunciado": "A Vila Real do Senhor Bom Jesus do Cuiabá, que passou da condição de arraial à de vila, foi elevada a vila em:",
+   "certa": "1727",
+   "erradas": [
+    "1748",
+    "1752",
+    "1835",
+    "1864"
+   ],
+   "explicacao": "O arraial surgido com a mineração foi elevado a Vila Real do Senhor Bom Jesus do Cuiabá em 1727. 1748 é a criação da capitania, 1752 a instalação de Vila Bela, 1835 a transferência da capital e 1864 o início da invasão paraguaia.",
+   "porques": [
+    "1748 é o ano da criação da Capitania de Mato Grosso.",
+    "1752 é o ano da instalação de Vila Bela da Santíssima Trindade.",
+    "1835 é o ano em que Cuiabá se tornou capital da província.",
+    "1864 é o ano da invasão paraguaia a Mato Grosso."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "cuiabá",
+    "vila",
+    "colonial"
+   ]
+  },
+  {
+   "enunciado": "A Vila Bela da Santíssima Trindade foi fundada em 1752 como capital da Capitania de Mato Grosso, criada em 1748, às margens do rio:",
+   "certa": "Guaporé",
+   "erradas": [
+    "Paraguai",
+    "Cuiabá",
+    "Araguaia",
+    "Teles Pires"
+   ],
+   "explicacao": "Rolim de Moura, primeiro governador da capitania, instalou Vila Bela às margens do Guaporé, em área de fronteira com os domínios espanhóis, a fim de ocupar e defender o território.",
+   "porques": [
+    "O rio Paraguai banha o Pantanal e Cáceres, e não é o da fundação de Vila Bela.",
+    "O rio Cuiabá banha a capital atual, fundada por causa da mineração.",
+    "O rio Araguaia fica na divisa leste do estado.",
+    "O Teles Pires fica no norte, longe da fronteira oeste."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "vila bela",
+    "capitania",
+    "colonial"
+   ]
+  },
+  {
+   "enunciado": "O Tratado de Madri (1750) foi importante para a ocupação do oeste da América portuguesa, pois:",
+   "certa": "reconheceu a posse portuguesa de áreas já ocupadas, pelo uti possidetis",
+   "erradas": [
+    "estabeleceu a divisão do território brasileiro em estados autônomos e independentes",
+    "extinguiu a escravidão indígena em todas as capitanias da colônia",
+    "criou as capitanias de São Paulo e de Minas Gerais, desmembrando a Bahia",
+    "determinou a transferência da capital colonial de Salvador para Cuiabá"
+   ],
+   "explicacao": "O tratado, ao adotar o uti possidetis (quem ocupa, possui), consolidou o domínio português sobre áreas do interior, como as de Mato Grosso, que excediam a linha do Tratado de Tordesilhas.",
+   "porques": [
+    "Não havia estados autônomos no período colonial.",
+    "O tratado não tratou da escravidão indígena.",
+    "As capitanias de São Paulo e de Minas Gerais já existiam.",
+    "A capital da colônia não foi transferida para Cuiabá."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "tratado de madri",
+    "colonial"
+   ]
+  },
+  {
+   "enunciado": "Com a decadência da mineração, a economia de Mato Grosso, no século XIX, voltou-se principalmente para:",
+   "certa": "a lavoura de subsistência, engenhos e pecuária",
+   "erradas": [
+    "a exportação de café e a indústria têxtil",
+    "a extração de petróleo e de gás natural",
+    "a siderurgia e a indústria automobilística",
+    "o cultivo da soja em larga escala para exportação"
+   ],
+   "explicacao": "Com o esgotamento das lavras, a atividade econômica se reorientou para a agricultura de subsistência, os engenhos de açúcar e a pecuária, com a ocupação gradual de áreas rurais.",
+   "porques": [
+    "O café e a têxtil estavam concentrados no Sudeste.",
+    "A exploração de petróleo é do século XX.",
+    "A siderurgia e a indústria automobilística são do século XX.",
+    "A soja em larga escala só chegou à região no século XX."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "pecuária",
+    "século xix"
+   ]
+  },
+  {
+   "enunciado": "A Rusga, ocorrida em Cuiabá em 1834, foi:",
+   "certa": "um movimento nativista e antilusitano, com mortes de portugueses",
+   "erradas": [
+    "uma revolta de escravizados pela abolição imediata da escravidão no império",
+    "uma guerra de fronteira entre o Brasil e o Paraguai, no rio Paraguai",
+    "um levante dos colonos do sul pela criação de um novo estado brasileiro",
+    "uma greve geral dos trabalhadores da erva-mate contra a Companhia"
+   ],
+   "explicacao": "A Rusga (30 de maio de 1834) foi um movimento com forte sentimento antiportuguês, marcado pelo assassinato de portugueses e por tensões políticas do período regencial, na crise que se seguiu à independência.",
+   "porques": [
+    "A Rusga não foi uma revolta abolicionista.",
+    "A guerra com o Paraguai ocorreu entre 1864 e 1870.",
+    "A criação de novo estado no sul é questão do século XX.",
+    "A erva-mate é do final do século XIX, no sul do estado."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "rusga",
+    "regência",
+    "independência"
+   ]
+  },
+  {
+   "enunciado": "A capital da província de Mato Grosso foi definitivamente transferida de Vila Bela da Santíssima Trindade para:",
+   "certa": "Cuiabá, em 1835",
+   "erradas": [
+    "Cáceres, em 1835",
+    "Corumbá, em 1864",
+    "Diamantino, em 1750",
+    "Campo Grande, em 1899"
+   ],
+   "explicacao": "Pela Lei nº 19, de 28 de agosto de 1835, Cuiabá passou a ser a capital da província, após décadas em que o governo se dividiu entre as duas praças.",
+   "porques": [
+    "Cáceres nunca foi capital da província.",
+    "Corumbá era importante porto fluvial, mas nunca foi a capital.",
+    "Diamantino nunca foi capital, e a data é anterior à criação da própria província.",
+    "Campo Grande tornou-se capital apenas de Mato Grosso do Sul."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "capital",
+    "cuiabá",
+    "império"
+   ]
+  },
+  {
+   "enunciado": "Na Guerra da Tríplice Aliança (Guerra do Paraguai), a invasão paraguaia a Mato Grosso, em dezembro de 1864, teve como primeiro grande alvo o:",
+   "certa": "Forte de Coimbra, às margens do rio Paraguai",
+   "erradas": [
+    "Forte Príncipe da Beira, na Chapada dos Guimarães",
+    "porto de Cuiabá, no rio Cuiabá",
+    "arraial de Vila Bela, no vale do Guaporé",
+    "povoado de Diamantino, no norte do estado"
+   ],
+   "explicacao": "A invasão avançou pelo rio Paraguai: o Forte de Coimbra resistiu por três dias antes de ser tomado, e depois foram atingidos Albuquerque e Corumbá. Mato Grosso estava pouco defendido.",
+   "porques": [
+    "O Forte Príncipe da Beira fica no rio Guaporé, na fronteira oeste, e não na Chapada dos Guimarães.",
+    "Cuiabá não foi o primeiro alvo, e o ataque ocorreu pelo sul, ao longo do rio Paraguai.",
+    "Vila Bela não foi o alvo da invasão de 1864.",
+    "Diamantino não foi atingida no início da invasão."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "guerra do paraguai",
+    "tríplice aliança",
+    "forte de coimbra"
+   ]
+  },
+  {
+   "enunciado": "A obra \"A Retirada da Laguna\", sobre a expedição militar brasileira de 1867 durante a Guerra do Paraguai, foi escrita por:",
+   "certa": "Visconde de Taunay",
+   "erradas": [
+    "Euclides da Cunha",
+    "José de Alencar",
+    "Machado de Assis",
+    "Rui Barbosa"
+   ],
+   "explicacao": "Alfredo d'Escragnolle Taunay, que participou da expedição, relatou a retirada da coluna que atingiu Laguna e foi forçada a recuar pela cavalaria paraguaia.",
+   "porques": [
+    "Euclides da Cunha escreveu Os Sertões, sobre Canudos.",
+    "José de Alencar é autor de romances como O Guarani.",
+    "Machado de Assis é autor de Dom Casmurro, entre outras obras.",
+    "Rui Barbosa foi jurista e político, e não autor desse relato."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "guerra do paraguai",
+    "retirada da laguna"
+   ]
+  },
+  {
+   "enunciado": "Entre os efeitos da Guerra da Tríplice Aliança em Mato Grosso, está:",
+   "certa": "a ocupação paraguaia do sul e o despovoamento de núcleos, como Corumbá",
+   "erradas": [
+    "a anexação definitiva do estado ao território da República do Paraguai",
+    "o fim da escravidão em Mato Grosso, antes do resto do país",
+    "a descoberta das primeiras jazidas de ouro na região de Cuiabá",
+    "a instalação da capital do estado na cidade de Campo Grande"
+   ],
+   "explicacao": "A ocupação paraguaia atingiu o sul e causou prejuízos e despovoamento, e Corumbá foi retomada em junho de 1867. O Paraguai deixou a região em 1868, sem anexar o estado.",
+   "porques": [
+    "A guerra terminou com a derrota paraguaia, sem anexação.",
+    "A abolição ocorreu em 1888, em todo o país.",
+    "O ouro de Cuiabá foi descoberto no início do século XVIII.",
+    "Campo Grande só se tornou capital de Mato Grosso do Sul."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "guerra do paraguai",
+    "efeitos"
+   ]
+  },
+  {
+   "enunciado": "A concessão obtida por Thomaz Laranjeira, em 1882, para explorar a erva-mate nativa, deu origem, no sul de Mato Grosso, a:",
+   "certa": "uma empresa que dominou a atividade por décadas, com mão de obra paraguaia",
+   "erradas": [
+    "um polo de mineração de diamantes, com trabalhadores vindos do Sul do país",
+    "uma colônia agrícola de imigrantes japoneses, voltada ao cultivo de arroz",
+    "um entreposto de borracha para a exportação à Europa pelo rio Paraguai",
+    "uma usina de açúcar e álcool, movida por trabalhadores escravizados"
+   ],
+   "explicacao": "A Companhia Mate Laranjeira, formada a partir da concessão, manteve por cerca de cinco décadas o monopólio da exploração da erva-mate na fronteira com o Paraguai, empregando milhares de trabalhadores, muitos paraguaios.",
+   "porques": [
+    "A atividade era a erva-mate, e não a mineração de diamantes.",
+    "Não houve colônia de imigrantes japoneses nessa concessão.",
+    "A borracha era explorada na Amazônia, e não nessa região.",
+    "A concessão foi para a erva-mate, e não para o açúcar."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "erva-mate",
+    "mate laranjeira"
+   ]
+  },
+  {
+   "enunciado": "A região explorada pela Companhia Mate Laranjeira, no sul de Mato Grosso, coincidia com o território tradicional de qual povo indígena?",
+   "certa": "Guarani e Kaiowá",
+   "erradas": [
+    "Bororo e Xavante",
+    "Paresi e Nambikwara",
+    "Xingu e Kayapó",
+    "Tupinambá e Potiguar"
+   ],
+   "explicacao": "O território da empresa coincidia com o de ocupação tradicional dos Guarani e Kaiowá, que tiveram sua vida afetada pela atividade ervateira e atuaram em tarefas ligadas à erva.",
+   "porques": [
+    "Bororo e Xavante habitavam outras áreas do estado, no centro e leste.",
+    "Paresi e Nambikwara habitam o oeste e o noroeste.",
+    "O Alto Xingu é no norte e leste, bem distante do sul.",
+    "Tupinambá e Potiguar são povos do litoral."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "guarani",
+    "kaiowá",
+    "cultura",
+    "erva-mate"
+   ]
+  },
+  {
+   "enunciado": "Na Primeira República, a política de Mato Grosso foi marcada por oligarquias com centro em Cuiabá. Nesse período, o sul do estado, economicamente em expansão:",
+   "certa": "reivindicava participação política, em tensão com Cuiabá",
+   "erradas": [
+    "controlava todo o governo, enquanto Cuiabá era excluída",
+    "não tinha propriedade rural, pois era uma região urbana",
+    "aderiu à Revolução Federalista, que dominou o país",
+    "extinguiu o coronelismo, com a implantação do voto secreto"
+   ],
+   "explicacao": "Os grupos políticos de Cuiabá controlavam os cargos estaduais, e o sul, com economia em crescimento, reivindicava participação, o que alimentou disputas regionais.",
+   "porques": [
+    "O controle era dos grupos cuiabanos, e não do sul.",
+    "No sul predominavam fazendas, como as de gado.",
+    "A Revolução Federalista foi sulina e não dominou o país.",
+    "O voto secreto só foi instituído em 1932, e o coronelismo persistiu."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "coronelismo",
+    "primeira república",
+    "oligarquias"
+   ]
+  },
+  {
+   "enunciado": "O coronelismo, que marcou a Primeira República, caracterizava-se principalmente:",
+   "certa": "pelo poder de grandes proprietários, que trocavam favores por votos",
+   "erradas": [
+    "pela participação direta dos operários nas decisões do Estado e das cidades",
+    "pelo voto secreto e pela fiscalização rigorosa da Justiça Eleitoral",
+    "pela atuação de partidos nacionais com programas e militância definidos",
+    "pelo fim das oligarquias estaduais, por iniciativa do governo federal"
+   ],
+   "explicacao": "O coronelismo, descrito por Victor Nunes Leal em Coronelismo, enxada e voto, é um compromisso entre o poder privado dos coronéis e o poder público, baseado em clientelismo e no voto de cabresto.",
+   "porques": [
+    "Os operários não decidiam, e o poder era local e oligárquico.",
+    "O voto era aberto e sujeito a fraudes; a Justiça Eleitoral é de 1932.",
+    "Os partidos eram estaduais, os chamados partidos republicanos.",
+    "A república dos governadores fortaleceu as oligarquias."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "coronelismo",
+    "primeira república"
+   ]
+  },
+  {
+   "enunciado": "A chamada Marcha para o Oeste, lançada pelo governo Vargas durante o Estado Novo, tinha como objetivo principal:",
+   "certa": "ocupar e integrar o interior do país, com colonização e expedições",
+   "erradas": [
+    "transferir imediatamente a capital federal para a cidade de Cuiabá",
+    "conter a imigração japonesa nos estados do Sul do país",
+    "estimular a industrialização das capitais do litoral brasileiro",
+    "estabelecer as fronteiras com a Argentina e o Uruguai"
+   ],
+   "explicacao": "A Marcha para o Oeste buscava ocupar e integrar o interior, com colonização, abertura de rotas e expedições, como a Roncador-Xingu, criada em 1943, com a Fundação Brasil Central.",
+   "porques": [
+    "A capital só foi transferida em 1960, para Brasília.",
+    "A Marcha não tratava de imigração japonesa.",
+    "O foco era o interior, e não as capitais litorâneas.",
+    "A Marcha cuidava da ocupação do interior, e não de fronteiras no Sul."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "era vargas",
+    "estado novo",
+    "marcha para o oeste"
+   ]
+  },
+  {
+   "enunciado": "A Expedição Roncador-Xingu, criada em 1943 no contexto da Marcha para o Oeste, teve entre seus integrantes de maior destaque:",
+   "certa": "os irmãos Villas-Bôas, com a Fundação Brasil Central",
+   "erradas": [
+    "o Marechal Rondon, à frente das linhas telegráficas estratégicas",
+    "Pascoal Moreira Cabral, com as bandeiras paulistas",
+    "Rolim de Moura, com a Capitania de Mato Grosso",
+    "Dom Pedro II, com a Guarda Nacional"
+   ],
+   "explicacao": "A expedição, voltada à região entre os rios Araguaia e Xingu, teve a participação decisiva dos irmãos Orlando, Cláudio e Leonardo Villas-Bôas, que se tornaram seus nomes mais conhecidos. A Fundação Brasil Central foi criada para obter os recursos.",
+   "porques": [
+    "Rondon atuou entre o fim do século XIX e o início do XX.",
+    "Pascoal Moreira Cabral foi bandeirante no século XVIII.",
+    "Rolim de Moura foi governador da capitania no século XVIII.",
+    "Dom Pedro II reinou no século XIX, antes do Estado Novo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "era vargas",
+    "marcha para o oeste",
+    "roncador-xingu"
+   ]
+  },
+  {
+   "enunciado": "O estado de Mato Grosso do Sul foi criado pela Lei Complementar nº 31, de 1977, assinada pelo presidente:",
+   "certa": "Ernesto Geisel, durante o regime militar",
+   "erradas": [
+    "Getúlio Vargas, durante o Estado Novo",
+    "Juscelino Kubitschek, durante o desenvolvimentismo",
+    "José Sarney, na redemocratização",
+    "Fernando Henrique Cardoso, no Plano Real"
+   ],
+   "explicacao": "O desmembramento do sul foi decidido em 11 de outubro de 1977 pelo presidente Geisel, durante a ditadura civil-militar. O estado só foi instalado em 1º de janeiro de 1979, com capital em Campo Grande.",
+   "porques": [
+    "Vargas governou de 1937 a 1945 no Estado Novo.",
+    "Juscelino governou de 1956 a 1961.",
+    "Sarney governou de 1985 a 1990, após a criação de MS.",
+    "FHC governou nos anos 1990, depois da criação de MS."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "divisão do estado",
+    "mato grosso do sul",
+    "ditadura"
+   ]
+  },
+  {
+   "enunciado": "A instalação do estado de Mato Grosso do Sul, com Campo Grande como capital, ocorreu em:",
+   "certa": "1º de janeiro de 1979",
+   "erradas": [
+    "11 de outubro de 1977",
+    "31 de março de 1964",
+    "5 de outubro de 1988",
+    "15 de novembro de 1889"
+   ],
+   "explicacao": "A lei que criou o estado é de outubro de 1977, mas a instalação oficial, com posse do primeiro governador, ocorreu em 1º de janeiro de 1979.",
+   "porques": [
+    "Essa é a data da lei de criação, e não da instalação.",
+    "É a data do golpe militar de 1964.",
+    "É a data da promulgação da Constituição de 1988.",
+    "É a data da Proclamação da República."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "divisão do estado",
+    "mato grosso do sul"
+   ]
+  },
+  {
+   "enunciado": "A política de ocupação da Amazônia Legal a partir dos anos 1970, com incentivos federais, favoreceu no norte de Mato Grosso:",
+   "certa": "colonização e agropecuária, com conflitos com indígenas e posseiros",
+   "erradas": [
+    "o fim da concentração de terras, com ampla e imediata reforma agrária",
+    "a proibição de atividades agropecuárias em toda a região amazônica",
+    "a fixação de comunidades urbanas apenas nas capitais da região",
+    "a exclusividade da atividade extrativista tradicional na floresta"
+   ],
+   "explicacao": "A integração da Amazônia incentivou colonização oficial e particular e projetos agropecuários com incentivos fiscais, o que atraiu migrantes e gerou tensões com povos indígenas, posseiros e grandes proprietários, por causa da terra.",
+   "porques": [
+    "A concentração fundiária aumentou, e não houve reforma agrária ampla.",
+    "As atividades agropecuárias foram incentivadas, e não proibidas.",
+    "A ocupação foi também rural, com colonização no interior.",
+    "A região passou a ter agricultura e pecuária em larga escala."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "política fundiária",
+    "conflito",
+    "colonização"
+   ]
+  },
+  {
+   "enunciado": "As tensões sociais no campo, em Mato Grosso, envolvem principalmente disputas pela terra entre:",
+   "certa": "proprietários, posseiros, sem-terra e povos indígenas",
+   "erradas": [
+    "comerciantes e industriais das capitais do litoral",
+    "imigrantes europeus e a Coroa portuguesa",
+    "empresas de mineração e pequenos pescadores do Nordeste",
+    "bancos estrangeiros e o governo da Argentina"
+   ],
+   "explicacao": "Os conflitos fundiários envolvem grandes proprietários, posseiros, sem-terra, comunidades tradicionais e povos indígenas, num contexto de expansão da fronteira agrícola.",
+   "porques": [
+    "As disputas ocorrem no campo, e não entre comerciantes de capitais litorâneas.",
+    "A Coroa portuguesa deixou de governar o Brasil em 1822.",
+    "Pescadores nordestinos não estão no centro dos conflitos de MT.",
+    "Os conflitos agrários mato-grossenses são internos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "política fundiária",
+    "conflito"
+   ]
+  }
+ ]
+}
