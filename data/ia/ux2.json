@@ -1,0 +1,226 @@
+{
+ "disciplina": "TI",
+ "assunto": "UX e Acessibilidade",
+ "prefixo": "ux2",
+ "tags": [
+  "ux",
+  "usabilidade",
+  "acessibilidade",
+  "wcag",
+  "emag"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O Design Centrado no Usuário (UCD) caracteriza-se por:",
+   "certa": "envolver os usuários em todo o projeto, com pesquisas e testes",
+   "erradas": [
+    "ouvir os usuários só no fim, depois que o produto está pronto",
+    "basear-se apenas nas preferências estéticas da equipe de design",
+    "dispensar os testes com usuários, por serem demorados",
+    "priorizar a tecnologia escolhida, e não as tarefas dos usuários"
+   ],
+   "explicacao": "No UCD, o processo é iterativo: entende-se o contexto de uso, definem-se requisitos, criam-se protótipos e testa-se com usuários reais, repetindo o ciclo até atender às necessidades.",
+   "porques": [
+    "O UCD envolve o usuário desde o início.",
+    "O gosto da equipe não substitui a pesquisa.",
+    "Os testes com usuários são essenciais.",
+    "O foco é nas necessidades e tarefas dos usuários."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "ux",
+    "usabilidade",
+    "acessibilidade"
+   ]
+  },
+  {
+   "enunciado": "A heurística de Nielsen 'visibilidade do status do sistema' recomenda que:",
+   "certa": "o sistema informe o que acontece, como em uma barra de progresso",
+   "erradas": [
+    "o sistema esconda erros do usuário, para não assustá-lo",
+    "o sistema só responda depois que o usuário clicar duas vezes no botão",
+    "o sistema use termos técnicos, sem nenhuma explicação",
+    "o sistema bloqueie a tela até que o usuário leia o manual"
+   ],
+   "explicacao": "Os usuários precisam saber o estado do sistema por meio de feedback adequado e em tempo razoável, como barras de progresso, mensagens de confirmação e indicadores de carregamento.",
+   "porques": [
+    "Os erros devem ser comunicados de modo claro.",
+    "O feedback deve ser imediato.",
+    "A linguagem deve ser a do usuário.",
+    "O sistema não deve exigir a leitura de manual."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ux",
+    "usabilidade",
+    "acessibilidade"
+   ]
+  },
+  {
+   "enunciado": "Os quatro princípios do WCAG (POUR) afirmam que o conteúdo deve ser:",
+   "certa": "perceptível, operável, compreensível e robusto",
+   "erradas": [
+    "pesado, organizado, útil e revisado pela equipe de testes",
+    "pago, opcional, único e restrito aos usuários cadastrados",
+    "privado, oculto, rápido e gratuito para todos os usuários",
+    "popular, original, urgente e rentável para a empresa"
+   ],
+   "explicacao": "O WCAG organiza a acessibilidade em quatro princípios: perceptível (informação apresentada de modos que o usuário percebe), operável, compreensível e robusto (compatível com tecnologias assistivas).",
+   "porques": [
+    "Esses termos não são os princípios do WCAG.",
+    "Esses termos não correspondem ao POUR.",
+    "Esses termos não fazem parte das diretrizes.",
+    "Esses termos não têm relação com acessibilidade."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ux",
+    "usabilidade",
+    "acessibilidade",
+    "wcag"
+   ]
+  },
+  {
+   "enunciado": "O eMAG (Modelo de Acessibilidade em Governo Eletrônico) é:",
+   "certa": "recomendações de acessibilidade para sítios do governo federal",
+   "erradas": [
+    "um padrão de criptografia exigido para as comunicações do governo",
+    "uma linguagem de programação criada para sistemas do governo",
+    "um protocolo de rede para transmitir vídeos em órgãos públicos",
+    "um sistema de pagamento eletrônico usado em licitações"
+   ],
+   "explicacao": "O eMAG orienta a construção de sítios e portais do governo acessíveis a pessoas com deficiência, e segue as diretrizes internacionais do WCAG, com adaptações ao contexto brasileiro.",
+   "porques": [
+    "Não é um padrão criptográfico.",
+    "Não é uma linguagem de programação.",
+    "Não é um protocolo de rede.",
+    "Não é um sistema de pagamento."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ux",
+    "usabilidade",
+    "acessibilidade",
+    "emag"
+   ]
+  },
+  {
+   "enunciado": "O texto alternativo (atributo alt) das imagens serve para:",
+   "certa": "descrever a imagem a quem usa leitor de tela",
+   "erradas": [
+    "aumentar o tamanho da imagem em dispositivos móveis",
+    "proteger a imagem contra cópias não autorizadas",
+    "mudar as cores da imagem para pessoas com daltonismo",
+    "reduzir o tempo de carregamento da página"
+   ],
+   "explicacao": "O alt fornece uma descrição textual equivalente da imagem, lida pelos leitores de tela, e exibida quando a imagem não carrega. É uma das práticas básicas de acessibilidade.",
+   "porques": [
+    "O alt não altera o tamanho.",
+    "O alt não protege contra cópia.",
+    "O alt não muda cores.",
+    "O alt não reduz o tempo de carregamento."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "ux",
+    "usabilidade",
+    "acessibilidade",
+    "wcag"
+   ]
+  },
+  {
+   "enunciado": "Pelo WCAG, nível AA, a razão de contraste mínima para o texto comum em relação ao fundo é de:",
+   "certa": "4,5 para 1",
+   "erradas": [
+    "1,5 para 1",
+    "2 para 1",
+    "21 para 1",
+    "100 para 1"
+   ],
+   "explicacao": "O critério de contraste do WCAG 2.x (nível AA) pede razão de 4,5:1 para texto normal e de 3:1 para texto grande. O nível AAA pede 7:1. A razão máxima possível, entre preto e branco, é 21:1.",
+   "porques": [
+    "1,5 para 1 é insuficiente para a leitura.",
+    "2 para 1 também é insuficiente.",
+    "21 para 1 é o máximo possível, e não o mínimo.",
+    "100 para 1 não existe na escala."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "ux",
+    "usabilidade",
+    "acessibilidade",
+    "wcag"
+   ]
+  },
+  {
+   "enunciado": "Em um teste de usabilidade, o pesquisador:",
+   "certa": "observa usuários realizando tarefas típicas do produto",
+   "erradas": [
+    "pergunta apenas qual é a cor favorita de cada usuário",
+    "analisa só o código-fonte, sem a participação de usuários",
+    "mede apenas a velocidade do servidor, em milissegundos",
+    "apresenta o produto final e coleta a opinião dos investidores"
+   ],
+   "explicacao": "O teste de usabilidade consiste em observar pessoas reais usando o produto ou um protótipo, para encontrar dificuldades e melhorar o design. Cinco a oito participantes por rodada costumam revelar a maior parte dos problemas.",
+   "porques": [
+    "O foco é nas tarefas, e não em preferências pessoais.",
+    "O teste exige a presença de usuários.",
+    "O desempenho do servidor é outro tipo de teste.",
+    "O foco é o usuário, e não os investidores."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ux",
+    "usabilidade",
+    "acessibilidade"
+   ]
+  },
+  {
+   "enunciado": "Sobre a prototipação, um wireframe de baixa fidelidade é:",
+   "certa": "um esboço simples das telas, para testar ideias com rapidez",
+   "erradas": [
+    "a versão final do sistema, pronta para uso por todos os usuários",
+    "um código completo, com banco de dados e segurança",
+    "um documento jurídico que define os termos de uso",
+    "uma imagem de alta resolução, com as cores definitivas"
+   ],
+   "explicacao": "Wireframes são desenhos simples (em papel ou em ferramentas digitais) que mostram a organização dos elementos. Eles permitem testar e corrigir ideias antes de investir em protótipos de alta fidelidade e em programação.",
+   "porques": [
+    "A versão final é o produto, e não um protótipo.",
+    "O wireframe não inclui programação.",
+    "O wireframe não é um documento jurídico.",
+    "As cores definitivas aparecem em protótipos mais fiéis."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ux",
+    "usabilidade",
+    "acessibilidade"
+   ]
+  },
+  {
+   "enunciado": "A Lei Brasileira de Inclusão (Lei nº 13.146/2015) determina que:",
+   "certa": "os sítios do governo e de empresas com sede no país sejam acessíveis",
+   "erradas": [
+    "os sítios da internet sejam proibidos para pessoas com deficiência visual",
+    "só os sítios de entretenimento precisam ser acessíveis",
+    "a acessibilidade digital seja facultativa e dependa da empresa",
+    "somente os sítios estrangeiros precisem de leitor de tela"
+   ],
+   "explicacao": "O art. 63 da LBI torna obrigatória a acessibilidade nos sítios mantidos por empresas com sede ou representação comercial no país e por órgãos de governo, para uso pelas pessoas com deficiência.",
+   "porques": [
+    "A lei promove o acesso, e não a proibição.",
+    "A obrigação não é restrita ao entretenimento.",
+    "A acessibilidade é obrigatória.",
+    "A obrigação alcança os sítios nacionais."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "ux",
+    "usabilidade",
+    "acessibilidade",
+    "wcag"
+   ]
+  }
+ ]
+}

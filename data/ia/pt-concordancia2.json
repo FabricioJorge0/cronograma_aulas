@@ -1,0 +1,136 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptconc2",
+ "tags": [
+  "concordância"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "certa": "Faz dez anos que o prédio da secretaria foi construído.",
+   "erradas": [
+    "Fazem dez anos que o prédio da secretaria foi construído.",
+    "Haviam muitos candidatos na sala durante o concurso.",
+    "Devem haver soluções para o problema do arquivo.",
+    "Existe muitas razões para a mudança de horário."
+   ],
+   "explicacao": "O verbo 'fazer', indicando tempo, é impessoal e fica no singular. 'Haver', no sentido de existir, também é impessoal ('havia', 'deve haver'). 'Existir' concorda com o sujeito ('existem').",
+   "porques": [
+    "'Fazer', indicando tempo, é impessoal.",
+    "'Haver', no sentido de existir, é impessoal: 'havia'.",
+    "Com 'haver' impessoal, o auxiliar também fica no singular: 'deve haver'.",
+    "'Existir' concorda com o sujeito: 'existem'."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "concordância"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância com o pronome 'se' está correta.",
+   "certa": "Aluga-se uma sala e vendem-se dois carros no prédio.",
+   "erradas": [
+    "Vende-se casas e apartamentos novos no centro da cidade.",
+    "Precisam-se de motoristas experientes para a empresa.",
+    "Alugam-se uma sala comercial na avenida principal.",
+    "Consertam-se de relógios antigos nesta oficina."
+   ],
+   "explicacao": "Na voz passiva sintética, o verbo concorda com o sujeito: 'aluga-se uma sala', 'vendem-se carros'. Com verbo que pede preposição ('precisar de'), o verbo fica no singular: 'precisa-se de motoristas'.",
+   "porques": [
+    "O sujeito é plural, então o verbo deve ir ao plural: 'vendem-se'.",
+    "Com 'precisar de', o verbo fica no singular: 'precisa-se'.",
+    "O sujeito é singular ('uma sala'), então o verbo deve ficar no singular: 'aluga-se'.",
+    "Não se usa 'de' com 'consertar': 'consertam-se relógios'."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "concordância"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância nominal está correta.",
+   "certa": "É proibida a entrada de pessoas estranhas ao serviço.",
+   "erradas": [
+    "É proibido a entrada de pessoas estranhas ao serviço.",
+    "Seguem anexo as cópias dos documentos solicitados.",
+    "Elas mesmo resolveram o problema sem a ajuda de ninguém.",
+    "As fotografias estão menas nítidas que as anteriores."
+   ],
+   "explicacao": "Com artigo, o adjetivo concorda com o substantivo: 'é proibida a entrada'. 'Anexo' concorda com o substantivo ('anexas'), 'mesmo' também ('mesmas'), e 'menos' é invariável.",
+   "porques": [
+    "Com o artigo 'a', diz-se 'proibida'.",
+    "'Anexo' concorda: 'seguem anexas'.",
+    "'Mesmo' concorda: 'elas mesmas'.",
+    "'Menos' é invariável: não existe 'menas'."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "concordância"
+   ]
+  },
+  {
+   "enunciado": "Em 'Houve muitos problemas na reunião', o verbo 'haver' está no singular porque:",
+   "certa": "é impessoal, no sentido de existir, e não tem sujeito",
+   "erradas": [
+    "concorda com 'problemas', que é um sujeito no singular",
+    "é um verbo auxiliar, que sempre fica no singular",
+    "é um verbo transitivo direto, com sujeito oculto",
+    "concorda com o tempo verbal, que é o passado"
+   ],
+   "explicacao": "'Haver', no sentido de existir ou ocorrer, é impessoal: 'muitos problemas' é objeto direto, e não sujeito. Por isso o verbo fica sempre na terceira pessoa do singular.",
+   "porques": [
+    "'Problemas' está no plural e não é o sujeito.",
+    "Não é verbo auxiliar nessa frase.",
+    "Não há sujeito oculto, pois o verbo é impessoal.",
+    "O tempo verbal não define a concordância."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "concordância"
+   ]
+  },
+  {
+   "enunciado": "Em 'A professora e as alunas ___ cedo à escola', a lacuna é corretamente preenchida por:",
+   "certa": "chegaram",
+   "erradas": [
+    "chegou",
+    "chegasse",
+    "chegarei",
+    "chegara"
+   ],
+   "explicacao": "O sujeito composto ('a professora e as alunas'), antes do verbo, pede o verbo no plural, na terceira pessoa: 'chegaram'.",
+   "porques": [
+    "'Chegou' concordaria com sujeito singular.",
+    "'Chegasse' é singular e está no subjuntivo.",
+    "'Chegarei' está na primeira pessoa do singular.",
+    "'Chegara' é singular."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "concordância"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa em que há desvio de concordância, segundo a norma-padrão.",
+   "certa": "Cerca de vinte pessoas compareceu à cerimônia de posse.",
+   "erradas": [
+    "Cerca de vinte pessoas compareceram à cerimônia de posse.",
+    "Os servidores e as servidoras participaram do curso.",
+    "Existem muitas pessoas interessadas na vaga.",
+    "Fazia dois dias que não chovia na região."
+   ],
+   "explicacao": "Com a expressão 'cerca de' + numeral plural, o verbo concorda com o numeral: 'compareceram'. As demais estão corretas.",
+   "porques": [
+    "Está correta: o verbo concorda com o numeral plural.",
+    "O sujeito composto leva o verbo ao plural.",
+    "'Existir' concorda com o sujeito plural.",
+    "'Fazer', indicando tempo, é impessoal."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "concordância"
+   ]
+  }
+ ]
+}

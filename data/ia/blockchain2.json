@@ -1,0 +1,221 @@
+{
+ "disciplina": "TI",
+ "assunto": "Blockchain",
+ "prefixo": "blockchain2",
+ "tags": [
+  "blockchain",
+  "criptoativos",
+  "ledger",
+  "bitcoin",
+  "consenso"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Em uma blockchain, cada bloco guarda o hash do bloco anterior, o que:",
+   "certa": "encadeia os blocos e dificulta alterar dados antigos",
+   "erradas": [
+    "permite apagar qualquer bloco antigo sem que a rede perceba",
+    "elimina a necessidade de nós para validar as transações",
+    "faz com que todos os blocos tenham sempre o mesmo tamanho",
+    "transfere o controle da rede a uma autoridade central"
+   ],
+   "explicacao": "Como o hash de cada bloco depende do conteúdo e do hash do bloco anterior, alterar um dado antigo mudaria todos os hashes seguintes, o que seria detectado pela rede.",
+   "porques": [
+    "A alteração de um bloco antigo seria detectada.",
+    "Os nós continuam sendo necessários para validar.",
+    "O tamanho dos blocos não depende disso.",
+    "A blockchain pública não tem uma autoridade central."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "blockchain",
+    "bitcoin",
+    "consenso"
+   ]
+  },
+  {
+   "enunciado": "No mecanismo de consenso Prova de Trabalho (Proof of Work), usado pelo Bitcoin:",
+   "certa": "os mineradores competem em um desafio computacional, e o vencedor valida o bloco",
+   "erradas": [
+    "os validadores são escolhidos em função da quantidade de moedas depositadas como garantia",
+    "um órgão central aprova cada bloco antes de ele ser adicionado à cadeia",
+    "todos os nós votam por sorteio, sem nenhum custo computacional associado",
+    "os blocos são criados por um único servidor da empresa responsável"
+   ],
+   "explicacao": "No PoW, o minerador testa valores até encontrar um hash que atenda à dificuldade definida. Isso exige muito processamento e energia, o que torna caro atacar a rede. A escolha por quantidade de moedas é a Prova de Participação.",
+   "porques": [
+    "Isso descreve a Prova de Participação (PoS).",
+    "O PoW não tem um órgão central de aprovação.",
+    "O PoW exige custo computacional.",
+    "O Bitcoin não depende de um único servidor."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "blockchain",
+    "bitcoin",
+    "consenso"
+   ]
+  },
+  {
+   "enunciado": "Na Prova de Participação (Proof of Stake), os validadores dos blocos:",
+   "certa": "são escolhidos pela quantidade de criptoativos depositados em garantia",
+   "erradas": [
+    "são os que realizam o maior número de cálculos de hash por segundo na rede",
+    "são escolhidos pelo governo de cada país onde a rede opera",
+    "são sempre os primeiros usuários que entraram na rede",
+    "são escolhidos por sorteio de moedas físicas guardadas em cofres"
+   ],
+   "explicacao": "No PoS, quem deposita criptoativos em garantia pode ser escolhido para validar blocos e é penalizado, com a perda de parte do depósito, em caso de fraude. Isso consome bem menos energia que o PoW.",
+   "porques": [
+    "Isso descreve a Prova de Trabalho.",
+    "O governo não escolhe os validadores.",
+    "Entrar primeiro não dá o direito de validar.",
+    "As moedas em questão são criptoativos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "blockchain",
+    "bitcoin",
+    "consenso"
+   ]
+  },
+  {
+   "enunciado": "Um ledger distribuído é:",
+   "certa": "um registro de transações replicado em vários nós, sem autoridade única",
+   "erradas": [
+    "um banco de dados mantido somente em um servidor, com cópia de segurança em fita",
+    "um arquivo compartilhado, que só o administrador pode editar",
+    "um sistema de pagamento operado por um único banco central",
+    "uma planilha local, sem comunicação com outros computadores"
+   ],
+   "explicacao": "No ledger distribuído, cada nó guarda uma cópia do registro, e as alterações dependem de consenso. A blockchain é um tipo de ledger distribuído, com os dados organizados em blocos encadeados.",
+   "porques": [
+    "Um servidor único é uma arquitetura centralizada.",
+    "No ledger distribuído, a edição é regida pelo consenso.",
+    "Há um modelo descentralizado, sem banco central único.",
+    "O ledger exige comunicação em rede."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "blockchain",
+    "bitcoin",
+    "consenso"
+   ]
+  },
+  {
+   "enunciado": "Uma blockchain permissionada (privada), usada por consórcios de empresas, caracteriza-se por:",
+   "certa": "exigir autorização para participar e validar as transações",
+   "erradas": [
+    "permitir que qualquer pessoa entre e valide sem nenhum controle",
+    "não registrar as transações, que ficam só na memória",
+    "operar somente com a moeda Bitcoin, sem outros ativos",
+    "depender de mineração pública para ser validada"
+   ],
+   "explicacao": "Em redes permissionadas, os participantes são conhecidos e autorizados, o que dá mais controle e desempenho, mas menos descentralização. Nas redes públicas, como a do Bitcoin, qualquer um pode participar.",
+   "porques": [
+    "Isso descreve a rede pública.",
+    "As transações são registradas na rede.",
+    "Não se limita ao Bitcoin.",
+    "Não depende de mineração pública."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "blockchain",
+    "bitcoin",
+    "consenso"
+   ]
+  },
+  {
+   "enunciado": "Os contratos inteligentes (smart contracts), em plataformas como o Ethereum, são:",
+   "certa": "programas na blockchain executados sozinhos quando as condições ocorrem",
+   "erradas": [
+    "contratos em papel digitalizados e assinados por advogados em cartório",
+    "certificados digitais emitidos por uma autoridade certificadora credenciada",
+    "aplicativos instalados apenas no celular do usuário, sem conexão com a rede",
+    "processos judiciais conduzidos de forma eletrônica nos tribunais do país"
+   ],
+   "explicacao": "Smart contracts são códigos que rodam na blockchain: quando as condições programadas ocorrem, a execução é automática e registrada, sem um intermediário, e os resultados são verificáveis por todos.",
+   "porques": [
+    "Smart contracts são código, e não documentos.",
+    "Certificados digitais pertencem à PKI.",
+    "Os contratos rodam na rede blockchain.",
+    "Não são processos judiciais."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "blockchain",
+    "bitcoin",
+    "consenso"
+   ]
+  },
+  {
+   "enunciado": "O 'ataque de 51%' contra uma blockchain consiste em:",
+   "certa": "um grupo dominar o poder de mineração e reverter transações",
+   "erradas": [
+    "invadir 51% dos computadores pessoais dos usuários da rede",
+    "criar 51% a mais de moedas do que o limite definido no protocolo",
+    "enviar e-mails falsos a 51% dos usuários cadastrados",
+    "apagar os registros de 51% das transações antigas da cadeia"
+   ],
+   "explicacao": "Quem controla mais da metade do poder de mineração pode reescrever blocos recentes e gastar moedas duas vezes (gasto duplo). É muito caro em redes grandes, mas possível em redes pequenas.",
+   "porques": [
+    "O ataque envolve o poder de mineração, e não os computadores dos usuários.",
+    "O protocolo limita a emissão, e o ataque não cria moedas.",
+    "O ataque não é phishing.",
+    "O ataque afeta transações recentes, e não as antigas."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "blockchain",
+    "bitcoin",
+    "consenso"
+   ]
+  },
+  {
+   "enunciado": "O problema do gasto duplo (double spending) é o de:",
+   "certa": "gastar a mesma moeda digital mais de uma vez",
+   "erradas": [
+    "pagar o mesmo imposto duas vezes em contas diferentes",
+    "gastar duas vezes mais energia que o necessário para validar",
+    "emitir duas carteiras com o mesmo nome de usuário",
+    "cobrar duas taxas de transação pelo mesmo bloco"
+   ],
+   "explicacao": "Como um arquivo digital pode ser copiado, é preciso impedir que a mesma moeda seja usada duas vezes. A blockchain resolve isso com o registro público e ordenado das transações, validado por consenso.",
+   "porques": [
+    "Não se trata de tributos.",
+    "O problema não é o consumo de energia.",
+    "Não se trata de nome de usuário duplicado.",
+    "Não se trata de taxas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "blockchain",
+    "bitcoin",
+    "consenso"
+   ]
+  },
+  {
+   "enunciado": "O Bitcoin foi proposto em 2008, em um artigo (whitepaper), por:",
+   "certa": "Satoshi Nakamoto, pseudônimo de identidade desconhecida",
+   "erradas": [
+    "Vitalik Buterin, criador da rede Ethereum, em 2013",
+    "Tim Berners-Lee, criador da World Wide Web no CERN",
+    "Linus Torvalds, criador do kernel Linux e do Git",
+    "Elon Musk, fundador de empresas de tecnologia e de pagamentos"
+   ],
+   "explicacao": "O whitepaper 'Bitcoin: A Peer-to-Peer Electronic Cash System' foi publicado por Satoshi Nakamoto, cuja identidade real é desconhecida. Vitalik Buterin propôs o Ethereum em 2013.",
+   "porques": [
+    "Buterin propôs o Ethereum, em 2013.",
+    "Berners-Lee criou a web.",
+    "Torvalds criou o Linux.",
+    "Musk não está ligado à criação do Bitcoin."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "blockchain",
+    "bitcoin",
+    "consenso"
+   ]
+  }
+ ]
+}

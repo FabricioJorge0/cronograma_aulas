@@ -1,0 +1,157 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptpont2",
+ "tags": [
+  "pontuação"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Assinale a alternativa em que a vírgula foi empregada de acordo com a norma-padrão.",
+   "certa": "Senhores, a reunião será adiada para a próxima semana.",
+   "erradas": [
+    "Senhores a reunião, será adiada para a próxima semana.",
+    "Senhores a reunião será, adiada para a próxima semana.",
+    "Senhores a reunião será adiada, para a próxima semana.",
+    "Senhores a, reunião será adiada para a próxima semana."
+   ],
+   "explicacao": "O vocativo ('Senhores') deve ser separado do restante da frase por vírgula. Nas demais, a vírgula separa termos que não devem ser separados, como o sujeito do verbo.",
+   "porques": [
+    "A vírgula separa o sujeito do verbo.",
+    "A vírgula separa o verbo auxiliar do principal.",
+    "A vírgula separa o verbo do complemento adverbial.",
+    "A vírgula separa o artigo do substantivo."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "pontuação"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a pontuação está correta.",
+   "certa": "Os servidores que cumpriram a meta receberão o bônus.",
+   "erradas": [
+    "Os servidores, receberão o bônus.",
+    "Os servidores que cumpriram a meta, receberão o bônus.",
+    "Os servidores, que cumpriram a meta, receberão, o bônus.",
+    "Os servidores que, cumpriram a meta receberão o bônus."
+   ],
+   "explicacao": "Não se separa o sujeito do verbo por vírgula. Na frase correta, a oração restritiva ('que cumpriram a meta') não é isolada, e o sujeito completo vem ligado ao verbo.",
+   "porques": [
+    "A vírgula separa sujeito e verbo.",
+    "A vírgula separa o sujeito do verbo.",
+    "A vírgula separa o verbo do objeto.",
+    "A vírgula está dentro da oração restritiva."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "pontuação"
+   ]
+  },
+  {
+   "enunciado": "Em 'Os alunos, que estudaram, foram aprovados', as vírgulas indicam que:",
+   "certa": "todos os alunos estudaram e foram aprovados",
+   "erradas": [
+    "apenas alguns alunos estudaram e foram aprovados",
+    "nenhum aluno estudou, mas todos foram aprovados",
+    "os alunos foram aprovados sem terem estudado",
+    "somente os alunos que não estudaram foram aprovados"
+   ],
+   "explicacao": "A oração adjetiva explicativa, entre vírgulas, atribui a característica a todos os alunos. Sem as vírgulas, a oração seria restritiva, e só os alunos que estudaram seriam aprovados.",
+   "porques": [
+    "Esse sentido corresponde à oração sem vírgulas.",
+    "A oração diz que os alunos estudaram.",
+    "A oração afirma que os alunos estudaram.",
+    "A oração não faz referência aos que não estudaram."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "pontuação"
+   ]
+  },
+  {
+   "enunciado": "O ponto e vírgula é empregado, na norma-padrão, para:",
+   "certa": "separar orações coordenadas extensas ou itens com vírgulas internas",
+   "erradas": [
+    "encerrar toda e qualquer frase, no lugar do ponto final, em textos formais",
+    "marcar apenas a pergunta, no fim de frases interrogativas",
+    "separar o sujeito do verbo, quando o sujeito é longo",
+    "indicar o início de uma citação, antes das aspas"
+   ],
+   "explicacao": "O ponto e vírgula marca pausa mais longa que a vírgula e menor que o ponto. Costuma separar orações coordenadas extensas e itens de enumerações em que já há vírgulas.",
+   "porques": [
+    "O ponto final encerra frases.",
+    "O ponto de interrogação marca as perguntas.",
+    "Não se separa o sujeito do verbo.",
+    "Os dois-pontos é que podem introduzir uma citação."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "pontuação"
+   ]
+  },
+  {
+   "enunciado": "Em 'Trouxe o necessário: papel, caneta e borracha', os dois-pontos foram empregados para:",
+   "certa": "introduzir uma enumeração que explica o termo anterior",
+   "erradas": [
+    "separar o sujeito do verbo, que estão distantes na frase",
+    "indicar o fim de um período, com pausa longa e final",
+    "marcar uma pergunta, em uma frase interrogativa curta",
+    "isolar um vocativo no início da frase"
+   ],
+   "explicacao": "Os dois-pontos anunciam uma explicação, uma enumeração, uma fala ou uma citação. Na frase, introduzem os itens que detalham 'o necessário'.",
+   "porques": [
+    "Não se separa o sujeito do verbo.",
+    "O ponto final é que encerra o período.",
+    "A interrogação é marcada com '?'.",
+    "O vocativo é isolado por vírgula."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "pontuação"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a enumeração está pontuada corretamente.",
+   "certa": "Comprei pão, leite e queijo na padaria.",
+   "erradas": [
+    "Comprei pão, leite, e queijo na padaria.",
+    "Comprei, pão, leite e queijo na padaria.",
+    "Comprei pão leite, e queijo na padaria.",
+    "Comprei pão, leite e, queijo na padaria."
+   ],
+   "explicacao": "Os elementos de uma enumeração são separados por vírgula, e o último é ligado pelo 'e', sem vírgula antes dele. Não se usa vírgula entre o verbo e o objeto.",
+   "porques": [
+    "Não se usa vírgula antes do 'e' em enumerações simples.",
+    "Não se separa o verbo do seu objeto.",
+    "A vírgula está fora de lugar na enumeração.",
+    "Não se coloca vírgula depois do 'e'."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "pontuação"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa em que o aposto está pontuado de forma adequada.",
+   "certa": "Cuiabá, capital de Mato Grosso, tem clima quente.",
+   "erradas": [
+    "Cuiabá capital de Mato Grosso, tem clima quente.",
+    "Cuiabá, capital de Mato Grosso tem clima quente.",
+    "Cuiabá capital, de Mato Grosso, tem clima quente.",
+    "Cuiabá, capital de Mato, Grosso tem clima quente."
+   ],
+   "explicacao": "O aposto explicativo vem isolado por vírgulas, uma antes e outra depois: 'Cuiabá, capital de Mato Grosso, tem clima quente'. Nas demais, falta uma das vírgulas ou há vírgula em lugar indevido.",
+   "porques": [
+    "Falta a vírgula antes do aposto.",
+    "Falta a vírgula depois do aposto.",
+    "A vírgula divide o aposto de forma indevida.",
+    "A vírgula divide o nome próprio."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "pontuação"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "disciplina": "TI",
+ "assunto": "Padrões de Projeto",
+ "prefixo": "padroes2",
+ "tags": [
+  "padrão de projeto",
+  "design pattern",
+  "singleton",
+  "adapter"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O padrão Singleton tem como objetivo:",
+   "certa": "garantir uma única instância da classe, com acesso global",
+   "erradas": [
+    "permitir criar quantas instâncias da classe forem necessárias",
+    "converter a interface de uma classe em outra esperada pelo cliente",
+    "notificar vários objetos quando o estado de um deles mudar",
+    "criar famílias de objetos sem especificar suas classes concretas"
+   ],
+   "explicacao": "O Singleton, padrão criacional, restringe a instanciação a um só objeto, por exemplo para uma configuração global ou um pool de conexões. O Adapter converte interfaces, o Observer notifica dependentes e o Abstract Factory cria famílias de objetos.",
+   "porques": [
+    "Isso é o contrário do Singleton.",
+    "Isso descreve o Adapter.",
+    "Isso descreve o Observer.",
+    "Isso descreve o Abstract Factory."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "padrão de projeto",
+    "design pattern",
+    "singleton",
+    "adapter"
+   ]
+  },
+  {
+   "enunciado": "O padrão Factory Method:",
+   "certa": "delega às subclasses a escolha da classe a instanciar",
+   "erradas": [
+    "permite adicionar responsabilidades a um objeto de forma dinâmica",
+    "oferece uma interface simplificada para um subsistema complexo",
+    "encapsula algoritmos intercambiáveis dentro de classes separadas",
+    "garante que uma classe tenha uma única instância"
+   ],
+   "explicacao": "No Factory Method (criacional), a criação é delegada a um método que as subclasses sobrescrevem. O código cliente depende da abstração, e não das classes concretas.",
+   "porques": [
+    "Isso descreve o Decorator.",
+    "Isso descreve o Facade.",
+    "Isso descreve o Strategy.",
+    "Isso descreve o Singleton."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "padrão de projeto",
+    "design pattern",
+    "singleton",
+    "adapter"
+   ]
+  },
+  {
+   "enunciado": "O padrão Adapter é utilizado para:",
+   "certa": "fazer uma classe existente funcionar com a interface esperada",
+   "erradas": [
+    "garantir que só exista um objeto de determinada classe",
+    "definir o esqueleto de um algoritmo, com passos que as subclasses completam",
+    "separar a abstração de uma classe da sua implementação",
+    "criar objetos complexos passo a passo, com um construtor dedicado"
+   ],
+   "explicacao": "O Adapter (estrutural) funciona como um 'plugue adaptador': converte a interface de uma classe em outra, permitindo que classes incompatíveis trabalhem juntas, sem alterar o código original.",
+   "porques": [
+    "Isso descreve o Singleton.",
+    "Isso descreve o Template Method.",
+    "Isso descreve o Bridge.",
+    "Isso descreve o Builder."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "padrão de projeto",
+    "design pattern",
+    "singleton",
+    "adapter"
+   ]
+  },
+  {
+   "enunciado": "No padrão de projeto Observer, o funcionamento é tal que:",
+   "certa": "quando um objeto muda, os dependentes são notificados",
+   "erradas": [
+    "um objeto só pode se comunicar com outro por meio de herança múltipla",
+    "uma classe garante a criação de apenas uma instância de si mesma",
+    "os objetos são criados por fábricas, sem o uso de construtores",
+    "as classes ficam ocultas atrás de uma única interface simplificada"
+   ],
+   "explicacao": "O Observer (comportamental) define uma dependência um-para-muitos: o sujeito mantém uma lista de observadores e os notifica quando muda, como nos eventos de interface gráfica e nos sistemas de publicação e assinatura.",
+   "porques": [
+    "O Observer não depende de herança múltipla.",
+    "Isso descreve o Singleton.",
+    "Isso descreve fábricas, como o Factory Method.",
+    "Isso descreve o Facade."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "padrão de projeto",
+    "design pattern",
+    "singleton",
+    "adapter"
+   ]
+  },
+  {
+   "enunciado": "No padrão Strategy, o objetivo principal é permitir:",
+   "certa": "definir uma família de algoritmos intercambiáveis",
+   "erradas": [
+    "converter dados de um formato para outro, sem mudar os algoritmos",
+    "armazenar o estado de um objeto, para poder restaurá-lo depois",
+    "criar um objeto a partir da cópia de outro já existente",
+    "percorrer os elementos de uma coleção sem expor a sua estrutura"
+   ],
+   "explicacao": "No Strategy (comportamental), cada algoritmo fica em uma classe própria, e o contexto pode trocar de estratégia em tempo de execução, como em diferentes formas de calcular frete ou de ordenar dados.",
+   "porques": [
+    "A conversão de interface é função do Adapter.",
+    "Guardar e restaurar o estado é o Memento.",
+    "Copiar um objeto é o Prototype.",
+    "Percorrer coleções é o Iterator."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "padrão de projeto",
+    "design pattern",
+    "singleton",
+    "adapter"
+   ]
+  },
+  {
+   "enunciado": "O padrão Decorator permite:",
+   "certa": "acrescentar responsabilidades a um objeto de forma dinâmica",
+   "erradas": [
+    "limitar a criação de uma classe a uma só instância no sistema",
+    "notificar vários objetos sobre uma mudança de estado",
+    "esconder um subsistema complexo atrás de uma interface única",
+    "criar um objeto pela cópia de outro previamente configurado"
+   ],
+   "explicacao": "O Decorator (estrutural) envolve o objeto em outros, que acrescentam comportamento, como camadas de compressão e criptografia sobre um fluxo de dados. É uma alternativa flexível à herança.",
+   "porques": [
+    "Isso descreve o Singleton.",
+    "Isso descreve o Observer.",
+    "Isso descreve o Facade.",
+    "Isso descreve o Prototype."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "padrão de projeto",
+    "design pattern",
+    "singleton",
+    "adapter"
+   ]
+  },
+  {
+   "enunciado": "O padrão Facade (fachada) tem como função:",
+   "certa": "oferecer uma interface simples para um subsistema complexo",
+   "erradas": [
+    "converter dados de um objeto para uma estrutura em XML",
+    "garantir a execução de um método uma única vez por sessão de usuário",
+    "criar subclasses a cada novo requisito do cliente",
+    "impedir que os objetos do sistema se comuniquem entre si"
+   ],
+   "explicacao": "A Facade (estrutural) esconde a complexidade de um conjunto de classes atrás de uma interface mais simples, reduzindo o acoplamento entre os clientes e o subsistema.",
+   "porques": [
+    "A Facade não é um conversor para XML.",
+    "A Facade não controla o número de execuções.",
+    "A Facade não está ligada a herança por requisito.",
+    "A Facade reduz o acoplamento, mas não impede a comunicação."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "padrão de projeto",
+    "design pattern",
+    "singleton",
+    "adapter"
+   ]
+  },
+  {
+   "enunciado": "Singleton, Factory Method e Builder são exemplos de padrões:",
+   "certa": "criacionais, ligados à criação de objetos",
+   "erradas": [
+    "estruturais, ligados à composição de classes",
+    "comportamentais, ligados à comunicação entre objetos",
+    "arquiteturais, ligados à divisão em camadas",
+    "de segurança, ligados à autenticação de usuários"
+   ],
+   "explicacao": "No catálogo do GoF (Gang of Four), os padrões são criacionais (Singleton, Factory Method, Abstract Factory, Builder, Prototype), estruturais (Adapter, Decorator, Facade) e comportamentais (Observer, Strategy, Template Method).",
+   "porques": [
+    "Adapter e Decorator são estruturais.",
+    "Observer e Strategy são comportamentais.",
+    "As camadas são um padrão de arquitetura.",
+    "Esses padrões não tratam de segurança."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "padrão de projeto",
+    "design pattern",
+    "singleton",
+    "adapter"
+   ]
+  }
+ ]
+}

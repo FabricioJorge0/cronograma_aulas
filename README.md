@@ -57,31 +57,53 @@ O botão **📝 Questões**, no topo, abre uma tela para praticar: filtros combi
 ### De onde vêm as questões
 | Arquivo | Conteúdo | Licença |
 |---|---|---|
-| `data/questoes.json` | ~1.370 questões abertas: MMMLU PT-BR (computação, lógica, filosofia, ética) e ENEM 2022-2024 (Português e Humanas) | MIT e Apache-2.0 |
-| `data/questoes-ia.json` | questões suas ou escritas com IA (começa vazio) | sua |
+| `data/questoes.json` | 595 questões abertas **do edital**, escolhidas entre MMMLU PT-BR (computação, segurança, IA, filosofia) e ENEM 2022-2024 (interpretação de texto e temas de Humanas ligados ao edital) | MIT e Apache-2.0 |
+| `data/questoes-ia.json` | 611 questões do edital, escritas por IA (Claude) para este cronograma, com comentário em todas as alternativas. É **gerado** a partir de `data/ia/` | sua |
 
-Nenhuma é questão de concurso. As do MMMLU são provas universitárias traduzidas, sem comentário.
+São 1.206 questões no total, todas ligadas ao conteúdo do edital. As 772 abertas que **não** são do edital (lógica formal, falácias, ética empresarial, Humanas e Filosofia sem relação com o edital, arquitetura e redes gerais) ficam guardadas em `data/reserva/questoes-fora-do-edital.json`, que o site não carrega. Nenhuma é questão de concurso real. As do MMMLU são provas universitárias traduzidas, sem comentário. As escritas por IA ganham o selo "Gerada por IA: confira com o material oficial".
 
 ### Importar de novo os datasets abertos
 Só é preciso se quiser atualizar o banco. Precisa do Node 18 ou mais novo, sem instalar nada:
 ```
 node scripts/importar-questoes.js
 ```
-Ele baixa os dados do Hugging Face e reescreve `data/questoes.json`. Para usar arquivos já baixados: `node scripts/importar-questoes.js --mmmlu mmlu_PT-BR.csv --enem 2022.jsonl,2023.jsonl,2024.jsonl`.
+Ele baixa os dados do Hugging Face e reescreve `data/questoes.json` com tudo. Para usar arquivos já baixados: `node scripts/importar-questoes.js --mmmlu mmlu_PT-BR.csv --enem 2022.jsonl,2023.jsonl,2024.jsonl`.
+
+**Depois de importar, rode `node scripts/filtrar-edital.js --gravar` e `node scripts/gerar-mapa-temas.js`.** O primeiro separa o que não é do edital (as regras por assunto estão no começo do arquivo; sem `--gravar` ele só mostra o resumo). O segundo atualiza os botões das aulas.
 
 ### Adicionar uma fonte nova
 1. Copie `js/questoes/adapters/enem.js` para `js/questoes/adapters/minha-fonte.js` e ajuste `normalizar()` para devolver o formato único (`id, enunciado, alternativas, gabarito, comentario, tipo, banca, ano, orgao, cargo, disciplina, assunto, tags, dificuldade, fonte, urlOriginal, geradaPorIA`).
 2. Registre a fonte em `scripts/importar-questoes.js` e rode o script. A interface não muda.
 
 ### Questões do edital (escritas por IA, com conferência)
-Ficam em `data/ia/`, **um arquivo por tema** (`devops.json`, `lgpd.json`…), num formato enxuto: você escreve só a alternativa certa, as 4 erradas e o porquê de cada uma. O script monta o resto:
+Cobrem o conteúdo do edital da SEMA-MT (Analista em TI, banca Cesgranrio):
+
+| Disciplina | Questões | Temas (arquivos em `data/ia/`) |
+|---|---|---|
+| TI | 332 | Segurança (`seg-*`), Banco de Dados e SQL (`bd-*`), Sistemas Operacionais (`so-*`), Redes, IA e Aprendizado de Máquina (`ml`), Algoritmos e Estruturas de Dados (`alg`), POO e Python (`poo-python`), DevOps, LGPD, Ágeis, Padrões de Projeto, Arquitetura, ITIL, COBIT, Big Data/BI, Blockchain, IoT, UX (alguns temas têm um segundo arquivo, terminado em `2`) |
+| Legislação | 42 | LC 112/2002 (`lc112`), LC 04/1990 (`lc04`), LC 38/1995 (`lc38`) |
+| Português | 80 | Concordância, crase, regência, pontuação, colocação pronominal, sintaxe e sujeito, morfologia, coesão e interpretação (`pt-*`) |
+| História de MT / Geografia de MT | 66 / 51 | `hist-mt`, `hist-mt2`, `geo-mt`, `geo-mt2` |
+| Ética e Filosofia | 26 | Assédio moral e sexual (`etica-assedio`) e epistemologia (`filosofia`) |
+| Atualidades | 14 | `atualidades` |
+
+**Como foram conferidas:** cada lote passou por um revisor independente, que respondeu às questões **sem ver o gabarito**, e as respostas foram comparadas com as minhas (todas bateram; nos últimos lotes os revisores responderam de memória, sem consultar a web, e eu conferi na web só os fatos mais arriscados). Também foi corrigido o vício de a alternativa certa ser sempre a mais longa. Isso reduz erros, mas não os elimina: continue conferindo com o material do Gran, e use ⚑ nas que parecerem erradas.
+
+**Cuidados com o conteúdo:**
+- **Atualidades envelhece.** Safra de soja, reforma tributária, PL da IA e COP30 podem mudar até a prova; reveja essas 14 perto da data.
+- **Legislação:** a LC 112/2002 e a LC 04/1990 foram escritas a partir do texto das leis; prazos de estágio probatório e de estabilidade ficaram de fora, pois a cópia lida podia estar desatualizada. A LC 38/1995 foi lida por resumo de uma página consolidada. Confira o texto atual no site da Assembleia Legislativa de MT.
+- **História e Geografia de MT:** os fatos vêm de pesquisa na web e de fontes acadêmicas; datas pouco confirmadas (como a do arraial de Cuiabá) foram deixadas de fora.
+
+Os arquivos de `data/ia/` ficam **um por tema**, num formato enxuto: você escreve só a alternativa certa, as 4 erradas e o porquê de cada uma. O script monta o resto:
 ```
 node scripts/montar-questoes-ia.js
 node scripts/gerar-mapa-temas.js      # atualiza os botões do cronograma
 ```
 - **Valida** (5 alternativas diferentes, 4 "porques", sem "todas as anteriores"), **sorteia as letras** de forma sempre igual para a mesma questão e **monta o comentário** de cada alternativa. Também mostra se a certa está ficando sempre a mais longa ou sempre na mesma letra, vício que deixaria o treino enganoso.
-- Formato de cada tema: `{ "disciplina": "TI", "assunto": "LGPD", "prefixo": "lgpd", "tags": [...], "questoes": [ { "enunciado", "certa", "erradas": [4], "explicacao", "porques": [4], "dificuldade" } ] }`. O `assunto` deve ser o mesmo nome usado em `data/mapa-temas.json` para o botão da aula achar as questões.
+- Formato de cada tema: `{ "disciplina": "TI", "assunto": "LGPD", "prefixo": "lgpd", "tags": [...], "questoes": [ { "enunciado", "certa", "erradas": [4], "explicacao", "porques": [4], "dificuldade", "tags" } ] }`. O `assunto` deve ser o mesmo nome usado em `data/mapa-temas.json` para o botão da aula achar as questões, e as `tags` de cada questão ajudam a achar o tema certo (por exemplo, `crase`).
 - **Acrescente sempre no fim** do arquivo e não reordene: o id (`ia-lgpd-003`) guarda o seu histórico.
+- Para um **tema novo**, crie outro arquivo em `data/ia/` com um `prefixo` que ainda não exista, rode os dois comandos acima e, se quiser que um botão de aula abra esse tema, acrescente uma regra na lista `REGRAS` de `scripts/gerar-mapa-temas.js`.
+- Escreva a alternativa certa **sem ser sempre a mais longa**: o script mostra, ao rodar, em quantos % das questões a certa é a mais comprida (o esperado é perto de 20%). Se passar muito disso, o treino fica enganoso.
 - Todas ganham o selo "Gerada por IA: confira com o material oficial". Use ⚑ para marcar as que parecerem erradas.
 - `node scripts/montar-questoes-ia.js --cego prova.json` exporta as questões **sem gabarito**, para alguém (ou outra IA) responder às cegas e você comparar.
 
@@ -97,9 +119,9 @@ Se preferir, escreva direto em `data/questoes-ia.json` (troque `versao` a cada e
 
 ### Botões nas aulas do cronograma
 - **📝 Praticar questões (N):** abre a aba Questões já filtrada pelo tema da aula, com uma faixa "Tema da aula". O número é quantas questões existem.
-  - Contorno **cheio**: há questões daquele tema.
-  - Contorno **tracejado**: não há do tema, então abre o assunto geral ou um "tema próximo" (por exemplo, História de MT abre as de Humanas do ENEM). A faixa avisa o que está sendo mostrado.
-  - **Sem questões ainda:** o banco não tem nada daquele tema (hoje: DevOps, ITIL, COBIT, Legislação, entre outros). Quando você acrescentar questões desse assunto, o botão passa a funcionar.
+  - Contorno **cheio**: há questões daquele tema. Hoje é o caso de **todas** as aulas do cronograma.
+  - Contorno **tracejado**: caso não haja questões do tema, então abre o assunto geral ou um "tema próximo" (por exemplo, as de Humanas do ENEM no lugar de um tema de História). A faixa avisa o que está sendo mostrado. Aparece se você incluir no cronograma uma aula de um tema ainda sem questões.
+  - **Sem questões ainda:** o banco não tem nada daquele tema. Quando você acrescentar questões desse assunto, o botão passa a funcionar.
 - **🎯 Gerar as 10 questões de hoje** (no Bloco 4): monta 10 questões de TI revezando entre os temas das aulas do dia. Prefere as que você ainda não respondeu e depois as que errou. O conjunto do dia fica salvo; **🔄 Gerar outras 10** sorteia outro. Se o dia não tiver questões do tema, completa com TI em geral e avisa.
 - **📕 Caderno de erros** e **⏱️ Fazer o simulado** (já com a disciplina e a quantidade do item).
 

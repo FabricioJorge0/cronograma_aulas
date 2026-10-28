@@ -1,0 +1,551 @@
+{
+ "disciplina": "TI",
+ "assunto": "DevOps",
+ "prefixo": "devops2",
+ "tags": [
+  "devops",
+  "ci/cd",
+  "docker",
+  "kubernetes"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Na integração contínua (CI), os desenvolvedores:",
+   "certa": "integram o código ao repositório com frequência, com build e testes automáticos",
+   "erradas": [
+    "entregam o código completo apenas no fim do projeto, depois de meses de trabalho isolado",
+    "dispensam os testes automáticos, que são feitos pela equipe de produção",
+    "trabalham em ramos separados por semestre, unindo-os só na versão final",
+    "esperam a aprovação do cliente para cada commit antes de gravá-lo"
+   ],
+   "explicacao": "A CI consiste em integrar mudanças ao repositório compartilhado várias vezes ao dia, com build e testes executados automaticamente a cada integração, para detectar cedo os erros de integração.",
+   "porques": [
+    "A CI incentiva integrações pequenas e frequentes.",
+    "Os testes automáticos são parte central da CI.",
+    "Ramos longos aumentam o risco de conflitos, o oposto da CI.",
+    "A CI não depende da aprovação do cliente a cada commit."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "ci/cd",
+    "integração contínua",
+    "pipeline"
+   ]
+  },
+  {
+   "enunciado": "A diferença entre entrega contínua e implantação contínua é que, na entrega contínua:",
+   "certa": "o código fica sempre pronto para produção, mas a implantação exige uma aprovação manual",
+   "erradas": [
+    "toda mudança aprovada nos testes vai automaticamente para a produção, sem nenhuma intervenção",
+    "o código só é gerado uma vez por ano, em pacotes fechados",
+    "não existem testes automáticos, e as validações são feitas só pelo usuário final",
+    "a implantação é feita sempre pelo desenvolvedor, direto no servidor de produção"
+   ],
+   "explicacao": "Na entrega contínua (continuous delivery), cada versão aprovada fica pronta para ir à produção, mas a decisão de publicar é humana. Na implantação contínua (continuous deployment), a publicação é automática.",
+   "porques": [
+    "Isso descreve a implantação contínua.",
+    "A entrega contínua gera versões com frequência.",
+    "A entrega contínua tem testes automáticos.",
+    "A prática recomendada é automatizar a implantação."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ci/cd",
+    "integração contínua",
+    "pipeline"
+   ]
+  },
+  {
+   "enunciado": "Um pipeline de CI/CD costuma ter, nessa ordem, as etapas de:",
+   "certa": "build, testes, empacotamento e implantação",
+   "erradas": [
+    "implantação, testes, build e planejamento",
+    "testes, implantação, codificação e entrega",
+    "documentação, venda, build e implantação",
+    "implantação, build, empacotamento e testes finais"
+   ],
+   "explicacao": "O pipeline típico compila o código (build), executa os testes, empacota o artefato (por exemplo, uma imagem de contêiner) e o implanta em ambientes como homologação e produção.",
+   "porques": [
+    "A implantação vem depois dos testes, e não antes.",
+    "A implantação é a última etapa, e não a segunda.",
+    "Venda e documentação não são etapas do pipeline.",
+    "Testar depois de implantar inverte a lógica do pipeline."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ci/cd",
+    "integração contínua",
+    "pipeline"
+   ]
+  },
+  {
+   "enunciado": "O Jenkins é uma ferramenta muito usada para:",
+   "certa": "automatizar build, testes e implantação em pipelines",
+   "erradas": [
+    "capturar e analisar pacotes na rede, como o Wireshark",
+    "varrer portas abertas de servidores, como o Nmap",
+    "testar invasões com exploits, como o Metasploit",
+    "gerenciar planilhas e documentos de escritório"
+   ],
+   "explicacao": "O Jenkins é um servidor de automação de código aberto, muito usado para criar pipelines de CI/CD. Wireshark, Nmap e Metasploit são ferramentas de análise de redes e de segurança.",
+   "porques": [
+    "Essa função é a do Wireshark.",
+    "Essa função é a do Nmap.",
+    "Essa função é a do Metasploit.",
+    "O Jenkins não é uma suíte de escritório."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "ci/cd",
+    "integração contínua",
+    "pipeline"
+   ]
+  },
+  {
+   "enunciado": "No DevSecOps, o princípio 'shift left' significa:",
+   "certa": "antecipar a segurança para as etapas iniciais do desenvolvimento",
+   "erradas": [
+    "deixar os testes de segurança para depois da entrada em produção",
+    "transferir toda a responsabilidade de segurança para a equipe de redes",
+    "eliminar os testes automatizados para acelerar as entregas",
+    "concentrar a segurança só no firewall da borda"
+   ],
+   "explicacao": "O 'shift left' propõe tratar a segurança desde o início, com análise estática (SAST), verificação de dependências e testes no pipeline, pois corrigir falhas cedo é mais barato.",
+   "porques": [
+    "Isso é o oposto de antecipar.",
+    "No DevSecOps, a segurança é responsabilidade compartilhada.",
+    "Os testes automatizados são a base do DevSecOps.",
+    "A segurança deve estar em várias camadas, e não só no firewall."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ci/cd",
+    "integração contínua",
+    "pipeline",
+    "devsecops"
+   ]
+  },
+  {
+   "enunciado": "Em uma implantação, o rollback consiste em:",
+   "certa": "voltar à versão anterior estável após uma falha",
+   "erradas": [
+    "acelerar a nova versão para chegar a todos os usuários de uma vez",
+    "apagar o repositório de código e recomeçar o projeto",
+    "mudar o nome da versão sem alterar o código em produção",
+    "migrar o sistema para outro provedor de nuvem sem testes"
+   ],
+   "explicacao": "O rollback desfaz uma implantação problemática, restaurando a versão anterior. Pipelines maduros automatizam essa volta para reduzir o tempo de indisponibilidade.",
+   "porques": [
+    "O rollback faz o contrário de acelerar.",
+    "O repositório não é apagado.",
+    "O rollback restaura o código anterior.",
+    "A migração de provedor é outra operação."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "ci/cd",
+    "integração contínua",
+    "pipeline"
+   ]
+  },
+  {
+   "enunciado": "Na estratégia de implantação blue-green, a organização:",
+   "certa": "mantém dois ambientes idênticos e alterna o tráfego do antigo para o novo",
+   "erradas": [
+    "divide os usuários por região e mantém a versão antiga para sempre",
+    "libera a nova versão para uma pequena parcela de usuários e a amplia aos poucos",
+    "desliga o sistema durante a madrugada para trocar os arquivos",
+    "instala a nova versão diretamente sobre o ambiente de produção"
+   ],
+   "explicacao": "No blue-green, o ambiente ativo (blue) segue em operação enquanto a nova versão é preparada no outro (green). Ao final, o tráfego é redirecionado, e a volta é simples se houver falha. A liberação gradual para poucos usuários é o canary.",
+   "porques": [
+    "Não se trata de divisão por região.",
+    "Essa é a estratégia canary.",
+    "Não há parada programada no blue-green.",
+    "Instalar sobre a produção é a abordagem mais arriscada."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "ci/cd",
+    "integração contínua",
+    "pipeline"
+   ]
+  },
+  {
+   "enunciado": "A diferença principal entre um contêiner e uma máquina virtual é que o contêiner:",
+   "certa": "compartilha o kernel do sistema operacional do host, sendo mais leve",
+   "erradas": [
+    "inclui um sistema operacional completo e seu próprio kernel em cada instância",
+    "só funciona com hardware dedicado, sem uso de hipervisor",
+    "não pode isolar processos nem recursos de outras aplicações",
+    "exige reiniciar o computador a cada vez que é criado"
+   ],
+   "explicacao": "Contêineres usam o kernel do host e isolam processos com recursos do Linux (namespaces e cgroups), por isso iniciam rápido e consomem menos recursos. A VM executa um SO convidado completo sobre um hipervisor.",
+   "porques": [
+    "Isso descreve uma máquina virtual.",
+    "O contêiner roda em hardware comum.",
+    "O contêiner isola processos e recursos.",
+    "Contêineres iniciam em segundos, sem reiniciar o host."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "docker",
+    "container",
+    "imagem"
+   ]
+  },
+  {
+   "enunciado": "No Docker, um Dockerfile é:",
+   "certa": "um arquivo de texto com instruções para construir uma imagem",
+   "erradas": [
+    "um contêiner em execução, com os processos de uma aplicação",
+    "um repositório público onde ficam as imagens dos usuários",
+    "um comando para listar os contêineres da máquina",
+    "um volume que guarda de forma permanente os dados de um banco"
+   ],
+   "explicacao": "O Dockerfile descreve, passo a passo, como montar uma imagem: imagem base (FROM), arquivos copiados (COPY), comandos (RUN) e o comando de inicialização (CMD ou ENTRYPOINT).",
+   "porques": [
+    "O contêiner é a instância de uma imagem, e não o Dockerfile.",
+    "O repositório de imagens é o Docker Hub, por exemplo.",
+    "A listagem é feita pelo comando docker ps.",
+    "Os volumes são outro recurso do Docker."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "docker",
+    "container",
+    "imagem"
+   ]
+  },
+  {
+   "enunciado": "No Docker, a relação entre imagem e contêiner é que a imagem é:",
+   "certa": "um modelo somente leitura, e o contêiner é a sua instância em execução",
+   "erradas": [
+    "uma instância em execução, e o contêiner é um modelo somente leitura",
+    "um tipo de máquina virtual, e o contêiner é um sistema operacional completo",
+    "um arquivo de configuração do host, e o contêiner é um banco de dados",
+    "um volume de dados, e o contêiner é um diretório de rede"
+   ],
+   "explicacao": "A imagem é um pacote em camadas, imutável, com o código e as dependências. Cada contêiner é criado a partir de uma imagem e acrescenta uma camada gravável.",
+   "porques": [
+    "Os papéis estão invertidos.",
+    "A imagem não é uma VM.",
+    "A imagem não é um arquivo de configuração do host.",
+    "Imagem e contêiner não são volume e diretório."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "docker",
+    "container",
+    "imagem"
+   ]
+  },
+  {
+   "enunciado": "No ecossistema Docker, o Docker Hub é:",
+   "certa": "um registro onde se publicam e baixam imagens de contêineres",
+   "erradas": [
+    "um programa que cria máquinas virtuais com hipervisor",
+    "uma linguagem de programação para descrever infraestrutura",
+    "um sistema de arquivos distribuído para grandes volumes de dados",
+    "um firewall para proteger os contêineres de ataques externos"
+   ],
+   "explicacao": "O Docker Hub é o registro público padrão de imagens: nele há imagens oficiais (como nginx, postgres e python) e imagens de usuários. Empresas também usam registros privados.",
+   "porques": [
+    "O Docker Hub não cria VMs.",
+    "Ele não é uma linguagem de programação.",
+    "Ele não é um sistema de arquivos distribuído.",
+    "Ele não é um firewall."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "docker",
+    "container",
+    "imagem"
+   ]
+  },
+  {
+   "enunciado": "No Docker, os volumes servem principalmente para:",
+   "certa": "persistir dados fora do ciclo de vida do contêiner",
+   "erradas": [
+    "limitar a quantidade de memória que o contêiner pode usar",
+    "criar uma rede virtual entre contêineres de hosts diferentes",
+    "criptografar todo o tráfego entre o contêiner e a internet",
+    "reduzir o tamanho da imagem, removendo camadas antigas"
+   ],
+   "explicacao": "O sistema de arquivos de um contêiner é descartado quando ele é removido. Os volumes guardam dados, como os de um banco, em área gerenciada fora do contêiner, e podem ser compartilhados.",
+   "porques": [
+    "O limite de memória é feito com opções de execução.",
+    "Redes são outro recurso do Docker.",
+    "Os volumes não criptografam tráfego.",
+    "Os volumes não reduzem imagens."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "docker",
+    "container",
+    "imagem"
+   ]
+  },
+  {
+   "enunciado": "O comando 'docker run nginx' faz o seguinte:",
+   "certa": "cria e inicia um contêiner a partir da imagem nginx",
+   "erradas": [
+    "apaga todas as imagens do computador que usam o nginx",
+    "lista as imagens que já foram baixadas da internet",
+    "constrói uma nova imagem a partir de um Dockerfile",
+    "para todos os contêineres que estão em execução"
+   ],
+   "explicacao": "O docker run cria um contêiner a partir da imagem informada e o inicia, baixando a imagem do registro se ela não existir localmente. O docker rmi remove imagens, docker images as lista, docker build constrói e docker stop interrompe.",
+   "porques": [
+    "A remoção de imagens é feita com docker rmi.",
+    "A listagem é feita com docker images.",
+    "A construção é feita com docker build.",
+    "A parada é feita com docker stop."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "docker",
+    "container",
+    "imagem"
+   ]
+  },
+  {
+   "enunciado": "O Docker Compose é usado para:",
+   "certa": "definir e executar aplicações de vários contêineres",
+   "erradas": [
+    "monitorar o uso de CPU de todos os servidores físicos",
+    "compilar código-fonte em Java e gerar arquivos executáveis",
+    "versionar o código-fonte em um repositório distribuído",
+    "criar certificados digitais para sites e aplicativos"
+   ],
+   "explicacao": "No Compose, um arquivo docker-compose.yml descreve serviços (aplicação, banco, cache), redes e volumes, e com um só comando sobe todo o conjunto, o que é útil em desenvolvimento e testes.",
+   "porques": [
+    "O monitoramento é feito por outras ferramentas.",
+    "Compilar Java é função de ferramentas como Maven.",
+    "O versionamento é feito pelo Git.",
+    "Certificados são emitidos por autoridades certificadoras."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "docker",
+    "container",
+    "imagem"
+   ]
+  },
+  {
+   "enunciado": "No Linux, o isolamento e a limitação de recursos dos contêineres são obtidos principalmente com:",
+   "certa": "namespaces, que isolam, e cgroups, que limitam os recursos",
+   "erradas": [
+    "hipervisores de tipo 1, instalados diretamente sobre o hardware",
+    "firewalls de borda, que bloqueiam a rede externa",
+    "discos virtuais criptografados, um por contêiner",
+    "sistemas de arquivos distribuídos, com réplicas na nuvem pública"
+   ],
+   "explicacao": "Namespaces dão a cada contêiner uma visão própria de processos, rede e sistema de arquivos. Os cgroups limitam e medem o uso de CPU, memória e E/S. São recursos do kernel que o Docker utiliza.",
+   "porques": [
+    "Hipervisores são usados em máquinas virtuais.",
+    "Firewalls não fornecem o isolamento de processos.",
+    "Não há disco criptografado dedicado a cada contêiner.",
+    "Sistemas distribuídos não são a base do isolamento."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "docker",
+    "container",
+    "imagem"
+   ]
+  },
+  {
+   "enunciado": "No Kubernetes, o pod é:",
+   "certa": "a menor unidade implantável, com um ou mais contêineres",
+   "erradas": [
+    "o servidor físico em que o cluster é instalado",
+    "o conjunto de todas as imagens guardadas no registro",
+    "o arquivo YAML que define as regras do firewall",
+    "a ferramenta de linha de comando para controlar o cluster"
+   ],
+   "explicacao": "Um pod agrupa contêineres que precisam trabalhar juntos: eles dividem o mesmo endereço IP, a rede e os volumes. O kubectl é a ferramenta de linha de comando, e os nós são as máquinas do cluster.",
+   "porques": [
+    "O servidor físico ou virtual é o nó (node).",
+    "As imagens ficam em um registro, e não no pod.",
+    "O YAML é um arquivo de definição, e não o pod.",
+    "A ferramenta de linha de comando é o kubectl."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "kubernetes",
+    "pod",
+    "cluster",
+    "orquestração"
+   ]
+  },
+  {
+   "enunciado": "O objeto Deployment, no Kubernetes, é usado para:",
+   "certa": "gerenciar as réplicas de pods e suas atualizações",
+   "erradas": [
+    "guardar senhas e chaves de forma criptografada no cluster",
+    "expor o pod à internet com um balanceador de carga",
+    "armazenar dados permanentes de bancos de dados",
+    "isolar logicamente os recursos de equipes diferentes"
+   ],
+   "explicacao": "O Deployment declara o estado desejado (imagem, número de réplicas) e o Kubernetes o mantém, recriando pods que falharem e atualizando a versão aos poucos, com a possibilidade de reverter.",
+   "porques": [
+    "Os dados sensíveis ficam em Secrets.",
+    "A exposição é feita por Service ou Ingress.",
+    "Os dados permanentes usam volumes persistentes.",
+    "O isolamento lógico é feito por namespaces."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "kubernetes",
+    "pod",
+    "cluster",
+    "orquestração"
+   ]
+  },
+  {
+   "enunciado": "O objeto Service, no Kubernetes, tem a função de:",
+   "certa": "oferecer um endereço estável e balanceamento para pods",
+   "erradas": [
+    "construir as imagens de contêiner a partir do código-fonte",
+    "armazenar o estado do cluster em um banco chave-valor",
+    "alocar cada pod a um nó, conforme os recursos disponíveis",
+    "escalar automaticamente o número de pods pelo uso de CPU"
+   ],
+   "explicacao": "Como os pods são efêmeros e mudam de IP, o Service fornece um nome DNS e um IP fixos e distribui as requisições entre os pods. A construção de imagens não é atribuição do Kubernetes.",
+   "porques": [
+    "A construção é feita por ferramentas de build.",
+    "O estado do cluster fica no etcd.",
+    "A alocação é feita pelo scheduler.",
+    "A escala automática é feita pelo HPA."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "kubernetes",
+    "pod",
+    "cluster",
+    "orquestração"
+   ]
+  },
+  {
+   "enunciado": "No Kubernetes, o etcd é:",
+   "certa": "um banco chave-valor com o estado do cluster",
+   "erradas": [
+    "o agente executado em cada nó para iniciar os contêineres",
+    "a ferramenta que balanceia o tráfego externo para os pods",
+    "o componente que decide em qual nó um pod será executado",
+    "o repositório em que se guardam as imagens de contêiner"
+   ],
+   "explicacao": "O etcd é o armazenamento consistente e distribuído do plano de controle, onde ficam os objetos do cluster. O kubelet é o agente de cada nó, e o scheduler escolhe o nó de cada pod.",
+   "porques": [
+    "Esse é o papel do kubelet.",
+    "O balanceamento é feito por Service e Ingress.",
+    "Essa é a função do scheduler.",
+    "As imagens ficam em um registro."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "kubernetes",
+    "pod",
+    "cluster",
+    "orquestração"
+   ]
+  },
+  {
+   "enunciado": "O kubelet é o componente que:",
+   "certa": "roda em cada nó e mantém os contêineres dos pods ativos",
+   "erradas": [
+    "guarda o estado global do cluster em um banco chave-valor",
+    "decide em qual nó cada pod novo deve ser executado",
+    "expõe a API REST para os usuários e os componentes",
+    "cria as imagens e as publica no registro"
+   ],
+   "explicacao": "O kubelet é o agente que se comunica com o plano de controle, recebe as especificações dos pods e acompanha a execução dos contêineres no nó, relatando o seu estado.",
+   "porques": [
+    "Isso é feito pelo etcd.",
+    "Isso é feito pelo scheduler.",
+    "Isso é feito pelo API server.",
+    "Criar e publicar imagens não é função do kubelet."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "kubernetes",
+    "pod",
+    "cluster",
+    "orquestração"
+   ]
+  },
+  {
+   "enunciado": "O HPA (Horizontal Pod Autoscaler) do Kubernetes:",
+   "certa": "ajusta o número de réplicas de pods conforme métricas, como a CPU",
+   "erradas": [
+    "aumenta a capacidade de CPU de cada pod sem alterar o número de réplicas",
+    "cria novos nós do cluster no provedor de nuvem de forma manual",
+    "apaga todos os pods quando o tráfego cai a zero por tempo indefinido",
+    "copia os dados dos volumes para outro cluster todos os dias"
+   ],
+   "explicacao": "O HPA escala horizontalmente: aumenta ou reduz o número de pods conforme a carga, mantendo o desempenho com o uso eficiente de recursos. Aumentar o tamanho de cada pod seria escala vertical.",
+   "porques": [
+    "Isso seria escala vertical.",
+    "O HPA não cria nós; isso é papel do cluster autoscaler.",
+    "O HPA não apaga todos os pods por padrão.",
+    "O HPA não faz cópias de dados."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "kubernetes",
+    "pod",
+    "cluster",
+    "orquestração"
+   ]
+  },
+  {
+   "enunciado": "No Kubernetes, os namespaces servem para:",
+   "certa": "separar logicamente recursos e equipes no mesmo cluster",
+   "erradas": [
+    "criar clusters independentes em datacenters diferentes",
+    "cifrar o tráfego entre os nós do cluster",
+    "substituir o uso de pods por máquinas virtuais",
+    "armazenar as imagens dos contêineres de forma permanente"
+   ],
+   "explicacao": "Os namespaces dividem o cluster em ambientes lógicos (por exemplo, dev, homologação e produção) com nomes, cotas e permissões próprias, sem a necessidade de clusters separados.",
+   "porques": [
+    "Eles não criam clusters.",
+    "A cifragem é outro recurso.",
+    "Eles não substituem pods.",
+    "As imagens ficam em um registro."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "kubernetes",
+    "pod",
+    "cluster",
+    "orquestração"
+   ]
+  },
+  {
+   "enunciado": "Em relação a ConfigMap e Secret, no Kubernetes:",
+   "certa": "o ConfigMap guarda configurações, e o Secret, dados sensíveis",
+   "erradas": [
+    "o ConfigMap guarda senhas, e o Secret, as configurações de log",
+    "ambos guardam apenas as imagens usadas pelo cluster",
+    "o ConfigMap guarda o código, e o Secret, os binários compilados",
+    "ambos criam automaticamente novos pods para cada acesso"
+   ],
+   "explicacao": "ConfigMap e Secret separam a configuração do código da aplicação. O Secret é destinado a dados confidenciais, mas por padrão só está codificado em base64, e a criptografia em repouso precisa ser habilitada.",
+   "porques": [
+    "Os papéis estão trocados.",
+    "Eles não guardam imagens.",
+    "Eles não guardam código nem binários.",
+    "Eles não criam pods."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "kubernetes",
+    "pod",
+    "cluster",
+    "orquestração"
+   ]
+  }
+ ]
+}

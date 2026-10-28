@@ -1,0 +1,157 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptreg2",
+ "tags": [
+  "regência"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Assinale a alternativa em que a regência do verbo 'assistir', no sentido de 'ver', segue a norma-padrão.",
+   "certa": "Assistimos ao filme ontem à noite.",
+   "erradas": [
+    "Assistimos o filme ontem à noite.",
+    "Assistimos de filme ontem à noite.",
+    "Assistimos em filme ontem à noite.",
+    "Assistimos com o filme ontem à noite."
+   ],
+   "explicacao": "'Assistir', no sentido de ver, é transitivo indireto e pede a preposição 'a': 'assistir ao filme'. No sentido de prestar auxílio, é transitivo direto: 'o médico assistiu o paciente'.",
+   "porques": [
+    "Na norma-padrão, o verbo pede a preposição 'a'.",
+    "Não se usa a preposição 'de' com 'assistir'.",
+    "Não se usa a preposição 'em' com 'assistir'.",
+    "Não se usa a preposição 'com' com 'assistir'."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "regência"
+   ]
+  },
+  {
+   "enunciado": "Assinale a frase em que o verbo 'preferir' está empregado conforme a norma-padrão.",
+   "certa": "Prefiro estudar a perder tempo com distrações.",
+   "erradas": [
+    "Prefiro mais estudar do que perder tempo com distrações.",
+    "Prefiro estudar do que perder tempo com distrações.",
+    "Prefiro muito mais estudar que perder tempo com distrações.",
+    "Prefiro estudar ao invés de perder tempo com distrações."
+   ],
+   "explicacao": "'Preferir' pede a preposição 'a' e dispensa 'mais', 'do que' e 'que'. Assim: 'prefiro estudar a perder tempo'.",
+   "porques": [
+    "Não se usa 'mais' com 'preferir'.",
+    "Não se usa 'do que' com 'preferir'.",
+    "Não se usa 'muito mais... que' com 'preferir'.",
+    "'Ao invés de' significa 'ao contrário de', e não 'em vez de'."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "regência"
+   ]
+  },
+  {
+   "enunciado": "No sentido de 'almejar', o verbo 'aspirar' é transitivo indireto. Assim, está de acordo com a norma-padrão a frase:",
+   "certa": "Os candidatos aspiram ao cargo de analista.",
+   "erradas": [
+    "Os candidatos aspiram o cargo de analista.",
+    "Os candidatos aspiram de o cargo de analista.",
+    "Os candidatos aspiram em um cargo de analista.",
+    "Os candidatos aspiram por o cargo de analista."
+   ],
+   "explicacao": "'Aspirar a' = desejar ('aspirar ao cargo'). Já 'aspirar', no sentido de inalar, é transitivo direto: 'aspirar o ar'.",
+   "porques": [
+    "No sentido de almejar, o verbo pede 'a'.",
+    "A preposição 'de' não é a regida pelo verbo.",
+    "A preposição 'em' não é a regida pelo verbo.",
+    "A preposição 'por' não é a regida pelo verbo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "regência"
+   ]
+  },
+  {
+   "enunciado": "O verbo 'obedecer' é transitivo indireto. Assinale a alternativa que o emprega de acordo com a norma-padrão.",
+   "certa": "Os servidores obedecem às normas do órgão.",
+   "erradas": [
+    "Os servidores obedecem as normas do órgão.",
+    "Os servidores obedecem de as normas do órgão.",
+    "Os servidores obedecem com as normas do órgão.",
+    "Os servidores obedecem sobre as normas do órgão."
+   ],
+   "explicacao": "'Obedecer' pede a preposição 'a': 'obedecer às normas' (a + as). O mesmo ocorre com 'desobedecer'.",
+   "porques": [
+    "Falta a preposição 'a' e a crase.",
+    "A preposição 'de' não é a regida.",
+    "A preposição 'com' não é a regida.",
+    "A preposição 'sobre' não é a regida."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "regência"
+   ]
+  },
+  {
+   "enunciado": "Segundo a norma-padrão, o verbo 'chegar', indicando destino, rege a preposição 'a'. Assinale a alternativa correta.",
+   "certa": "Chegamos a Cuiabá pela manhã.",
+   "erradas": [
+    "Chegamos em Cuiabá pela manhã.",
+    "Chegamos de Cuiabá pela manhã.",
+    "Chegamos para Cuiabá pela manhã.",
+    "Chegamos por Cuiabá pela manhã."
+   ],
+   "explicacao": "Verbos de movimento, como 'ir' e 'chegar', pedem 'a' para indicar o destino: 'chegamos a Cuiabá'. O uso de 'em' é muito comum na fala, mas não é o indicado pela norma-padrão.",
+   "porques": [
+    "'Em' é comum na fala, mas a norma indica 'a'.",
+    "'De' indica origem.",
+    "'Para' não é a preposição indicada pela norma.",
+    "'Por' indica trajeto."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "regência"
+   ]
+  },
+  {
+   "enunciado": "No sentido de 'acarretar', o verbo 'implicar' é transitivo direto. Assinale a alternativa correta.",
+   "certa": "A decisão implica mudanças importantes no cronograma.",
+   "erradas": [
+    "A decisão implica em mudanças importantes no cronograma.",
+    "A decisão implica de mudanças importantes no cronograma.",
+    "A decisão implica com mudanças importantes no cronograma.",
+    "A decisão implica a mudanças importantes no cronograma."
+   ],
+   "explicacao": "'Implicar', no sentido de acarretar, não pede preposição: 'a decisão implica mudanças'. O uso de 'em' é comum, mas é indicado como desvio pela norma-padrão. Com o sentido de 'ter implicância', pede 'com': 'implicar com alguém'.",
+   "porques": [
+    "O verbo, nesse sentido, dispensa preposição.",
+    "A preposição 'de' não é regida.",
+    "'Implicar com' tem sentido de 'ter implicância'.",
+    "A preposição 'a' não é regida nesse sentido."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "regência"
+   ]
+  },
+  {
+   "enunciado": "O verbo 'namorar' é transitivo direto. Assinale a alternativa que o emprega conforme a norma-padrão.",
+   "certa": "Ele namora a filha do vizinho há dois anos.",
+   "erradas": [
+    "Ele namora com a filha do vizinho há dois anos.",
+    "Ele namora de a filha do vizinho há dois anos.",
+    "Ele namora à filha do vizinho há dois anos.",
+    "Ele namora para a filha do vizinho há dois anos."
+   ],
+   "explicacao": "'Namorar' não pede preposição: 'namorar alguém'. O uso de 'com' é comum na fala, mas não é o previsto pela norma-padrão.",
+   "porques": [
+    "O verbo, na norma-padrão, dispensa 'com'.",
+    "A preposição 'de' não é regida.",
+    "A preposição 'a' não é regida.",
+    "A preposição 'para' não é regida."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "regência"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "disciplina": "TI",
+ "assunto": "IoT e Edge",
+ "prefixo": "iot2",
+ "tags": [
+  "iot",
+  "internet das coisas",
+  "edge",
+  "sensor"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Na arquitetura básica da Internet das Coisas (IoT), as camadas costumam ser:",
+   "certa": "sensores e atuadores, gateway e nuvem",
+   "erradas": [
+    "servidor, impressora e mouse, sem camada de rede",
+    "banco de dados, planilha e editor de texto",
+    "firewall, antivírus e roteador, sem sensores",
+    "teclado, monitor e gabinete, na mesma máquina"
+   ],
+   "explicacao": "Os sensores coletam dados do ambiente, o gateway conecta os dispositivos à internet e pode pré-processar os dados, e a nuvem armazena e analisa as informações, com possível ação de volta pelos atuadores.",
+   "porques": [
+    "Esses itens não formam uma arquitetura de IoT.",
+    "Banco de dados e planilha não são camadas de IoT.",
+    "Segurança e rede não substituem sensores.",
+    "Esses componentes não definem a arquitetura."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "iot",
+    "internet das coisas",
+    "edge",
+    "sensor"
+   ]
+  },
+  {
+   "enunciado": "O gateway, em uma solução de IoT, tem a função de:",
+   "certa": "conectar os dispositivos locais à rede e filtrar dados antes do envio",
+   "erradas": [
+    "gerar a energia necessária para o funcionamento de todos os sensores",
+    "substituir os sensores, medindo os dados no lugar deles",
+    "armazenar de forma permanente todos os dados do planeta",
+    "fabricar os chips usados nos dispositivos de IoT"
+   ],
+   "explicacao": "O gateway faz a ponte entre protocolos locais (como Zigbee, Bluetooth e LoRa) e a internet, podendo tratar os dados na borda, o que reduz o tráfego e a latência.",
+   "porques": [
+    "O gateway não é fonte de energia.",
+    "Ele não substitui os sensores.",
+    "O armazenamento permanente é função da nuvem.",
+    "O gateway não fabrica chips."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "iot",
+    "internet das coisas",
+    "edge",
+    "sensor"
+   ]
+  },
+  {
+   "enunciado": "O MQTT, muito usado em IoT, é um protocolo:",
+   "certa": "leve, do tipo publish/subscribe, para dispositivos com poucos recursos",
+   "erradas": [
+    "de transferência de arquivos grandes, sem uso em dispositivos pequenos",
+    "de e-mail, usado para trocar mensagens entre pessoas",
+    "de criptografia de disco, aplicado em servidores de arquivos",
+    "de roteamento de pacotes entre sistemas autônomos da internet"
+   ],
+   "explicacao": "No MQTT, os dispositivos publicam mensagens em tópicos em um broker, e os interessados assinam esses tópicos. O protocolo é simples e econômico, bom para redes instáveis e de baixa banda.",
+   "porques": [
+    "O MQTT é usado para mensagens pequenas.",
+    "E-mail usa SMTP, IMAP e POP3.",
+    "A criptografia de disco é outra tecnologia.",
+    "O roteamento entre sistemas autônomos é feito pelo BGP."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "iot",
+    "internet das coisas",
+    "edge",
+    "sensor"
+   ]
+  },
+  {
+   "enunciado": "A principal vantagem da computação de borda (edge computing) em IoT é:",
+   "certa": "processar os dados perto da fonte, reduzindo latência e tráfego",
+   "erradas": [
+    "eliminar totalmente a necessidade de sensores e de redes de comunicação",
+    "enviar todos os dados brutos à nuvem, sem nenhum filtro",
+    "aumentar a distância entre o sensor e o processamento",
+    "tornar os dispositivos incompatíveis com a nuvem"
+   ],
+   "explicacao": "Ao processar na borda, a resposta é mais rápida, o que é essencial em casos como veículos autônomos e controle industrial, e menos dados trafegam, o que economiza banda e custos.",
+   "porques": [
+    "A borda continua dependendo de sensores e de redes.",
+    "O objetivo é justamente filtrar antes de enviar.",
+    "A borda aproxima o processamento, e não o afasta.",
+    "A borda complementa a nuvem."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "iot",
+    "internet das coisas",
+    "edge",
+    "sensor"
+   ]
+  },
+  {
+   "enunciado": "Um atuador, em um sistema de IoT, é o componente que:",
+   "certa": "converte um comando em ação física, como abrir uma válvula",
+   "erradas": [
+    "mede temperatura, umidade ou movimento do ambiente",
+    "armazena, na nuvem, o histórico de leituras de todos os sensores",
+    "protege a rede contra invasões de pessoas não autorizadas",
+    "traduz nomes de domínio em endereços IP"
+   ],
+   "explicacao": "Sensores medem o ambiente, e atuadores executam ações sobre ele, como abrir portas ou ligar bombas. O DNS traduz nomes em IPs, e o firewall protege a rede.",
+   "porques": [
+    "Isso descreve um sensor.",
+    "O armazenamento é função da nuvem.",
+    "Isso descreve um firewall.",
+    "Isso descreve o DNS."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "iot",
+    "internet das coisas",
+    "edge",
+    "sensor"
+   ]
+  },
+  {
+   "enunciado": "Entre as boas práticas de segurança em dispositivos IoT, estão:",
+   "certa": "trocar as senhas padrão e manter o firmware atualizado",
+   "erradas": [
+    "manter as senhas de fábrica, para facilitar o acesso do usuário",
+    "desativar as atualizações de firmware, para evitar falhas",
+    "expor todos os dispositivos diretamente à internet",
+    "usar um único login para todos os dispositivos da empresa"
+   ],
+   "explicacao": "Senhas padrão e firmware desatualizado são causas comuns de invasões, como as da botnet Mirai. Recomenda-se também a segmentação da rede e a criptografia das comunicações.",
+   "porques": [
+    "Senhas de fábrica são um risco.",
+    "As atualizações corrigem vulnerabilidades.",
+    "A exposição direta aumenta o risco.",
+    "Credenciais compartilhadas ampliam o impacto de uma invasão."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "iot",
+    "internet das coisas",
+    "edge",
+    "sensor"
+   ]
+  },
+  {
+   "enunciado": "A tecnologia LoRaWAN é característica de redes LPWAN, que oferecem:",
+   "certa": "longo alcance e baixo consumo de energia, com baixa taxa de dados",
+   "erradas": [
+    "alta velocidade, em curtas distâncias, com alto consumo",
+    "transmissão de vídeo em alta definição para grandes públicos",
+    "conexão apenas por cabos de fibra óptica enterrados",
+    "alcance de poucos metros, só dentro de uma sala ou de um laboratório"
+   ],
+   "explicacao": "As redes LPWAN, como LoRaWAN, atendem sensores que enviam pequenas quantidades de dados por longas distâncias e funcionam por anos com bateria, como na agricultura e nas cidades inteligentes.",
+   "porques": [
+    "Essa descrição é a de redes de alta velocidade.",
+    "As LPWAN não servem a vídeo em HD.",
+    "As LPWAN são sem fio.",
+    "Seu alcance chega a quilômetros."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "iot",
+    "internet das coisas",
+    "edge",
+    "sensor"
+   ]
+  },
+  {
+   "enunciado": "O CoAP é um protocolo de aplicação para IoT que:",
+   "certa": "segue a lógica requisição-resposta da web, sobre UDP",
+   "erradas": [
+    "usa apenas e-mails para trocar mensagens entre sensores",
+    "depende de conexões TCP pesadas, sem uso em dispositivos pequenos",
+    "serve apenas para transferir arquivos de vídeo de grande porte",
+    "foi criado para redes de computadores de grande porte de bancos"
+   ],
+   "explicacao": "O CoAP (Constrained Application Protocol) é uma versão enxuta do modelo REST/HTTP para dispositivos de poucos recursos, com mensagens compactas sobre UDP.",
+   "porques": [
+    "O CoAP não usa e-mail.",
+    "O CoAP usa UDP, que é mais leve que o TCP.",
+    "O CoAP trata de mensagens pequenas.",
+    "O CoAP foi criado para dispositivos restritos."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "iot",
+    "internet das coisas",
+    "edge",
+    "sensor"
+   ]
+  }
+ ]
+}

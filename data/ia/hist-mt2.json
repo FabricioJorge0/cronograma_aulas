@@ -1,0 +1,959 @@
+{
+ "disciplina": "História de MT",
+ "assunto": "História de MT",
+ "prefixo": "hmt2",
+ "tags": [
+  "história de mato grosso"
+ ],
+ "questoes": [
+  {
+   "enunciado": "A Guerra da Tríplice Aliança (1864-1870) opôs o Paraguai a uma aliança formada por:",
+   "certa": "Brasil, Argentina e Uruguai",
+   "erradas": [
+    "Brasil, Chile e Peru, com apoio da Bolívia",
+    "Brasil, Bolívia e Argentina, sem o Uruguai",
+    "Argentina, Uruguai e Chile, contra o Brasil",
+    "Brasil, Portugal e Inglaterra, em defesa do Prata"
+   ],
+   "explicacao": "A Tríplice Aliança, formada pelo Império do Brasil, pela Argentina e pelo Uruguai, foi assinada em maio de 1865 contra o governo paraguaio de Francisco Solano López.",
+   "porques": [
+    "Chile e Peru não integraram a aliança.",
+    "A Bolívia não fez parte, e o Uruguai estava na aliança.",
+    "A Argentina e o Uruguai lutaram ao lado do Brasil, e não contra ele.",
+    "Portugal e Inglaterra não participaram do conflito."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "guerra do paraguai",
+    "tríplice aliança"
+   ]
+  },
+  {
+   "enunciado": "O estopim da guerra foi o apresamento, pelo Paraguai, em novembro de 1864, do vapor brasileiro Marquês de Olinda, que:",
+   "certa": "trazia a Cuiabá o novo presidente da província",
+   "erradas": [
+    "transportava tropas do Exército imperial para Assunção",
+    "carregava ouro e diamantes extraídos da província",
+    "conduzia imigrantes europeus para as colônias do Prata",
+    "levava armamentos para o governo uruguaio de Aguirre"
+   ],
+   "explicacao": "O Marquês de Olinda navegava pelo rio Paraguai com destino a Cuiabá, levando o novo presidente da província, e foi capturado por ordem de Solano López. Pouco depois, os paraguaios invadiram Mato Grosso.",
+   "porques": [
+    "O destino do vapor era Cuiabá, e não Assunção.",
+    "O vapor não transportava ouro nem diamantes.",
+    "Não havia imigrantes a bordo, e o destino era Cuiabá.",
+    "A carga não era destinada ao Uruguai."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "guerra do paraguai",
+    "tríplice aliança"
+   ]
+  },
+  {
+   "enunciado": "Em janeiro de 1865, as tropas paraguaias tomaram, no rio Paraguai, o importante porto mato-grossense de:",
+   "certa": "Corumbá",
+   "erradas": [
+    "Cáceres",
+    "Cuiabá",
+    "Poconé",
+    "Vila Bela"
+   ],
+   "explicacao": "Depois da queda do Forte de Coimbra, em dezembro de 1864, os paraguaios ocuparam Corumbá e outras localidades do sul da província. Cuiabá, a capital, não chegou a ser tomada.",
+   "porques": [
+    "Cáceres, no rio Paraguai, não foi o principal alvo.",
+    "Cuiabá, a capital, não foi alcançada pelos paraguaios.",
+    "Poconé não foi o alvo dessa ocupação.",
+    "Vila Bela ficava no extremo oeste, longe do avanço paraguaio."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "guerra do paraguai",
+    "tríplice aliança"
+   ]
+  },
+  {
+   "enunciado": "A guerra terminou em 1870, depois de a resistência paraguaia ser vencida e de morrer em Cerro Corá o presidente:",
+   "certa": "Francisco Solano López",
+   "erradas": [
+    "Carlos Antonio López",
+    "Bartolomé Mitre",
+    "Venâncio Flores",
+    "Luís Alves de Lima e Silva"
+   ],
+   "explicacao": "Francisco Solano López foi morto em 1º de março de 1870, em Cerro Corá, o que encerrou o conflito. Carlos Antonio López era o seu pai e morreu em 1862. Mitre e Flores eram aliados do Brasil, e Caxias era o comandante brasileiro.",
+   "porques": [
+    "Carlos Antonio López, pai de Solano, morreu em 1862.",
+    "Mitre presidia a Argentina, aliada do Brasil.",
+    "Venâncio Flores era o líder uruguaio, aliado do Brasil.",
+    "Luís Alves de Lima e Silva, o Duque de Caxias, comandou as tropas brasileiras."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "guerra do paraguai",
+    "tríplice aliança"
+   ]
+  },
+  {
+   "enunciado": "Um dos efeitos da guerra para Mato Grosso foi a consolidação da navegação pelo rio Paraguai, que:",
+   "certa": "ficou livre ao comércio e tornou Corumbá um porto importante",
+   "erradas": [
+    "foi fechada ao comércio estrangeiro por mais de um século",
+    "passou a ligar o estado apenas ao litoral do Nordeste",
+    "perdeu a importância diante da estrada de ferro até Cuiabá",
+    "ficou restrita ao uso militar das tropas do Império"
+   ],
+   "explicacao": "Com a vitória aliada, a livre navegação do rio Paraguai ficou assegurada, o que deu a Corumbá um papel central como porto de ligação com o Prata, antes da chegada da ferrovia.",
+   "porques": [
+    "A livre navegação foi garantida, e não fechada.",
+    "O rio liga o estado ao Prata, e não ao litoral nordestino.",
+    "A ferrovia só chegou ao sul do estado em 1914 e não chegou a Cuiabá nessa época.",
+    "O rio foi usado para o comércio, e não só para fins militares."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "guerra do paraguai",
+    "tríplice aliança"
+   ]
+  },
+  {
+   "enunciado": "Durante o conflito, tropas que retornavam do front a Mato Grosso ajudaram a espalhar entre a população doenças como:",
+   "certa": "a varíola, que provocou epidemia em Cuiabá",
+   "erradas": [
+    "a dengue, que não existia na época",
+    "a febre amarela, só registrada no litoral",
+    "a poliomielite, descrita décadas depois",
+    "a doença de Chagas, que se espalhou pelo ar"
+   ],
+   "explicacao": "A varíola, levada pelos soldados, causou uma grande epidemia em Cuiabá nos anos finais da guerra, o que se somou aos danos da invasão e da ocupação paraguaias.",
+   "porques": [
+    "A dengue não era o problema da época.",
+    "A febre amarela não foi o foco dessa epidemia.",
+    "A poliomielite só foi descrita mais tarde.",
+    "A doença de Chagas não se transmite pelo ar nem se espalhou assim."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "guerra do paraguai",
+    "tríplice aliança"
+   ]
+  },
+  {
+   "enunciado": "A poaia (ipecacuanha), extraída das matas mato-grossenses no século XIX, era procurada principalmente para:",
+   "certa": "a fabricação de remédios, como expectorantes",
+   "erradas": [
+    "a produção de corantes para a indústria têxtil",
+    "a extração de látex para borracha de pneus",
+    "a fabricação de papel em grandes fábricas",
+    "o preparo de combustíveis para os vapores do rio"
+   ],
+   "explicacao": "A raiz da poaia, rica em emetina, abastecia a indústria farmacêutica europeia, e seu extrativismo marcou a economia do vale do rio Paraguai e de outras regiões de Mato Grosso no século XIX.",
+   "porques": [
+    "A poaia não era fonte de corante.",
+    "O látex vem da seringueira, e não da poaia.",
+    "A poaia não servia para fazer papel.",
+    "A poaia não era usada como combustível."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "erva-mate",
+    "pós-guerra"
+   ]
+  },
+  {
+   "enunciado": "Entre o fim do século XIX e o início do XX, a exploração da borracha em Mato Grosso concentrou-se:",
+   "certa": "nas florestas do norte e do oeste do estado",
+   "erradas": [
+    "nos campos alagados do Pantanal, ao sul do estado",
+    "nas chapadas de Cerrado ao redor de Cuiabá",
+    "nas áreas de pecuária do vale do rio Paraguai",
+    "nas minas abandonadas da região de Vila Bela"
+   ],
+   "explicacao": "As seringueiras são nativas da floresta amazônica, de modo que a extração do látex se deu nas áreas florestais do norte e do oeste do estado, ligadas ao ciclo da borracha da Amazônia.",
+   "porques": [
+    "No Pantanal, a economia se voltou à pecuária.",
+    "O Cerrado não é o habitat das seringueiras.",
+    "A pecuária não era a base do extrativismo da borracha.",
+    "As antigas minas de ouro não tinham relação com a borracha."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "erva-mate",
+    "pós-guerra"
+   ]
+  },
+  {
+   "enunciado": "A mão de obra que sustentou a exploração da erva-mate no sul de Mato Grosso era formada, em grande parte, por:",
+   "certa": "trabalhadores paraguaios e indígenas, muitas vezes endividados",
+   "erradas": [
+    "imigrantes japoneses, com contratos de curta duração",
+    "africanos escravizados, trazidos diretamente da costa da África",
+    "operários sindicalizados de fábricas urbanas de Cuiabá",
+    "famílias de agricultores do Sul, assentadas pelo Incra"
+   ],
+   "explicacao": "A Companhia Mate Laranjeira empregava trabalhadores paraguaios e indígenas Guarani e Kaiowá, em um regime de dívidas com o armazém da empresa, o que prendia o trabalhador ao patrão.",
+   "porques": [
+    "A imigração japonesa não foi a base dessa atividade.",
+    "O tráfico de africanos já havia sido proibido em 1850.",
+    "Não havia operários sindicalizados nos ervais.",
+    "O Incra só surgiu em 1970, bem depois."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "erva-mate",
+    "pós-guerra"
+   ]
+  },
+  {
+   "enunciado": "A expansão da pecuária no século XIX e no início do XX, em Mato Grosso, foi favorecida principalmente:",
+   "certa": "pelos campos naturais de pastagem, como os do Pantanal",
+   "erradas": [
+    "pela facilidade de criar gado em áreas de floresta densa",
+    "pela chegada de frigoríficos de grande porte na capital",
+    "pelos subsídios do governo federal à exportação de carne",
+    "pela falta de rios para escoar a produção"
+   ],
+   "explicacao": "As pastagens naturais do Pantanal e do Cerrado, de baixo custo, e a possibilidade de escoar o gado pelo rio Paraguai impulsionaram as grandes fazendas de criação extensiva.",
+   "porques": [
+    "A floresta densa não oferece pastagem natural.",
+    "Os grandes frigoríficos vieram depois.",
+    "Não havia subsídios desse tipo naquela época.",
+    "Os rios eram, pelo contrário, uma via de escoamento."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "erva-mate",
+    "pós-guerra"
+   ]
+  },
+  {
+   "enunciado": "O sistema de armazém, em que a empresa vendia mercadorias ao trabalhador e descontava os valores do pagamento, era comum nas atividades extrativas e mantinha o trabalhador:",
+   "certa": "endividado e dependente do patrão",
+   "erradas": [
+    "com liberdade total para trocar de empregador",
+    "livre das dívidas, graças aos preços baixos praticados",
+    "com salários acima dos de qualquer outra atividade",
+    "protegido por leis trabalhistas modernas"
+   ],
+   "explicacao": "No sistema de barracão ou armazém, os preços cobrados do trabalhador eram altos e o salário, baixo, de modo que a dívida crescia e impedia que ele saísse da atividade, uma forma de servidão por dívida.",
+   "porques": [
+    "A dívida prendia o trabalhador, impedindo a troca de patrão.",
+    "Os preços eram altos, e a dívida crescia.",
+    "Os salários eram baixos, e não altos.",
+    "As leis trabalhistas só surgiram no século XX e não chegavam a esses locais."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "economia",
+    "erva-mate",
+    "pós-guerra"
+   ]
+  },
+  {
+   "enunciado": "Entre os Guarani e os Kaiowá, a palavra tekoha designa:",
+   "certa": "o lugar do modo de ser guarani, com território e vínculos sociais",
+   "erradas": [
+    "a casa comunal de reunião dos caciques nos dias de festa e de decisão",
+    "a roça coletiva dedicada apenas ao cultivo do milho e da mandioca",
+    "a ferramenta tradicional usada para a caça e a pesca nos rios",
+    "o conjunto de rituais que marca a passagem da infância à vida adulta"
+   ],
+   "explicacao": "O tekoha é o território onde o modo de ser guarani (teko) pode se realizar, e a sua perda explica boa parte das lutas dos Guarani e Kaiowá pela terra.",
+   "porques": [
+    "A casa de reunião não é o sentido de tekoha.",
+    "A roça é só um dos elementos do território.",
+    "Tekoha não é uma ferramenta.",
+    "Os ritos de passagem são outra coisa."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "guarani",
+    "cultura"
+   ]
+  },
+  {
+   "enunciado": "Os Guarani pertencem ao tronco linguístico:",
+   "certa": "tupi, com língua da família tupi-guarani",
+   "erradas": [
+    "macro-jê, como os Xavante e os Bororo",
+    "aruák, como os Paresi, no oeste do estado",
+    "caribe, como os Bakairi, no norte do estado",
+    "pano, como os Kaxinawá, no oeste da Amazônia"
+   ],
+   "explicacao": "A língua guarani pertence à família tupi-guarani, do tronco tupi. Os Xavante e os Bororo são do macro-jê, os Paresi, do aruák, e os Bakairi, do caribe.",
+   "porques": [
+    "Os Xavante e os Bororo são do tronco macro-jê, que difere do tupi.",
+    "O aruák é a família dos Paresi.",
+    "O caribe é a família dos Bakairi.",
+    "Os Kaxinawá são do tronco pano, no Acre."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "guarani",
+    "cultura"
+   ]
+  },
+  {
+   "enunciado": "Os Guató são conhecidos, no Pantanal mato-grossense, como um povo:",
+   "certa": "canoeiro, ligado aos rios e às áreas alagadas",
+   "erradas": [
+    "exclusivamente caçador de grandes animais do planalto",
+    "criador de gado desde a época colonial",
+    "pastor nômade das chapadas do norte",
+    "agricultor de terras altas, sem uso de canoas"
+   ],
+   "explicacao": "Os Guató ocupavam as áreas alagadas do alto Paraguai e eram conhecidos como canoeiros, vivendo da pesca, da caça e da coleta, com grande domínio da navegação em canoas.",
+   "porques": [
+    "Eles viviam em áreas alagadas, e não no planalto.",
+    "Os povos indígenas não criavam gado na época colonial.",
+    "Não eram pastores nômades.",
+    "Os Guató usavam canoas para se deslocar nas águas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "guarani",
+    "cultura"
+   ]
+  },
+  {
+   "enunciado": "Os Bororo são conhecidos pela aldeia de planta circular e por:",
+   "certa": "um complexo ritual funerário, central na vida social",
+   "erradas": [
+    "uma economia baseada no cultivo de arroz irrigado",
+    "a construção de pirâmides de pedra para os chefes",
+    "a criação de gado em grandes fazendas",
+    "a prática de rituais exclusivamente de caça ao jacaré"
+   ],
+   "explicacao": "Os Bororo organizam a aldeia em forma de círculo, dividida em metades, e realizam um elaborado ritual funerário, estudado por antropólogos como Claude Lévi-Strauss.",
+   "porques": [
+    "O arroz irrigado não era a base da economia.",
+    "Não construíam pirâmides de pedra.",
+    "A criação de gado não era a atividade tradicional.",
+    "Os rituais não se limitam à caça do jacaré."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "guarani",
+    "cultura"
+   ]
+  },
+  {
+   "enunciado": "O cururu e o siriri, manifestações da cultura popular de Mato Grosso, são:",
+   "certa": "cantos e danças de origem mista: indígena, africana e europeia",
+   "erradas": [
+    "danças de origem exclusivamente europeia, trazidas pelos imigrantes",
+    "rituais religiosos praticados somente nas aldeias indígenas",
+    "estilos musicais criados nas capitais do Sul no século XX",
+    "festas de colheita restritas ao norte do estado"
+   ],
+   "explicacao": "O cururu (canto e desafio de versos) e o siriri (dança animada) refletem a mistura cultural do estado e aparecem em festas populares e de santos, como a de São Benedito.",
+   "porques": [
+    "A mistura de raízes não é só europeia.",
+    "Não são rituais restritos às aldeias.",
+    "São manifestações antigas de Mato Grosso.",
+    "Não se restringem ao norte nem a festas de colheita."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "guarani",
+    "cultura"
+   ]
+  },
+  {
+   "enunciado": "As reduções do Itatim, que ocuparam áreas do atual sul de Mato Grosso e de Mato Grosso do Sul no século XVII, eram:",
+   "certa": "missões jesuíticas espanholas, depois atacadas por bandeirantes",
+   "erradas": [
+    "fortes portugueses voltados à defesa da fronteira oeste do Brasil",
+    "arraiais de mineração fundados após a descoberta de ouro",
+    "quilombos formados por africanos fugidos das minas de ouro do estado",
+    "colônias de imigrantes europeus no século XIX"
+   ],
+   "explicacao": "As reduções jesuíticas do Itatim reuniam indígenas Guarani sob a catequese de padres espanhóis, e foram atacadas por bandeiras paulistas, que buscavam capturar indígenas para escravizar.",
+   "porques": [
+    "Os fortes portugueses foram construídos no século XVIII.",
+    "O ouro de Cuiabá só foi achado em 1718.",
+    "Os quilombos surgiram no contexto da mineração, no século XVIII.",
+    "A imigração europeia foi bem posterior."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "guarani",
+    "cultura"
+   ]
+  },
+  {
+   "enunciado": "O 'voto de cabresto', típico do coronelismo, consistia em:",
+   "certa": "votar como o coronel mandava, sob pressão ou por favores",
+   "erradas": [
+    "o eleitor escolher livremente o candidato, com voto secreto garantido",
+    "o voto obrigatório e fiscalizado por tribunais eleitorais independentes",
+    "o voto das mulheres, ampliado pelas leis da Primeira República",
+    "o voto distrital, com candidatos de partidos de massa"
+   ],
+   "explicacao": "No coronelismo, o poder local do fazendeiro ou do chefe político controlava os votos de dependentes, com pressão, favores e fraude. O voto livre e secreto só se firmou com a Justiça Eleitoral, em 1932.",
+   "porques": [
+    "Não havia liberdade real nem fiscalização eficaz.",
+    "A Justiça Eleitoral só foi criada em 1932.",
+    "As mulheres só passaram a votar em 1932.",
+    "Não havia partidos de massa na Primeira República."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "coronelismo"
+   ]
+  },
+  {
+   "enunciado": "A obra clássica 'Coronelismo, enxada e voto', sobre o poder local na Primeira República, é de autoria de:",
+   "certa": "Victor Nunes Leal",
+   "erradas": [
+    "Raymundo Faoro",
+    "Gilberto Freyre",
+    "Caio Prado Júnior",
+    "Sérgio Buarque de Holanda"
+   ],
+   "explicacao": "Victor Nunes Leal publicou 'Coronelismo, enxada e voto' em 1948, analisando o compromisso entre o poder público e os chefes locais. Faoro escreveu 'Os donos do poder', Freyre, 'Casa-grande & senzala', e Buarque de Holanda, 'Raízes do Brasil'.",
+   "porques": [
+    "Faoro é autor de 'Os donos do poder'.",
+    "Freyre é autor de 'Casa-grande & senzala'.",
+    "Caio Prado Júnior escreveu 'Formação do Brasil contemporâneo'.",
+    "Buarque de Holanda é autor de 'Raízes do Brasil'."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "coronelismo"
+   ]
+  },
+  {
+   "enunciado": "A 'política dos governadores', de Campos Sales, ajudou a sustentar o coronelismo porque:",
+   "certa": "dava apoio ao presidente em troca da não intervenção nas oligarquias",
+   "erradas": [
+    "acabava com o poder das oligarquias e fortalecia a escolha direta dos prefeitos",
+    "entregava o controle dos estados às Forças Armadas, sem eleições locais",
+    "dava aos governadores a escolha do presidente por meio de voto secreto",
+    "eliminava a fraude eleitoral com a criação da Justiça Eleitoral"
+   ],
+   "explicacao": "A política dos governadores garantia à oligarquia de cada estado o domínio local, e o apoio dos seus deputados ao presidente. Assim o governo federal não interferia, e os coronéis mantinham o controle dos votos.",
+   "porques": [
+    "A política fortalecia as oligarquias, e não as combatia.",
+    "Os estados seguiram sob o controle das elites civis.",
+    "Não havia voto secreto na época.",
+    "A Justiça Eleitoral só foi criada em 1932."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "coronelismo"
+   ]
+  },
+  {
+   "enunciado": "Na Primeira República, as disputas entre facções oligárquicas em Mato Grosso levaram, por vezes, a:",
+   "certa": "conflitos armados e intervenções do governo federal",
+   "erradas": [
+    "à extinção do poder dos fazendeiros e dos chefes locais",
+    "a plebiscitos para escolher o presidente do estado",
+    "à eleição de operários para o governo do estado",
+    "à criação imediata de um parlamento unificado com Goiás"
+   ],
+   "explicacao": "As rivalidades entre grupos que disputavam o poder estadual, muitas vezes ligadas a grandes proprietários e a empresas, geraram revoltas e a intervenção do governo federal, comuns no período.",
+   "porques": [
+    "Os fazendeiros mantiveram o poder.",
+    "Não havia plebiscitos para essa escolha.",
+    "A elite rural dominava a política, e não os operários.",
+    "Não houve unificação com Goiás."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "coronelismo"
+   ]
+  },
+  {
+   "enunciado": "A Estrada de Ferro Noroeste do Brasil, que chegou a Porto Esperança, às margens do rio Paraguai, em 1914, ligava o sul de Mato Grosso a:",
+   "certa": "Bauru, em São Paulo, e daí ao porto de Santos",
+   "erradas": [
+    "Manaus, no Amazonas, e ao oceano Atlântico",
+    "Belém, no Pará, e à foz do rio Amazonas",
+    "Goiânia, em Goiás, e ao porto de Vitória",
+    "Recife, em Pernambuco, e ao litoral nordestino"
+   ],
+   "explicacao": "A Noroeste do Brasil partia de Bauru (SP) e alcançou Corumbá e Porto Esperança, integrando o sul de Mato Grosso ao mercado paulista e ao porto de Santos.",
+   "porques": [
+    "A ferrovia não chegava a Manaus.",
+    "Não havia ligação ferroviária com Belém.",
+    "A linha seguia a São Paulo, e não a Goiás.",
+    "Não havia ligação com o Nordeste."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "primeira república"
+   ]
+  },
+  {
+   "enunciado": "A Comissão de Linhas Telegráficas Estratégicas de Mato Grosso ao Amazonas, de 1907 a 1915, foi chefiada por:",
+   "certa": "Cândido Mariano da Silva Rondon, nascido em Mato Grosso",
+   "erradas": [
+    "Euclides da Cunha, autor de 'Os Sertões'",
+    "Francisco Solano López, comandante do exército paraguaio",
+    "Antônio Rolim de Moura, primeiro governador da capitania",
+    "Getúlio Vargas, presidente da República na época"
+   ],
+   "explicacao": "Rondon, nascido em Mimoso (hoje Santo Antônio de Leverger), liderou a instalação de linhas telegráficas pelo interior, mapeou áreas e manteve contato pacífico com povos indígenas.",
+   "porques": [
+    "Euclides da Cunha foi escritor e engenheiro, e não chefiou a comissão.",
+    "Solano López foi inimigo do Brasil na guerra de 1864.",
+    "Rolim de Moura viveu no século XVIII.",
+    "Vargas só chegou ao poder em 1930."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "primeira república"
+   ]
+  },
+  {
+   "enunciado": "O Serviço de Proteção aos Índios (SPI), criado em 1910, teve como figura central em sua criação:",
+   "certa": "Cândido Rondon, defensor do contato pacífico com os indígenas",
+   "erradas": [
+    "Marechal Floriano Peixoto, que defendia o extermínio das aldeias",
+    "Duque de Caxias, que tinha o objetivo de recrutar indígenas ao exército",
+    "Barão do Rio Branco, que cuidava da demarcação de fronteiras",
+    "Getúlio Vargas, que o instituiu em 1937 no Estado Novo"
+   ],
+   "explicacao": "Rondon liderou a criação e a direção do SPI, inspirado pelo lema 'morrer se for preciso, matar nunca', e a política de proteção, embora com limites, se opôs aos massacres de indígenas comuns na época.",
+   "porques": [
+    "Floriano morreu em 1895, antes do SPI.",
+    "Caxias morreu em 1880, muito antes.",
+    "O Barão do Rio Branco cuidou da política externa.",
+    "O SPI foi criado em 1910, bem antes de Vargas."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "primeira república"
+   ]
+  },
+  {
+   "enunciado": "Na Primeira República (1889-1930), as antigas províncias passaram a ser estados, e a economia de Mato Grosso continuou baseada em:",
+   "certa": "pecuária, erva-mate, borracha e extrativismo",
+   "erradas": [
+    "indústria automobilística e grande produção de aço",
+    "soja em larga escala e usinas de etanol de milho",
+    "exportação de petróleo extraído do Pantanal",
+    "ciclo do café, com fazendas em todo o estado"
+   ],
+   "explicacao": "No período, a economia mato-grossense dependia de atividades extrativas e da pecuária. A soja em escala industrial só chegou nas décadas de 1970 e 1980.",
+   "porques": [
+    "A indústria pesada era restrita ao Sudeste.",
+    "A soja em larga escala é bem posterior.",
+    "Não havia exploração de petróleo no Pantanal.",
+    "O café concentrou-se em São Paulo e em Minas Gerais."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "primeira república"
+   ]
+  },
+  {
+   "enunciado": "O Estado Novo, regime autoritário instituído por Getúlio Vargas, vigorou no Brasil entre:",
+   "certa": "1937 e 1945",
+   "erradas": [
+    "1930 e 1934",
+    "1946 e 1964",
+    "1964 e 1985",
+    "1889 e 1930"
+   ],
+   "explicacao": "O Estado Novo teve início com o golpe de 10 de novembro de 1937 e acabou em 1945, com a deposição de Vargas. De 1930 a 1934 foi o Governo Provisório, e de 1889 a 1930, a Primeira República.",
+   "porques": [
+    "O período 1930-1934 foi o Governo Provisório.",
+    "O período 1946-1964 foi o da democracia pós-Estado Novo.",
+    "O período 1964-1985 foi o da ditadura civil-militar.",
+    "O período 1889-1930 foi o da Primeira República."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "era vargas",
+    "estado novo"
+   ]
+  },
+  {
+   "enunciado": "Em 1943, no contexto da Marcha para o Oeste, foram criados, com áreas desmembradas de Mato Grosso, os Territórios Federais:",
+   "certa": "do Guaporé e de Ponta Porã",
+   "erradas": [
+    "do Acre e de Fernando de Noronha",
+    "do Amapá e do Rio Branco",
+    "do Iguaçu e do Tocantins",
+    "do Pantanal e do Araguaia"
+   ],
+   "explicacao": "O Território do Guaporé (futuro Rondônia) e o de Ponta Porã, no sul, foram criados em 1943 com terras de Mato Grosso. Amapá e Rio Branco saíram do Pará e do Amazonas.",
+   "porques": [
+    "O Acre e Fernando de Noronha tiveram outra origem.",
+    "Amapá e Rio Branco foram criados a partir do Pará e do Amazonas.",
+    "O Território do Iguaçu foi criado com áreas do Paraná e de Santa Catarina.",
+    "Não houve territórios com esses nomes."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "era vargas",
+    "estado novo"
+   ]
+  },
+  {
+   "enunciado": "A Fundação Brasil Central, criada em 1943, tinha como objetivo:",
+   "certa": "desbravar e colonizar o interior, com expedições e núcleos",
+   "erradas": [
+    "estimular a imigração japonesa para o litoral norte do país",
+    "controlar as exportações de café no porto de Santos, em São Paulo",
+    "construir a capital federal na região do Pantanal",
+    "fiscalizar a exploração de ouro em Minas Gerais"
+   ],
+   "explicacao": "A Fundação Brasil Central coordenou a ocupação do Brasil Central, com a Expedição Roncador-Xingu e a abertura de campos de pouso e núcleos de colonização.",
+   "porques": [
+    "A fundação voltava-se ao interior, e não ao litoral.",
+    "A política cafeeira era tratada por outros órgãos.",
+    "A capital federal não ficava no Pantanal.",
+    "A mineração em Minas era acompanhada por outros órgãos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "era vargas",
+    "estado novo"
+   ]
+  },
+  {
+   "enunciado": "A Colônia Agrícola Nacional de Dourados, criada em 1943, procurava:",
+   "certa": "assentar pequenos agricultores em terras públicas na fronteira",
+   "erradas": [
+    "concentrar as terras nas mãos de grandes empresas estrangeiras",
+    "formar uma base militar permanente na divisa com a Bolívia",
+    "criar um polo industrial de produção automobilística",
+    "reduzir o povoamento do sul de Mato Grosso"
+   ],
+   "explicacao": "As colônias agrícolas nacionais distribuíam lotes a famílias de agricultores, como parte da política de ocupação do interior e de fortalecimento da fronteira, na Marcha para o Oeste.",
+   "porques": [
+    "Os lotes eram distribuídos a pequenos agricultores.",
+    "O objetivo não era formar uma base militar.",
+    "Não se pretendia criar um polo automobilístico.",
+    "O objetivo era o povoamento, e não a redução dele."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "era vargas",
+    "estado novo"
+   ]
+  },
+  {
+   "enunciado": "A Lei de Terras, de 1850, estabeleceu que as terras devolutas só poderiam ser adquiridas por:",
+   "certa": "compra, e não mais por simples ocupação",
+   "erradas": [
+    "doação do Imperador a qualquer pessoa que a pedisse",
+    "herança, desde que o herdeiro fosse indígena",
+    "ocupação livre, sem necessidade de registro",
+    "sorteio entre os moradores de cada província"
+   ],
+   "explicacao": "A Lei de Terras de 1850 proibiu a aquisição de terras públicas por posse e passou a exigir compra, o que dificultou o acesso à terra para pobres, ex-escravizados e imigrantes sem recursos.",
+   "porques": [
+    "Não havia doação a qualquer pedido.",
+    "Não havia regra de herança restrita a indígenas.",
+    "A lei acabou com a posse livre.",
+    "Não havia sorteio de terras."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "política fundiária",
+    "conflito"
+   ]
+  },
+  {
+   "enunciado": "As terras devolutas são aquelas que:",
+   "certa": "pertencem ao poder público e não têm destinação ou título",
+   "erradas": [
+    "pertencem a grandes proprietários e são usadas para a pecuária",
+    "foram demarcadas como terras tradicionais dos povos indígenas",
+    "estão ocupadas por posseiros há mais de cem anos",
+    "foram desapropriadas para a reforma agrária pelo Incra"
+   ],
+   "explicacao": "Terras devolutas são terras públicas que nunca receberam destinação pública nem passaram para particulares com título válido. Pertencem ao Estado, que pode arrecadá-las e destiná-las.",
+   "porques": [
+    "Terras de particulares não são devolutas.",
+    "As terras indígenas têm natureza e regime distintos.",
+    "A posse por longo tempo não as transforma em particulares.",
+    "As terras desapropriadas já tiveram dono."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "política fundiária",
+    "conflito"
+   ]
+  },
+  {
+   "enunciado": "A colonização privada do norte de Mato Grosso, a partir dos anos 1970, como a de Sinop e Alta Floresta, foi feita principalmente por:",
+   "certa": "empresas colonizadoras que compravam áreas e vendiam lotes",
+   "erradas": [
+    "povos indígenas aldeados, com recursos do governo do estado de Mato Grosso",
+    "o Exército, que distribuía lotes a soldados e a suas famílias",
+    "cooperativas de trabalhadores de Cuiabá e de Várzea Grande",
+    "missionários que fundaram vilas de catequese entre os indígenas"
+   ],
+   "explicacao": "No norte do estado, empresas privadas adquiriram terras, loteando-as e vendendo-as a migrantes do Sul e do Sudeste, com apoio de incentivos federais, o que originou cidades planejadas como Sinop.",
+   "porques": [
+    "A colonização não foi feita por indígenas.",
+    "O Exército não era o agente dessa colonização.",
+    "As cooperativas de Cuiabá não lideraram o processo.",
+    "A catequese foi uma prática colonial, bem anterior."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "política fundiária",
+    "conflito"
+   ]
+  },
+  {
+   "enunciado": "O povo Xavante de Marãiwatsédé, no nordeste de Mato Grosso, foi removido de seu território em 1966 e, depois de longa disputa, teve a terra:",
+   "certa": "reconhecida e desocupada de invasores, nos anos 2010",
+   "erradas": [
+    "vendida a uma empresa, sem nenhum reconhecimento oficial",
+    "transformada em parque estadual, sem presença indígena",
+    "dividida em lotes entre os posseiros da região",
+    "esquecida, sem qualquer decisão judicial"
+   ],
+   "explicacao": "A terra indígena Marãiwatsédé, ocupada por fazenda e por posseiros após a retirada dos Xavante, foi reconhecida e homologada, e a retirada dos não indígenas foi concluída por decisão judicial, no início da década de 2010.",
+   "porques": [
+    "O processo resultou no reconhecimento, e não na venda.",
+    "A área voltou aos Xavante, e não ao uso como parque.",
+    "Os posseiros foram retirados, e não beneficiados.",
+    "Houve decisão judicial, e a causa foi resolvida."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "política fundiária",
+    "conflito"
+   ]
+  },
+  {
+   "enunciado": "A Comissão Pastoral da Terra (CPT), criada em 1975, atua principalmente:",
+   "certa": "apoiando trabalhadores rurais e registrando conflitos no campo",
+   "erradas": [
+    "fiscalizando o plantio de soja e o uso de agrotóxicos nas fazendas",
+    "financiando as grandes fazendas de pecuária",
+    "administrando as reservas indígenas no lugar da Funai no estado",
+    "organizando o cadastro oficial dos imóveis rurais"
+   ],
+   "explicacao": "Ligada à Igreja Católica, a CPT acompanha as lutas por terra, denuncia o trabalho escravo e publica anualmente os dados dos conflitos no campo no Brasil.",
+   "porques": [
+    "A fiscalização de plantios é função de órgãos públicos.",
+    "A CPT não financia fazendas.",
+    "A Funai é que cuida das terras indígenas.",
+    "O cadastro dos imóveis rurais é do Incra e do CAR."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "política fundiária",
+    "conflito"
+   ]
+  },
+  {
+   "enunciado": "A divisão de Mato Grosso, em 1977, ocorreu por meio de:",
+   "certa": "uma lei complementar federal, sem plebiscito prévio",
+   "erradas": [
+    "um plebiscito entre os moradores do sul do estado",
+    "um decreto do governador, aprovado pela Assembleia Legislativa",
+    "uma emenda constitucional, depois de referendo nacional",
+    "um acordo entre Mato Grosso e Goiás, em Brasília"
+   ],
+   "explicacao": "A divisão foi feita pela Lei Complementar nº 31, de 11 de outubro de 1977, assinada pelo presidente Ernesto Geisel, sem consulta direta à população. Mato Grosso do Sul foi instalado em 1979.",
+   "porques": [
+    "Não houve plebiscito.",
+    "Foi uma lei federal, e não um decreto do governador.",
+    "Não houve referendo nacional.",
+    "Goiás não participou da divisão."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "divisão do estado",
+    "mato grosso do sul"
+   ]
+  },
+  {
+   "enunciado": "Entre os argumentos apresentados para dividir Mato Grosso, estavam a dificuldade de administrar um território muito extenso e:",
+   "certa": "as diferenças econômicas entre o norte e o sul",
+   "erradas": [
+    "a decisão de transferir a capital da União para Cuiabá",
+    "a descoberta de grandes jazidas de petróleo no Pantanal",
+    "a pressão de Goiás para anexar o sul do estado",
+    "o fim da pecuária no sul do estado"
+   ],
+   "explicacao": "A grande extensão territorial, as distâncias e os perfis econômicos distintos entre o sul, ligado à pecuária e ao eixo paulista, e o norte, foram usados para justificar a divisão, além de interesses geopolíticos do regime militar.",
+   "porques": [
+    "A capital federal já estava em Brasília.",
+    "Não há petróleo no Pantanal.",
+    "Goiás não pressionou pela divisão.",
+    "A pecuária seguiu forte no sul."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "divisão do estado",
+    "mato grosso do sul"
+   ]
+  },
+  {
+   "enunciado": "Depois da divisão, o estado de Mato Grosso manteve:",
+   "certa": "Cuiabá como capital e o norte e o centro do estado",
+   "erradas": [
+    "Campo Grande como capital e as terras do sul do antigo estado",
+    "Corumbá como capital e toda a região do Pantanal do sul",
+    "Vila Bela como capital e a fronteira com a Bolívia, a oeste",
+    "Dourados como capital e o antigo território de Ponta Porã"
+   ],
+   "explicacao": "Mato Grosso ficou com a porção norte e central, com Cuiabá como capital. O novo Mato Grosso do Sul tem Campo Grande como capital, com a parte sul do antigo estado.",
+   "porques": [
+    "Campo Grande é a capital de Mato Grosso do Sul.",
+    "Corumbá fica em Mato Grosso do Sul.",
+    "Vila Bela não voltou a ser capital desde 1835.",
+    "Dourados também está em Mato Grosso do Sul."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "divisão do estado",
+    "mato grosso do sul"
+   ]
+  },
+  {
+   "enunciado": "A descoberta do ouro de Cuiabá, que deu origem ao arraial em 1719, é atribuída à bandeira de:",
+   "certa": "Pascoal Moreira Cabral",
+   "erradas": [
+    "Fernão Dias Paes",
+    "Antônio Raposo Tavares",
+    "Bartolomeu Bueno da Silva",
+    "Domingos Jorge Velho"
+   ],
+   "explicacao": "Pascoal Moreira Cabral encontrou ouro no rio Coxipó-Mirim, e o arraial que surgiu ali se tornou o núcleo de Cuiabá. Fernão Dias buscou esmeraldas em Minas, Raposo Tavares atuou no século XVII, Bartolomeu Bueno, o Anhanguera, atuou em Goiás, e Domingos Jorge Velho, em Palmares.",
+   "porques": [
+    "Fernão Dias buscou esmeraldas em Minas Gerais.",
+    "Raposo Tavares atuou no século XVII.",
+    "Bartolomeu Bueno da Silva é associado ao ouro de Goiás.",
+    "Domingos Jorge Velho combateu o Quilombo dos Palmares."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "bandeiras",
+    "colonial",
+    "mineração"
+   ]
+  },
+  {
+   "enunciado": "As monções, que marcaram o povoamento de Cuiabá no século XVIII, eram:",
+   "certa": "expedições fluviais de comércio, saídas de Porto Feliz (SP)",
+   "erradas": [
+    "tropas de mulas que levavam o gado do Pantanal ao Sudeste",
+    "ventos que impulsionavam navios entre a Europa e o Brasil",
+    "frotas militares enviadas ao Prata contra os espanhóis",
+    "caravanas de imigrantes italianos para as fazendas de café"
+   ],
+   "explicacao": "As monções eram frotas de canoas que desciam o Tietê, o Paraná e outros rios até Cuiabá, levando mantimentos, ferramentas e pessoas, e voltavam com ouro, em viagens que duravam meses.",
+   "porques": [
+    "As monções eram fluviais, e não tropas de mulas.",
+    "O termo, nesse caso, não designa ventos marítimos.",
+    "Não eram frotas de guerra.",
+    "A imigração italiana foi do século XIX e ocorreu em São Paulo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "bandeiras",
+    "colonial",
+    "mineração"
+   ]
+  },
+  {
+   "enunciado": "Nas viagens das monções, os Paiaguá, canoeiros do rio Paraguai, e os Guaicuru, cavaleiros, eram conhecidos por:",
+   "certa": "atacar as expedições e resistir à ocupação",
+   "erradas": [
+    "servir de guias oficiais pagos pela Coroa portuguesa",
+    "fundar as primeiras vilas de mineração em Cuiabá",
+    "controlar o comércio de ouro com a Inglaterra",
+    "ensinar os colonos a plantar soja e algodão"
+   ],
+   "explicacao": "Paiaguá e Guaicuru resistiram à presença portuguesa e atacaram as monções, o que tornava a viagem perigosa, até serem vencidos ou deslocados ao longo do século XVIII.",
+   "porques": [
+    "Os ataques às expedições eram a marca desses grupos.",
+    "A fundação das vilas foi feita pelos colonos.",
+    "O comércio com a Inglaterra era feito por portugueses.",
+    "A soja e o algodão em escala são bem posteriores."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "bandeiras",
+    "colonial",
+    "mineração"
+   ]
+  },
+  {
+   "enunciado": "O Forte Príncipe da Beira, construído entre 1776 e 1783 pela Coroa portuguesa, ficava às margens do rio:",
+   "certa": "Guaporé, na fronteira com os domínios espanhóis",
+   "erradas": [
+    "Tietê, no interior do estado de São Paulo",
+    "Araguaia, na divisa com os estados de Goiás e Tocantins",
+    "Xingu, no norte de Mato Grosso, na floresta",
+    "Madeira, nas proximidades de Manaus"
+   ],
+   "explicacao": "O Forte Príncipe da Beira, no rio Guaporé (hoje em Rondônia), foi construído para garantir a defesa da fronteira oeste, depois do Tratado de Madri, e é uma das maiores fortificações do Brasil colonial.",
+   "porques": [
+    "O Tietê fica no estado de São Paulo.",
+    "O Araguaia não foi o eixo dessa defesa.",
+    "O Xingu fica no norte do estado.",
+    "O rio Madeira não é o do forte."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "bandeiras",
+    "colonial",
+    "mineração"
+   ]
+  },
+  {
+   "enunciado": "O Quilombo do Quariterê, no Mato Grosso do século XVIII, ficou conhecido por ter sido liderado por:",
+   "certa": "Tereza de Benguela, a Rainha Tereza",
+   "erradas": [
+    "Zumbi, líder do Quilombo dos Palmares",
+    "Dandara, esposa de Zumbi, em Pernambuco",
+    "Luísa Mahin, de Salvador, na Bahia",
+    "Ganga Zumba, primeiro rei de Palmares"
+   ],
+   "explicacao": "Tereza de Benguela é lembrada como a liderança do quilombo do Quariterê, no vale do Guaporé, também chamado de Quilombo do Piolho, destruído em 1795 (as fontes divergem sobre o fim de Tereza). O 25 de julho é o Dia Nacional de Tereza de Benguela e da Mulher Negra, na lei de 2014.",
+   "porques": [
+    "Zumbi liderou Palmares, em Alagoas.",
+    "Dandara é associada a Palmares.",
+    "Luísa Mahin é associada à Revolta dos Malês, na Bahia.",
+    "Ganga Zumba foi rei de Palmares."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "bandeiras",
+    "colonial",
+    "mineração"
+   ]
+  },
+  {
+   "enunciado": "O quinto, cobrado pela Coroa portuguesa sobre o ouro extraído em Mato Grosso, era um imposto de:",
+   "certa": "20% do ouro, nas casas de fundição",
+   "erradas": [
+    "10% do ouro, pago pelas igrejas da região",
+    "50% do ouro, cobrado apenas dos escravizados",
+    "5% do ouro, pago pelos comerciantes do Rio",
+    "30% do ouro, cobrado pelos governadores"
+   ],
+   "explicacao": "O quinto correspondia a um quinto (20%) do ouro, cobrado pela Coroa nas casas de fundição, onde o ouro em pó era transformado em barras. A cobrança era causa de contrabando e de revoltas.",
+   "porques": [
+    "O valor era de 20%, e não de 10%.",
+    "O imposto incidia sobre o ouro minerado, e não sobre os escravizados.",
+    "O valor era de 20%, e não de 5%.",
+    "O valor era de 20%, e não de 30%."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "bandeiras",
+    "colonial",
+    "mineração"
+   ]
+  }
+ ]
+}

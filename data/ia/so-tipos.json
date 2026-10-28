@@ -1,0 +1,173 @@
+{
+ "disciplina": "TI",
+ "assunto": "Sistemas Operacionais",
+ "prefixo": "sot",
+ "tags": [
+  "tipos de sistema",
+  "multiprogramação",
+  "tempo real"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Em um sistema operacional em lote (batch):",
+   "certa": "os trabalhos rodam em sequência, sem interação do usuário",
+   "erradas": [
+    "o usuário interage continuamente com cada programa, por terminais",
+    "os programas devem terminar dentro de prazos rígidos e muito curtos",
+    "vários computadores atuam em conjunto como se fossem apenas um",
+    "o sistema funciona apenas em celulares, com baixo consumo de energia"
+   ],
+   "explicacao": "Nos sistemas em lote, os jobs são agrupados e processados sem interação, como em folhas de pagamento e processamento de faturas. Os sistemas interativos, de tempo real e distribuídos têm outros objetivos.",
+   "porques": [
+    "Isso descreve os sistemas interativos.",
+    "Isso descreve os sistemas de tempo real.",
+    "Isso descreve os sistemas distribuídos.",
+    "Sistemas em lote não são restritos a celulares."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "tipos de sistema",
+    "multiprogramação",
+    "tempo real"
+   ]
+  },
+  {
+   "enunciado": "Em um sistema de tempo real crítico (hard real-time), como o de controle de um airbag:",
+   "certa": "perder um prazo de resposta é uma falha grave",
+   "erradas": [
+    "o objetivo principal é maximizar a vazão de trabalhos em lote",
+    "o atraso é aceitável, desde que a média de respostas seja boa",
+    "os processos são executados só quando o usuário os solicita",
+    "o sistema não tem restrições de tempo, apenas de memória"
+   ],
+   "explicacao": "Em sistemas de tempo real críticos, as tarefas têm prazos que não podem ser perdidos, pois o atraso pode causar danos. Nos de tempo real não crítico (soft), o atraso degrada o serviço, mas é tolerado.",
+   "porques": [
+    "Isso é o objetivo de sistemas em lote.",
+    "Isso se aplica ao tempo real não crítico.",
+    "Tarefas de tempo real são periódicas ou disparadas por eventos.",
+    "O tempo é a restrição central."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "tipos de sistema",
+    "multiprogramação",
+    "tempo real"
+   ]
+  },
+  {
+   "enunciado": "Em um sistema distribuído, os usuários percebem:",
+   "certa": "computadores em rede funcionando como um sistema único",
+   "erradas": [
+    "um único computador com vários processadores e memória comum",
+    "um computador isolado, sem comunicação com outros",
+    "um sistema que só executa tarefas em lote, no mesmo local",
+    "um sistema em que cada máquina trabalha de modo independente"
+   ],
+   "explicacao": "Um sistema distribuído esconde a divisão dos recursos entre vários computadores conectados em rede e se apresenta como um sistema coerente. Um computador com vários processadores e memória comum é um multiprocessador.",
+   "porques": [
+    "Isso descreve um multiprocessador.",
+    "O sistema distribuído se comunica pela rede.",
+    "O sistema distribuído não é restrito a lotes.",
+    "O ponto central é a atuação coordenada."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "tipos de sistema",
+    "multiprogramação",
+    "tempo real"
+   ]
+  },
+  {
+   "enunciado": "A multiprogramação é uma técnica em que:",
+   "certa": "vários programas ficam na memória, e a CPU alterna entre eles",
+   "erradas": [
+    "um único programa ocupa a memória até terminar, sem interrupções",
+    "a CPU é desligada enquanto o programa espera uma operação de E/S",
+    "cada programa executa em um computador separado, em rede",
+    "o sistema só aceita programas de tempo real"
+   ],
+   "explicacao": "A multiprogramação aumenta o uso da CPU: quando um processo bloqueia esperando por E/S, a CPU é atribuída a outro programa na memória.",
+   "porques": [
+    "Isso é a monoprogramação.",
+    "A multiprogramação evita justamente a ociosidade da CPU.",
+    "A multiprogramação ocorre na mesma máquina.",
+    "Ela não se limita a sistemas de tempo real."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "tipos de sistema",
+    "multiprogramação",
+    "tempo real"
+   ]
+  },
+  {
+   "enunciado": "Na multitarefa preemptiva, o sistema operacional:",
+   "certa": "pode retirar a CPU de um processo, por exemplo ao fim do seu quantum",
+   "erradas": [
+    "só troca de processo quando o programa em execução decide liberar a CPU",
+    "executa os processos em ordem de chegada, sem nenhuma interrupção",
+    "impede a execução de dois processos ao mesmo tempo no sistema",
+    "usa apenas processos de prioridade máxima, sem fila de espera"
+   ],
+   "explicacao": "Na preempção, o SO retoma o controle da CPU (por interrupção de tempo, por exemplo) e a entrega a outro processo, o que garante respostas rápidas em sistemas de tempo compartilhado. Na cooperativa, a troca depende do próprio programa.",
+   "porques": [
+    "Isso descreve a multitarefa cooperativa.",
+    "Ordem de chegada sem interrupção é o FIFO não preemptivo.",
+    "Vários processos podem coexistir na memória.",
+    "Há filas e vários níveis de prioridade."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "tipos de sistema",
+    "multiprogramação",
+    "tempo real"
+   ]
+  },
+  {
+   "enunciado": "Em uma arquitetura de microkernel, o núcleo do sistema:",
+   "certa": "mantém só as funções essenciais, e os serviços rodam fora dele",
+   "erradas": [
+    "reúne todos os serviços, como drivers e sistemas de arquivos, em um só bloco",
+    "não existe, pois todos os serviços ficam nos aplicativos",
+    "executa apenas na nuvem, sem hardware local",
+    "só pode ser usado em sistemas de tempo real"
+   ],
+   "explicacao": "No microkernel, apenas a comunicação entre processos, o escalonamento básico e o gerenciamento de memória ficam no núcleo, e os drivers e serviços funcionam como processos comuns, o que aumenta a modularidade e a estabilidade. O kernel monolítico concentra tudo.",
+   "porques": [
+    "Isso descreve o kernel monolítico, como o do Linux.",
+    "O núcleo continua existindo.",
+    "O microkernel não depende da nuvem.",
+    "O microkernel não se limita ao tempo real."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "tipos de sistema",
+    "multiprogramação",
+    "tempo real"
+   ]
+  },
+  {
+   "enunciado": "Um hipervisor de tipo 1 (bare metal) é aquele que:",
+   "certa": "é executado direto sobre o hardware, sem SO hospedeiro",
+   "erradas": [
+    "é instalado como aplicativo comum dentro de um sistema operacional",
+    "só funciona dentro de contêineres Docker",
+    "é um programa de antivírus que monitora as VMs",
+    "serve apenas para emular consoles de jogos"
+   ],
+   "explicacao": "O hipervisor de tipo 1 (como o Xen e o VMware ESXi) controla o hardware e hospeda as VMs. O de tipo 2 (como VirtualBox) roda como aplicativo sobre um sistema operacional.",
+   "porques": [
+    "Isso descreve o hipervisor de tipo 2.",
+    "O hipervisor tipo 1 não depende de contêineres.",
+    "Ele não é um antivírus.",
+    "Ele não se limita a emulação de jogos."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "tipos de sistema",
+    "multiprogramação",
+    "tempo real"
+   ]
+  }
+ ]
+}

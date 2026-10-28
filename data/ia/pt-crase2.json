@@ -1,0 +1,157 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptcrase2",
+ "tags": [
+  "crase"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Assinale a alternativa em que o acento grave indicativo de crase está empregado corretamente.",
+   "certa": "Entreguei o relatório à diretora no fim da tarde.",
+   "erradas": [
+    "Começaremos o curso à partir da próxima segunda-feira.",
+    "Ele prefere o café puro à chá com leite e açúcar.",
+    "Os candidatos foram à pé até o local da prova.",
+    "Disse à ela que fosse tranquila para a reunião."
+   ],
+   "explicacao": "Há crase em 'à diretora', pois o verbo 'entregar' pede 'a' e a palavra 'diretora' é feminina e admite artigo. Nas demais, não há crase: antes de verbo ('a partir'), de palavra masculina ('a chá', 'a pé') e de pronome pessoal ('a ela').",
+   "porques": [
+    "'A partir' é locução com verbo, sem crase.",
+    "Antes de palavra masculina ('chá'), não há crase.",
+    "'A pé' é locução com palavra masculina, sem crase.",
+    "Antes de pronome pessoal ('ela'), não há crase."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "crase"
+   ]
+  },
+  {
+   "enunciado": "Em 'Refiro-me ___ senhora que atendeu ao telefone', a lacuna deve ser preenchida com:",
+   "certa": "à",
+   "erradas": [
+    "a",
+    "ao",
+    "às",
+    "há"
+   ],
+   "explicacao": "O verbo 'referir-se' pede a preposição 'a', e 'senhora' admite o artigo 'a'. A fusão de a + a resulta em 'à'.",
+   "porques": [
+    "Sem a fusão com o artigo, faltaria a crase.",
+    "'Ao' é usado antes de palavra masculina.",
+    "'Às' seria usado antes de palavra feminina no plural.",
+    "'Há' é verbo, e não a preposição."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "crase"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa que tem o uso da crase correto.",
+   "certa": "Voltamos à Itália depois de dez anos de ausência.",
+   "erradas": [
+    "Estamos dispostos à ajudar os colegas novos.",
+    "Ficamos frente à frente no corredor do prédio.",
+    "Ele trabalha de segunda à sexta no escritório.",
+    "Entregue o prêmio à qualquer participante da prova."
+   ],
+   "explicacao": "'Voltar da Itália' indica que o nome admite artigo, e por isso há crase em 'à Itália'. Nas demais, não há crase: antes de verbo, em expressão com palavras repetidas ('frente a frente'), em 'de segunda a sexta' e antes de pronome indefinido ('qualquer').",
+   "porques": [
+    "Antes de verbo, não há crase.",
+    "Em 'frente a frente', as palavras se repetem e não há crase.",
+    "Em 'de segunda a sexta', não há crase.",
+    "Antes de 'qualquer', não há crase."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "crase"
+   ]
+  },
+  {
+   "enunciado": "O uso da crase é facultativo diante de:",
+   "certa": "pronomes possessivos femininos, como 'à (ou a) minha irmã'",
+   "erradas": [
+    "palavras masculinas, como em 'Fui a (ou à) pé até o centro da cidade'",
+    "verbos no infinitivo, como em 'Começou a (ou à) chover desde cedo'",
+    "pronomes pessoais, como em 'Falei a (ou à) ela'",
+    "expressões repetidas, como em 'Dia a (ou à) dia'"
+   ],
+   "explicacao": "O artigo é opcional diante de pronomes possessivos femininos singulares e de nomes próprios femininos de pessoas, e por isso a crase é facultativa. Nas outras alternativas, a crase é proibida.",
+   "porques": [
+    "Antes de palavra masculina, a crase não é admitida.",
+    "Antes de verbo, não há crase.",
+    "Antes de pronome pessoal, não há crase.",
+    "Em expressões repetidas, não há crase."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "crase"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa em que o acento grave foi empregado de forma INCORRETA.",
+   "certa": "Ele viaja à Brasília todos os meses.",
+   "erradas": [
+    "Chegamos às duas horas da tarde.",
+    "Fui à Bahia no último feriado.",
+    "Dirigiu-se à secretária com muita educação.",
+    "Respondeu às perguntas dos jornalistas."
+   ],
+   "explicacao": "Brasília não admite artigo ('vou a Brasília'), de modo que não há crase. As demais estão corretas: 'às duas horas', 'à Bahia' (volto da Bahia), 'à secretária' e 'às perguntas'.",
+   "porques": [
+    "Há crase diante de horas determinadas.",
+    "A Bahia admite artigo.",
+    "'Secretária' admite artigo.",
+    "'Perguntas' admite artigo, e 'responder' pede 'a'."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "crase"
+   ]
+  },
+  {
+   "enunciado": "Em 'à noite', 'às vezes' e 'à medida que', o acento grave ocorre porque:",
+   "certa": "a preposição 'a' se une ao artigo feminino da palavra",
+   "erradas": [
+    "são palavras masculinas, que sempre recebem acento grave no fim da frase",
+    "são pronomes demonstrativos, que sempre dispensam o artigo",
+    "são expressões com palavras repetidas, que exigem sempre a crase",
+    "são verbos, que pedem uma preposição antes do complemento"
+   ],
+   "explicacao": "Em locuções adverbiais, prepositivas e conjuntivas formadas por palavra feminina, como 'à noite', 'às vezes' e 'à medida que', a preposição 'a' se une ao artigo feminino, e por isso há acento grave.",
+   "porques": [
+    "'Noite', 'vezes' e 'medida' são palavras femininas.",
+    "Não são pronomes demonstrativos.",
+    "Expressões com palavras repetidas dispensam a crase.",
+    "Não são verbos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "crase"
+   ]
+  },
+  {
+   "enunciado": "Em 'O diretor se referiu a pessoas que não conhecia', não há crase porque:",
+   "certa": "'pessoas' está sem artigo, só com a preposição 'a'",
+   "erradas": [
+    "'pessoas' é uma palavra masculina, que não admite o artigo",
+    "'referir-se' é um verbo que nunca pede preposição",
+    "'pessoas' é um pronome indefinido, que dispensa o artigo",
+    "'a' é um artigo definido e não admite o acento"
+   ],
+   "explicacao": "A crase exige a união da preposição 'a' com o artigo 'a(s)'. Em 'a pessoas', o substantivo está no plural e sem determinação (indefinido), logo, não há artigo, e só há a preposição.",
+   "porques": [
+    "'Pessoas' é feminino.",
+    "'Referir-se' pede a preposição 'a'.",
+    "'Pessoas' é um substantivo, e não um pronome.",
+    "O 'a' da frase é uma preposição, e não um artigo."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "crase"
+   ]
+  }
+ ]
+}

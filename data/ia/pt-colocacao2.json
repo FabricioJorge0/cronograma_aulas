@@ -1,0 +1,136 @@
+{
+ "disciplina": "Português",
+ "assunto": "Gramática",
+ "prefixo": "ptcol2",
+ "tags": [
+  "colocação pronominal"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Assinale a alternativa em que a colocação do pronome átono está de acordo com a norma-padrão.",
+   "certa": "Disseram-me que o prazo foi prorrogado.",
+   "erradas": [
+    "Me disseram que o prazo foi prorrogado.",
+    "Me tinham dito que o prazo foi prorrogado.",
+    "Me falaram que o prazo foi prorrogado.",
+    "Me informaram que o prazo foi prorrogado."
+   ],
+   "explicacao": "Na norma-padrão, não se inicia frase com pronome átono. Como o verbo abre a frase, usa-se a ênclise: 'disseram-me'.",
+   "porques": [
+    "Inicia a frase com pronome átono, o que a norma-padrão não admite.",
+    "Também inicia a frase com pronome átono.",
+    "Também inicia a frase com pronome átono.",
+    "Também inicia a frase com pronome átono."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "colocação pronominal"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a colocação pronominal está correta.",
+   "certa": "Não me convidaram para a festa de formatura.",
+   "erradas": [
+    "Não convidaram-me para a festa de formatura.",
+    "Ninguém convidou-me para a festa de formatura.",
+    "Jamais convidaram-me para a festa de formatura.",
+    "Nunca convidaram-me para a festa de formatura."
+   ],
+   "explicacao": "A palavra de sentido negativo ('não') atrai o pronome para antes do verbo (próclise): 'não me convidaram'.",
+   "porques": [
+    "Com a palavra negativa 'não', a ênclise é inadequada.",
+    "'Ninguém' atrai o pronome para antes do verbo.",
+    "'Jamais' atrai o pronome para antes do verbo.",
+    "'Nunca' atrai o pronome para antes do verbo."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "colocação pronominal"
+   ]
+  },
+  {
+   "enunciado": "Em 'Esta é a casa que ___ pertence', a colocação do pronome na norma-padrão é:",
+   "certa": "lhe pertence, pois o relativo 'que' atrai o pronome",
+   "erradas": [
+    "pertence-lhe, porque o verbo vem depois do relativo, na norma-padrão",
+    "pertence lhe, sem hífen, por estar no fim da frase",
+    "lhe, sempre no fim, depois do substantivo",
+    "pertencer-lhe, no infinitivo, sem o relativo"
+   ],
+   "explicacao": "Os pronomes relativos ('que', 'quem', 'cujo') são palavras atrativas e pedem a próclise: 'a casa que lhe pertence'.",
+   "porques": [
+    "Após pronome relativo, a ênclise não é a forma indicada.",
+    "O pronome átono não se escreve separado, sem hífen, após o verbo.",
+    "O pronome não fica no fim, depois do substantivo.",
+    "O verbo não precisa estar no infinitivo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "colocação pronominal"
+   ]
+  },
+  {
+   "enunciado": "Em relação ao verbo no futuro do presente, é INCORRETO colocar o pronome átono:",
+   "certa": "depois do verbo (ênclise), como em 'Contarei-lhe'",
+   "erradas": [
+    "antes do verbo, depois de advérbio, como em 'Amanhã lhe contarei'",
+    "no meio do verbo (mesóclise), como em 'Contar-lhe-ei'",
+    "antes do verbo, com palavra atrativa, como em 'Não lhe contarei'",
+    "no meio do verbo, em início de frase, como em 'Dar-te-ei'"
+   ],
+   "explicacao": "Com os verbos no futuro do presente e do pretérito, não se usa a ênclise ('contarei-lhe'): a norma admite a próclise ou a mesóclise ('contar-lhe-ei'), esta em início de frase.",
+   "porques": [
+    "Depois de advérbio, a próclise é admitida (e até preferida) pela norma.",
+    "A mesóclise é a forma típica no início de frase.",
+    "A palavra atrativa pede a próclise.",
+    "No início de frase, usa-se a mesóclise."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "colocação pronominal"
+   ]
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a colocação do pronome átono NÃO está de acordo com a norma-padrão.",
+   "certa": "Tinham avisado-me da mudança de sala.",
+   "erradas": [
+    "Tinham-me avisado da mudança de sala.",
+    "Não me avisaram da mudança de sala de aula.",
+    "Avisaram-me da mudança de sala.",
+    "Quando me avisaram, já era tarde."
+   ],
+   "explicacao": "Nas locuções verbais com o verbo principal no particípio, o pronome não vai depois do particípio: usa-se 'tinham-me avisado' ou 'me tinham avisado'.",
+   "porques": [
+    "Está correta: o pronome vem após o auxiliar.",
+    "Está correta: o 'não' atrai o pronome.",
+    "Está correta: o verbo abre a frase, e a ênclise é a forma indicada.",
+    "Está correta: a conjunção 'quando' atrai o pronome."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "colocação pronominal"
+   ]
+  },
+  {
+   "enunciado": "Em 'Se ___ permitem', a colocação adequada do pronome átono, segundo a norma-padrão, é:",
+   "certa": "me, pois a conjunção 'se' atrai o pronome",
+   "erradas": [
+    "-me, depois do verbo, com hífen, como em 'permitem-me'",
+    "nos, sempre no fim da frase, depois do verbo",
+    "lhe, depois do verbo, sem hífen",
+    "o, no meio do verbo, com dois hifens"
+   ],
+   "explicacao": "As conjunções subordinativas ('se', 'quando', 'embora', 'que') atraem o pronome átono para a próclise: 'se me permitem'.",
+   "porques": [
+    "Depois da conjunção, a próclise é a forma indicada.",
+    "O pronome não fica no fim da frase.",
+    "O pronome não fica sem hífen depois do verbo.",
+    "A mesóclise não se aplica a essa frase."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "colocação pronominal"
+   ]
+  }
+ ]
+}

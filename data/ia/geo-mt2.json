@@ -1,0 +1,918 @@
+{
+ "disciplina": "Geografia de MT",
+ "assunto": "Geografia de MT",
+ "prefixo": "gmt2",
+ "tags": [
+  "geografia de mato grosso"
+ ],
+ "questoes": [
+  {
+   "enunciado": "O Planalto dos Parecis, em Mato Grosso, é importante porque funciona como:",
+   "certa": "divisor de águas entre as bacias Amazônica e do rio Paraguai",
+   "erradas": [
+    "limite natural entre o Cerrado e a Mata Atlântica do litoral",
+    "área de planícies alagadas, abaixo de cem metros de altitude",
+    "região de formações vulcânicas ativas, com grandes cordilheiras",
+    "faixa de dunas e areais, sem nenhuma rede de drenagem"
+   ],
+   "explicacao": "O Planalto dos Parecis, de altitude moderada e superfície plana, é um divisor de águas: ao norte, os rios correm para a bacia Amazônica, e ao sul, para a do rio Paraguai.",
+   "porques": [
+    "A Mata Atlântica não ocorre em Mato Grosso.",
+    "As planícies alagadas são a característica do Pantanal.",
+    "Não há vulcanismo ativo nem cordilheiras no estado.",
+    "O planalto tem uma rede de drenagem bem desenvolvida."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "A Chapada dos Guimarães, próxima a Cuiabá, é um exemplo de relevo:",
+   "certa": "planáltico sedimentar, com paredões de arenito e cachoeiras",
+   "erradas": [
+    "de planície alagável, com campos cobertos por lâminas de água",
+    "cristalino de montanhas dobradas, com picos de neve permanente",
+    "de depressão salina, rodeada de dunas e lagoas costeiras",
+    "de litoral recortado, com falésias e praias de areia branca"
+   ],
+   "explicacao": "A Chapada dos Guimarães é um planalto sedimentar, com paredões de arenito, cachoeiras (como o Véu de Noiva) e cavernas, e parte dela é protegida pelo Parque Nacional.",
+   "porques": [
+    "Essa descrição é a do Pantanal.",
+    "Não há neve permanente em Mato Grosso.",
+    "O estado não tem dunas salinas nem litoral.",
+    "Mato Grosso não possui litoral."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "A Depressão Cuiabana, onde se situa a capital do estado, caracteriza-se por:",
+   "certa": "relevo rebaixado, cercado por planaltos, e calor intenso",
+   "erradas": [
+    "altitudes acima de dois mil metros, com clima sempre frio",
+    "relevo de montanhas dobradas, com geadas frequentes",
+    "planície litorânea, sob influência direta do mar",
+    "áreas de floresta densa, sem períodos secos"
+   ],
+   "explicacao": "A Depressão Cuiabana é uma área rebaixada entre planaltos, com altitudes de cerca de 150 a 200 metros, o que contribui para os calores intensos de Cuiabá, uma das capitais mais quentes do país.",
+   "porques": [
+    "Não há altitudes tão elevadas na região.",
+    "Não há montanhas dobradas nem geadas frequentes.",
+    "O estado não tem litoral.",
+    "Há uma estação seca marcada, típica do clima tropical."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "O pulso de inundação do Pantanal é o ciclo:",
+   "certa": "anual de cheia e de seca, que renova nutrientes e rege a vida",
+   "erradas": [
+    "de cultivo de soja que acompanha a estação chuvosa do norte",
+    "das queimadas, que ocorrem todos os anos na estação seca",
+    "de migração de povos indígenas entre o Pantanal e o litoral",
+    "das marés oceânicas, que atingem o Pantanal duas vezes ao ano"
+   ],
+   "explicacao": "No Pantanal, as águas das chuvas do planalto sobem lentamente e alagam a planície no verão e no outono, e baixam na seca. Esse pulso renova os nutrientes e comanda a reprodução da fauna, a pesca e a pecuária.",
+   "porques": [
+    "O pulso de inundação não tem relação com cultivos.",
+    "As queimadas não definem o ciclo natural da água.",
+    "O ciclo é hidrológico, e não de migração humana.",
+    "O Pantanal é uma planície continental, longe do mar."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "Os rios Teles Pires e Juruena, que nascem em Mato Grosso, ao se unirem formam o rio:",
+   "certa": "Tapajós, afluente do rio Amazonas",
+   "erradas": [
+    "Araguaia, afluente do rio Tocantins",
+    "Madeira, afluente do rio Purus",
+    "Paraguai, afluente do rio Paraná",
+    "Xingu, afluente do rio Paraná"
+   ],
+   "explicacao": "O Teles Pires e o Juruena se encontram na divisa de Mato Grosso com o Pará e o Amazonas, formando o Tapajós, que deságua no Amazonas, em Santarém.",
+   "porques": [
+    "O Araguaia nasce na divisa entre Goiás e Mato Grosso.",
+    "O Madeira é formado por outros rios.",
+    "O Paraguai nasce em Mato Grosso, mas não resulta dessa junção.",
+    "O Xingu é afluente do Amazonas, e não do Paraná."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "O Cerrado é chamado de 'berço das águas' porque:",
+   "certa": "abriga nascentes de importantes bacias do país",
+   "erradas": [
+    "tem as maiores chuvas do planeta ao longo de todo o ano",
+    "concentra todos os lagos de água doce do continente",
+    "forma, sozinho, o maior rio do mundo em volume",
+    "é totalmente coberto por rios navegáveis e canais"
+   ],
+   "explicacao": "No Cerrado nascem rios que abastecem as bacias Amazônica, do Tocantins-Araguaia, do Paraguai, do São Francisco e do Paraná, e o bioma funciona como grande recarga de aquíferos.",
+   "porques": [
+    "O Cerrado tem estação seca marcada.",
+    "A afirmação não é verdadeira.",
+    "O maior rio do mundo em volume é o Amazonas.",
+    "Os rios do Cerrado nem sempre são navegáveis."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "No norte de Mato Grosso, entre o Cerrado e a Floresta Amazônica, há uma faixa conhecida como:",
+   "certa": "ecótono, ou zona de transição entre biomas",
+   "erradas": [
+    "bioma novo, com espécies exclusivas e sem relação com os vizinhos",
+    "deserto frio, com vegetação de campos de altitude",
+    "mangue, formado pelo encontro de rios e mar",
+    "pampa, com vegetação rasteira típica do Sul"
+   ],
+   "explicacao": "O ecótono é a área de transição entre dois biomas, com espécies de ambos. No norte do estado, essa faixa une o Cerrado e a floresta, e é a mais ameaçada pelo avanço da fronteira agrícola.",
+   "porques": [
+    "A faixa não é um bioma separado.",
+    "Não há deserto frio em Mato Grosso.",
+    "O mangue ocorre no litoral, e o estado não tem mar.",
+    "O Pampa é um bioma do Sul do país."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "Em Mato Grosso, o fenômeno da friagem consiste em:",
+   "certa": "queda brusca de temperatura por massas de ar polar",
+   "erradas": [
+    "aumento de temperatura causado pelo avanço das queimadas",
+    "chuvas intensas e contínuas durante todo o verão",
+    "formação de neve nas áreas mais altas do Pantanal",
+    "seca prolongada na estação chuvosa, por falta de ventos"
+   ],
+   "explicacao": "A friagem é a chegada de massas de ar polar, que avançam pelo interior do continente e provocam quedas de temperatura em regiões quentes, como Mato Grosso, em geral entre maio e agosto.",
+   "porques": [
+    "A friagem reduz a temperatura, e não a eleva.",
+    "A friagem ocorre no inverno, e não no verão.",
+    "Não há neve no Pantanal.",
+    "A friagem não tem relação com falta de ventos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "A agricultura em larga escala nos solos do Cerrado de Mato Grosso depende da correção feita, principalmente, com:",
+   "certa": "calcário (calagem) e adubação",
+   "erradas": [
+    "areia e sal, aplicados antes do plantio",
+    "fogo e queima de pastagens a cada ano",
+    "água salgada, trazida das lagoas costeiras",
+    "cinzas de lenha, em quantidade igual à de adubo"
+   ],
+   "explicacao": "Os solos do Cerrado, como os Latossolos, são profundos e bem drenados, mas ácidos e pobres em nutrientes. A calagem, que reduz a acidez, e a adubação tornam a produção viável.",
+   "porques": [
+    "Areia e sal não corrigem a acidez.",
+    "O fogo não corrige o solo de forma sustentável.",
+    "O estado não tem lagoas costeiras.",
+    "A lenha não é a solução usada em larga escala."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "O tuiuiú, ave de grande porte, de pescoço negro com colar vermelho, é considerado símbolo:",
+   "certa": "do Pantanal mato-grossense",
+   "erradas": [
+    "da Floresta Amazônica de Mato Grosso",
+    "do Cerrado de Goiás",
+    "do litoral nordestino",
+    "da Mata Atlântica do Sul"
+   ],
+   "explicacao": "O tuiuiú (Jabiru mycteria) é a ave-símbolo do Pantanal, muito associada às áreas alagadas, onde se alimenta de peixes.",
+   "porques": [
+    "O tuiuiú é mais associado ao Pantanal.",
+    "Não é o símbolo do Cerrado de Goiás.",
+    "O litoral nordestino não é o seu habitat típico.",
+    "Não é o símbolo da Mata Atlântica."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "O Complexo de Áreas Protegidas do Pantanal foi reconhecido pela Unesco, em 2000, como:",
+   "certa": "Patrimônio Natural da Humanidade",
+   "erradas": [
+    "Patrimônio Cultural Imaterial",
+    "Reserva Biológica Nacional, categoria do SNUC",
+    "Monumento Histórico do Mercosul",
+    "Patrimônio Industrial do Brasil"
+   ],
+   "explicacao": "O título da Unesco de Patrimônio Natural da Humanidade, concedido em 2000, reconhece a importância da biodiversidade do Pantanal.",
+   "porques": [
+    "O título é natural, e não imaterial.",
+    "A Reserva Biológica é uma categoria brasileira de unidade de conservação, e não um título da Unesco.",
+    "Não existe esse monumento do Mercosul.",
+    "Não se trata de patrimônio industrial."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "relevo",
+    "hidrografia",
+    "clima",
+    "vegetação"
+   ]
+  },
+  {
+   "enunciado": "O Código Estadual do Meio Ambiente de Mato Grosso é instituído pela:",
+   "certa": "Lei Complementar nº 38, de 1995",
+   "erradas": [
+    "Lei Complementar nº 04, de 1990",
+    "Lei Complementar nº 112, de 2002",
+    "Lei nº 12.651, de 2012",
+    "Lei nº 9.985, de 2000"
+   ],
+   "explicacao": "A LC nº 38/1995 institui o Código Estadual do Meio Ambiente. A LC 04/1990 é o estatuto dos servidores, a LC 112/2002, o Código de Ética Funcional, a Lei 12.651/2012, o Código Florestal, e a Lei 9.985/2000, o SNUC.",
+   "porques": [
+    "A LC 04/1990 trata do estatuto dos servidores.",
+    "A LC 112/2002 trata da ética funcional.",
+    "A Lei 12.651/2012 é o Código Florestal federal.",
+    "A Lei 9.985/2000 institui o SNUC."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "gestão ambiental",
+    "licenciamento",
+    "unidade de conservação"
+   ]
+  },
+  {
+   "enunciado": "O Cadastro Ambiental Rural (CAR) é:",
+   "certa": "um registro eletrônico obrigatório dos imóveis rurais",
+   "erradas": [
+    "um programa de crédito subsidiado para pequenos agricultores",
+    "um documento que dá o título definitivo da terra ao posseiro",
+    "um imposto cobrado sobre a produção de soja e milho",
+    "uma licença para a queima controlada de pastagens"
+   ],
+   "explicacao": "O CAR, criado pelo Código Florestal (Lei 12.651/2012), é um registro público eletrônico que reúne informações sobre APPs, Reserva Legal e vegetação de cada imóvel, base para o controle e o planejamento ambiental.",
+   "porques": [
+    "O crédito rural é outra política.",
+    "O CAR não é título de propriedade.",
+    "O CAR não é um imposto.",
+    "O CAR não autoriza queimadas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "gestão ambiental",
+    "licenciamento",
+    "unidade de conservação"
+   ]
+  },
+  {
+   "enunciado": "As Áreas de Preservação Permanente (APPs) incluem, por exemplo:",
+   "certa": "as margens de rios, as nascentes e os topos de morros",
+   "erradas": [
+    "os pastos formados em áreas de lavoura abandonada",
+    "as áreas urbanas já loteadas e com infraestrutura",
+    "as áreas de plantio de soja com alta produtividade no estado",
+    "os campos de golfe e outras áreas de lazer de uso privado"
+   ],
+   "explicacao": "As APPs são áreas protegidas, com ou sem vegetação, que têm a função de proteger recursos hídricos, a estabilidade geológica e a biodiversidade. Margens de rios, nascentes e topos de morros são exemplos.",
+   "porques": [
+    "Pastos não são APPs por si só.",
+    "Áreas já urbanizadas seguem outro regime.",
+    "Áreas de lavoura não são APPs.",
+    "Áreas de lazer não são APPs."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "gestão ambiental",
+    "licenciamento",
+    "unidade de conservação"
+   ]
+  },
+  {
+   "enunciado": "Nos imóveis rurais de Cerrado situados na Amazônia Legal, o Código Florestal exige Reserva Legal de:",
+   "certa": "35% da área do imóvel",
+   "erradas": [
+    "80% da área do imóvel",
+    "20% da área do imóvel",
+    "50% da área do imóvel",
+    "10% da área do imóvel"
+   ],
+   "explicacao": "Na Amazônia Legal, a Reserva Legal é de 80% em área de floresta, de 35% em área de Cerrado e de 20% em campos gerais. Fora da Amazônia Legal, é de 20%.",
+   "porques": [
+    "80% vale para área de floresta na Amazônia Legal.",
+    "20% vale para campos gerais e fora da Amazônia Legal.",
+    "50% não é percentual exigido nessa regra.",
+    "10% não é percentual de Reserva Legal."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "gestão ambiental",
+    "licenciamento",
+    "unidade de conservação"
+   ]
+  },
+  {
+   "enunciado": "No licenciamento ambiental, as três licenças concedidas em sequência são:",
+   "certa": "licença prévia, licença de instalação e licença de operação",
+   "erradas": [
+    "licença de uso, licença de compra e licença de venda",
+    "licença municipal, licença estadual e licença federal",
+    "licença de plantio, licença de colheita e licença de transporte",
+    "licença social, licença política e licença financeira"
+   ],
+   "explicacao": "A licença prévia (LP) aprova a localização e a concepção do projeto, a de instalação (LI) autoriza a implantação, e a de operação (LO) autoriza o funcionamento, após a verificação das condições.",
+   "porques": [
+    "Essas licenças não existem no licenciamento ambiental.",
+    "A competência do órgão varia, mas as licenças são outras.",
+    "Não há licenças específicas de plantio e colheita.",
+    "Essas licenças não existem."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "gestão ambiental",
+    "licenciamento",
+    "unidade de conservação"
+   ]
+  },
+  {
+   "enunciado": "Pelo Sistema Nacional de Unidades de Conservação (SNUC), um parque nacional e uma estação ecológica fazem parte do grupo de:",
+   "certa": "proteção integral, com uso apenas indireto dos recursos",
+   "erradas": [
+    "uso sustentável, que admite o uso direto e a exploração",
+    "proteção parcial, que permite a mineração em larga escala",
+    "uso livre, aberto à ocupação e ao loteamento",
+    "preservação cultural, que protege só o patrimônio histórico"
+   ],
+   "explicacao": "O SNUC (Lei 9.985/2000) divide as unidades de conservação em proteção integral (parques, estações ecológicas, reservas biológicas) e uso sustentável (APAs, reservas extrativistas, florestas nacionais, entre outras).",
+   "porques": [
+    "O uso sustentável é outro grupo.",
+    "Não existe grupo de proteção parcial no SNUC.",
+    "Não existe grupo de uso livre.",
+    "O SNUC trata de áreas naturais, e não de patrimônio histórico."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "gestão ambiental",
+    "licenciamento",
+    "unidade de conservação"
+   ]
+  },
+  {
+   "enunciado": "A Moratória da Soja, firmada em 2006, é:",
+   "certa": "um pacto voluntário de empresas contra soja de áreas desmatadas",
+   "erradas": [
+    "uma lei federal que proíbe o plantio de soja em todo o estado de Mato Grosso",
+    "um imposto cobrado pelo estado sobre a exportação de soja para a China",
+    "um programa de crédito para a compra de máquinas agrícolas",
+    "um acordo para aumentar a produção de soja no Pantanal"
+   ],
+   "explicacao": "A Moratória da Soja é um pacto entre empresas do setor, o governo e organizações da sociedade civil para não comercializar soja de áreas desmatadas no bioma Amazônia a partir de um marco temporal.",
+   "porques": [
+    "Não é uma lei federal nem proíbe o plantio.",
+    "Não é um imposto.",
+    "Não é um programa de crédito.",
+    "Seu objetivo é reduzir o desmatamento, e não ampliar a produção."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "gestão ambiental",
+    "licenciamento",
+    "unidade de conservação"
+   ]
+  },
+  {
+   "enunciado": "O sistema Prodes, do Inpe, é utilizado para:",
+   "certa": "medir o desmatamento anual por corte raso, via satélite",
+   "erradas": [
+    "prever as chuvas e as secas nas regiões Nordeste e Sul",
+    "medir a produtividade das lavouras de soja por hectare",
+    "fiscalizar as barragens e os reservatórios de água",
+    "contar as espécies de aves migratórias do Pantanal"
+   ],
+   "explicacao": "O Prodes é o programa do Inpe que calcula, com imagens de satélite, a taxa anual de desmatamento por corte raso na Amazônia Legal. O Deter, do mesmo instituto, emite alertas em tempo quase real.",
+   "porques": [
+    "A previsão do tempo é feita por outros sistemas.",
+    "O Prodes não mede a produtividade agrícola.",
+    "O Prodes não fiscaliza barragens.",
+    "O Prodes não conta aves."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "gestão ambiental",
+    "licenciamento",
+    "unidade de conservação"
+   ]
+  },
+  {
+   "enunciado": "A prática de plantar milho logo após a colheita da soja, comum em Mato Grosso, é conhecida como:",
+   "certa": "safrinha, ou segunda safra",
+   "erradas": [
+    "pousio, com a terra descansada por vários anos",
+    "agricultura itinerante, com queima da mata",
+    "plantio direto na palha, sem o uso de cultivos",
+    "consórcio com pecuária de subsistência"
+   ],
+   "explicacao": "Na safrinha, o milho é semeado após a colheita da soja, aproveitando o fim das chuvas. Isso fez de Mato Grosso o maior produtor nacional de milho de segunda safra.",
+   "porques": [
+    "No pousio, a terra descansa sem cultivo.",
+    "A agricultura itinerante envolve a derrubada e a queima da mata.",
+    "O plantio direto não dispensa o cultivo.",
+    "O consórcio com a pecuária é outra prática."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "agropecuária",
+    "indústria"
+   ]
+  },
+  {
+   "enunciado": "Sorriso, Lucas do Rio Verde e Sapezal estão entre os maiores produtores de:",
+   "certa": "soja e outros grãos, no eixo do agronegócio",
+   "erradas": [
+    "petróleo e gás natural, extraídos em campos terrestres",
+    "café e cacau, em plantações de áreas montanhosas",
+    "cana-de-açúcar, em pequenas usinas do litoral",
+    "borracha natural, na floresta do sul do estado"
+   ],
+   "explicacao": "Esses municípios, no médio-norte e no oeste do estado, têm lavouras mecanizadas em larga escala, principalmente de soja, milho e algodão, além de agroindústrias.",
+   "porques": [
+    "Não há produção de petróleo nessas áreas.",
+    "Café e cacau não são a base da produção local.",
+    "Mato Grosso não tem litoral.",
+    "A borracha não é a principal cultura desses municípios."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "agropecuária",
+    "indústria"
+   ]
+  },
+  {
+   "enunciado": "O etanol de milho, em expansão em Mato Grosso, é produzido:",
+   "certa": "em usinas que usam o milho e geram também ração animal",
+   "erradas": [
+    "apenas a partir da cana-de-açúcar, em pequenos engenhos",
+    "a partir do petróleo, em refinarias do estado",
+    "somente a partir de resíduos de soja, sem milho",
+    "em fábricas que importam o milho de outros países"
+   ],
+   "explicacao": "As usinas de etanol de milho aproveitam a grande produção local do cereal e geram subprodutos, como o DDG, usado na alimentação do gado, o que liga a agroindústria à pecuária.",
+   "porques": [
+    "O etanol de milho é feito a partir do milho.",
+    "Não vem de petróleo.",
+    "O milho é a matéria-prima, e não resíduos de soja.",
+    "O milho é produzido no próprio estado."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "agropecuária",
+    "indústria"
+   ]
+  },
+  {
+   "enunciado": "A BR-163, que atravessa Mato Grosso de sul a norte, é importante para:",
+   "certa": "escoar grãos do estado até portos do Pará, no Arco Norte",
+   "erradas": [
+    "levar petróleo do Pantanal para as refinarias do Sul",
+    "ligar Mato Grosso diretamente ao litoral do Nordeste",
+    "transportar apenas turistas para a Chapada dos Guimarães",
+    "abastecer o estado com produtos importados da Argentina"
+   ],
+   "explicacao": "A BR-163, que liga Cuiabá a Santarém (PA), é um dos principais eixos de escoamento da soja e do milho mato-grossenses até os portos fluviais da Amazônia, no chamado Arco Norte.",
+   "porques": [
+    "Não há extração de petróleo no Pantanal.",
+    "A rodovia segue para o Pará, e não para o Nordeste.",
+    "A rodovia atende principalmente ao transporte de cargas.",
+    "O fluxo principal é de exportação, e não de importações da Argentina."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "agropecuária",
+    "indústria"
+   ]
+  },
+  {
+   "enunciado": "A chegada da ferrovia a Rondonópolis foi importante porque ela:",
+   "certa": "leva grãos a Santos com frete menor que o das rodovias",
+   "erradas": [
+    "liga Cuiabá ao litoral do Nordeste por trilhos eletrificados",
+    "elimina a necessidade de portos para exportar a soja",
+    "substitui o transporte de grãos por hidrovias na região norte",
+    "foi construída para transportar apenas passageiros"
+   ],
+   "explicacao": "A ferrovia, que liga Rondonópolis ao porto de Santos, reduz o custo do frete em relação às rodovias, especialmente para cargas pesadas e de longa distância, como a soja e o milho.",
+   "porques": [
+    "Não há ligação ferroviária direta com o Nordeste.",
+    "Os portos continuam necessários para exportar.",
+    "A ferrovia complementa o transporte, e não substitui hidrovias.",
+    "A ferrovia foi pensada para o transporte de cargas."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "agropecuária",
+    "indústria"
+   ]
+  },
+  {
+   "enunciado": "O programa estadual de incentivos fiscais à industrialização e ao comércio, em Mato Grosso, é o:",
+   "certa": "Prodeic",
+   "erradas": [
+    "Proálcool",
+    "Pronaf",
+    "Sudam",
+    "Bolsa Família"
+   ],
+   "explicacao": "O Prodeic (Programa de Desenvolvimento Industrial e Comercial de Mato Grosso) concede incentivos fiscais para atrair e manter indústrias e atividades de comércio no estado. Proálcool e Pronaf são federais, e a Sudam é uma superintendência de desenvolvimento.",
+   "porques": [
+    "O Proálcool foi um programa federal de incentivo ao etanol.",
+    "O Pronaf é um programa federal de crédito à agricultura familiar.",
+    "A Sudam é um órgão federal de desenvolvimento da Amazônia.",
+    "O Bolsa Família é um programa de transferência de renda."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "economia",
+    "agropecuária",
+    "indústria"
+   ]
+  },
+  {
+   "enunciado": "O principal destino das exportações do agronegócio mato-grossense, como soja e carne, é:",
+   "certa": "a China",
+   "erradas": [
+    "os Estados Unidos",
+    "a Argentina",
+    "a Austrália",
+    "a Rússia"
+   ],
+   "explicacao": "A China é, há anos, o maior comprador de soja e de carne de Mato Grosso, o que mostra a inserção do estado como fornecedor de commodities ao mercado global.",
+   "porques": [
+    "Os Estados Unidos não são o maior comprador.",
+    "A Argentina é concorrente na produção de soja.",
+    "A Austrália é concorrente em carne bovina.",
+    "A Rússia não é o maior comprador."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "agropecuária",
+    "indústria"
+   ]
+  },
+  {
+   "enunciado": "A baixa densidade demográfica de Mato Grosso é explicada principalmente:",
+   "certa": "pela grande extensão territorial e pela ocupação recente",
+   "erradas": [
+    "pela falta de terras agricultáveis em todo o território",
+    "pelo clima polar, que impede a vida humana na maior parte do ano",
+    "pela proibição de cidades em áreas de Cerrado",
+    "pela existência de poucos rios navegáveis no interior do estado"
+   ],
+   "explicacao": "O estado é muito extenso e tem ocupação recente, concentrada ao longo dos eixos de colonização e nas áreas urbanas, o que reduz a densidade média, de cerca de quatro habitantes por quilômetro quadrado.",
+   "porques": [
+    "O estado tem muitas terras agricultáveis.",
+    "O clima de Mato Grosso é tropical.",
+    "Não há proibição de cidades no Cerrado.",
+    "A navegabilidade dos rios não explica a densidade."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ]
+  },
+  {
+   "enunciado": "De acordo com o Censo 2022 do IBGE, entre 2010 e 2022 a população de Mato Grosso cresceu:",
+   "certa": "acima da média nacional, puxada por migração e agronegócio",
+   "erradas": [
+    "abaixo da média do país, com forte queda do número de habitantes",
+    "de forma igual à do Brasil, sem diferenças regionais",
+    "apenas nas áreas rurais, com êxodo das cidades",
+    "menos que a de todos os outros estados"
+   ],
+   "explicacao": "Mato Grosso passou de cerca de 3 milhões para 3,66 milhões de habitantes, um crescimento maior que o do país como um todo, com atração de migrantes pela expansão econômica.",
+   "porques": [
+    "Não houve queda da população.",
+    "O crescimento foi maior que o do Brasil.",
+    "O crescimento é predominantemente urbano.",
+    "Outros estados cresceram menos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ]
+  },
+  {
+   "enunciado": "Cuiabá e Várzea Grande formam uma conurbação, ou seja:",
+   "certa": "suas áreas urbanas são contíguas e se unem fisicamente",
+   "erradas": [
+    "as duas cidades têm o mesmo prefeito e a mesma Câmara",
+    "as duas cidades ficam em estados diferentes, na fronteira",
+    "as duas cidades foram fundadas no mesmo dia",
+    "as duas cidades deixaram de existir como municípios"
+   ],
+   "explicacao": "Conurbação é a junção de áreas urbanas de cidades vizinhas. Cuiabá e Várzea Grande, separadas pelo rio Cuiabá, têm integração física e funcional e fazem parte da região metropolitana do Vale do Rio Cuiabá.",
+   "porques": [
+    "Cada cidade mantém prefeito e Câmara próprios.",
+    "Ambas ficam em Mato Grosso.",
+    "A conurbação não tem relação com a data de fundação.",
+    "As duas continuam sendo municípios distintos."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ]
+  },
+  {
+   "enunciado": "Os componentes do Índice de Desenvolvimento Humano (IDH) são:",
+   "certa": "renda, educação e longevidade",
+   "erradas": [
+    "renda, emprego e moradia",
+    "população, território e clima",
+    "produção, exportação e consumo",
+    "violência, transporte e energia"
+   ],
+   "explicacao": "O IDH combina três dimensões: renda (PIB per capita ou renda nacional bruta), educação (anos de estudo) e longevidade (expectativa de vida ao nascer). Ele varia de 0 a 1.",
+   "porques": [
+    "Emprego e moradia não compõem o IDH.",
+    "População, território e clima não são seus componentes.",
+    "Produção, exportação e consumo não compõem o índice.",
+    "Violência, transporte e energia não são os seus componentes."
+   ],
+   "dificuldade": "facil",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ]
+  },
+  {
+   "enunciado": "O índice de Gini é usado para medir:",
+   "certa": "a desigualdade na distribuição de renda, de 0 a 1",
+   "erradas": [
+    "o nível de poluição do ar nas cidades e nas áreas rurais",
+    "a produtividade média das lavouras por hectare",
+    "a taxa de mortalidade infantil em cada município",
+    "a expectativa de vida da população ao nascer"
+   ],
+   "explicacao": "O coeficiente de Gini vai de 0 (todos têm a mesma renda) a 1 (uma pessoa concentra toda a renda). Quanto mais próximo de 1, maior a desigualdade.",
+   "porques": [
+    "A poluição é medida por outros índices.",
+    "A produtividade é medida por rendimento agrícola.",
+    "A mortalidade infantil é outro indicador.",
+    "A expectativa de vida é um componente do IDH."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ]
+  },
+  {
+   "enunciado": "O chamado 'bônus demográfico' é o período em que:",
+   "certa": "a parcela em idade ativa é alta frente à de dependentes",
+   "erradas": [
+    "a população total diminui rapidamente em todas as faixas de idade",
+    "o número de idosos supera o de crianças e de adultos juntos",
+    "a taxa de natalidade supera a de mortalidade em dez vezes",
+    "o país deixa de receber migrantes e passa a exportar"
+   ],
+   "explicacao": "No bônus demográfico, a queda da fecundidade faz crescer a proporção de pessoas em idade de trabalhar frente a crianças e idosos, o que pode favorecer o crescimento econômico se houver emprego e educação.",
+   "porques": [
+    "Não se trata de queda da população total.",
+    "O envelhecimento é o fim do bônus, e não o bônus.",
+    "Não há relação de dez vezes entre natalidade e mortalidade.",
+    "A migração não define o bônus demográfico."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ]
+  },
+  {
+   "enunciado": "O êxodo rural, observado em Mato Grosso a partir de meados do século XX, está ligado principalmente:",
+   "certa": "à mecanização do campo e à concentração de terras",
+   "erradas": [
+    "à descoberta de ouro nas grandes cidades do litoral",
+    "à proibição de moradia em áreas rurais",
+    "ao aumento da demanda de mão de obra no campo",
+    "à falta de qualquer tipo de infraestrutura nas cidades"
+   ],
+   "explicacao": "A mecanização, a concentração fundiária e a oferta de serviços urbanos estimulam a saída de pessoas do campo para as cidades. O resultado é uma população majoritariamente urbana.",
+   "porques": [
+    "Mato Grosso não tem litoral.",
+    "Não há proibição de moradia no campo.",
+    "A mecanização reduziu a demanda de mão de obra.",
+    "As cidades oferecem mais serviços que o campo."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ]
+  },
+  {
+   "enunciado": "Rondonópolis se destaca, na rede urbana de Mato Grosso, como polo:",
+   "certa": "agroindustrial e logístico, com ferrovia e grãos",
+   "erradas": [
+    "turístico de praia, com balneários e resorts na orla",
+    "minerador de petróleo e gás, com plataformas e refinarias",
+    "cafeeiro, com grandes fazendas históricas",
+    "siderúrgico de aço, com altos-fornos"
+   ],
+   "explicacao": "Rondonópolis, no sul do estado, é um importante centro de agroindústria e de logística, com terminais ferroviários e rodoviários que atendem à produção de grãos, e tem posição de destaque entre as maiores cidades.",
+   "porques": [
+    "O estado não tem praias.",
+    "Não há exploração de petróleo na cidade.",
+    "O café não é a base da economia local.",
+    "Não é um centro siderúrgico."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ]
+  },
+  {
+   "enunciado": "Em cidades como Sinop e Lucas do Rio Verde, a urbanização acelerada decorreu principalmente:",
+   "certa": "da colonização agrícola e do avanço do agronegócio",
+   "erradas": [
+    "da descoberta de petróleo na região, nos anos 1990",
+    "da transferência da capital federal para o norte",
+    "da instalação de grandes portos marítimos",
+    "do fim da atividade agrícola na região"
+   ],
+   "explicacao": "Essas cidades nasceram e cresceram com a colonização e com o agronegócio, que atrai migrantes e gera empregos em comércio, serviços e agroindústria.",
+   "porques": [
+    "Não houve descoberta de petróleo que explique o fenômeno.",
+    "A capital federal é Brasília.",
+    "Mato Grosso não tem portos marítimos.",
+    "A atividade agrícola é a base do crescimento."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ]
+  },
+  {
+   "enunciado": "Um desafio urbano comum às cidades de Mato Grosso que crescem rapidamente é a:",
+   "certa": "insuficiência de saneamento, como o tratamento de esgoto",
+   "erradas": [
+    "falta de população em idade de trabalhar nas áreas centrais",
+    "ausência total de comércio e de serviços",
+    "excesso de áreas verdes, sem nenhum uso urbano",
+    "baixa demanda por moradias, com preços em queda"
+   ],
+   "explicacao": "O crescimento acelerado exige infraestrutura de saneamento, transporte e moradia. A cobertura de esgoto tratado ainda é um dos pontos frágeis em boa parte das cidades brasileiras, inclusive em Mato Grosso.",
+   "porques": [
+    "Há população em idade ativa.",
+    "As cidades oferecem comércio e serviços.",
+    "O problema não é excesso de áreas verdes.",
+    "A demanda por moradia costuma pressionar os preços."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ]
+  },
+  {
+   "enunciado": "A estrutura fundiária de Mato Grosso é marcada por:",
+   "certa": "predomínio de grandes propriedades voltadas às commodities",
+   "erradas": [
+    "predomínio de minifúndios com produção apenas de subsistência",
+    "ausência total de grandes propriedades rurais",
+    "propriedade coletiva da terra em todo o território",
+    "uso exclusivo da terra para turismo e lazer"
+   ],
+   "explicacao": "A ocupação do estado, apoiada em colonização e incentivos, concentrou terras em grandes fazendas de soja, milho, algodão e pecuária, voltadas à exportação, ao lado de assentamentos e da agricultura familiar.",
+   "porques": [
+    "Há minifúndios, mas não são o padrão predominante.",
+    "Há muitas grandes propriedades.",
+    "A propriedade é predominantemente privada.",
+    "A principal atividade é a agropecuária."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "agropecuária",
+    "indústria"
+   ]
+  },
+  {
+   "enunciado": "A expressão 'fronteira agrícola' refere-se:",
+   "certa": "à expansão das áreas agropecuárias sobre novos territórios",
+   "erradas": [
+    "à linha divisória entre Mato Grosso e a Bolívia",
+    "ao limite do território dos povos indígenas",
+    "à divisa entre as zonas urbana e rural das grandes capitais do país",
+    "às áreas onde a agricultura é proibida"
+   ],
+   "explicacao": "A fronteira agrícola é o avanço da agropecuária sobre áreas ainda pouco exploradas, como o Cerrado e a Amazônia. Em Mato Grosso, esse movimento ocorreu do sul para o norte.",
+   "porques": [
+    "A divisa com a Bolívia é uma fronteira política.",
+    "Não se trata do limite de terras indígenas.",
+    "Não se refere à divisa urbano-rural.",
+    "A fronteira agrícola indica avanço, e não proibição."
+   ],
+   "dificuldade": "media",
+   "tags": [
+    "economia",
+    "agropecuária",
+    "indústria"
+   ]
+  },
+  {
+   "enunciado": "O 'complexo soja', no agronegócio de Mato Grosso, envolve:",
+   "certa": "a produção do grão e o esmagamento, com farelo e óleo",
+   "erradas": [
+    "apenas o plantio do grão, sem nenhuma indústria associada",
+    "somente a exportação de produtos importados da Ásia",
+    "a criação de gado em áreas de floresta nativa",
+    "a extração de petróleo em áreas de lavoura"
+   ],
+   "explicacao": "Além do cultivo, o complexo da soja inclui o esmagamento, que gera farelo (ração animal) e óleo (alimentação e biodiesel), e a logística de exportação. Há ligação direta com as criações de aves e suínos.",
+   "porques": [
+    "O complexo inclui a indústria de processamento.",
+    "Trata-se de produção local para exportação.",
+    "Não se refere à criação de gado em floresta.",
+    "Não envolve extração de petróleo."
+   ],
+   "dificuldade": "dificil",
+   "tags": [
+    "economia",
+    "agropecuária",
+    "indústria"
+   ]
+  }
+ ]
+}
