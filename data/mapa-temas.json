@@ -1,91 +1,7 @@
 {
- "versao": "277dd3aa8f",
- "geradoEm": "2026-10-28T22:29:11.168Z",
+ "versao": "ba878a8b1f",
+ "geradoEm": "2026-10-30T18:21:09.842Z",
  "itens": {
-  "1027-b1-1": {
-   "rotulo": "Segurança da Informação: Conceitos 1",
-   "disciplina": "TI",
-   "assunto": "Segurança da Informação",
-   "tags": [
-    "confidencialidade",
-    "integridade",
-    "disponibilidade",
-    "autenticação"
-   ],
-   "nivel": "exato",
-   "qtd": 25
-  },
-  "1027-b2-1": {
-   "rotulo": "SO: Fundamentos 1",
-   "disciplina": "TI",
-   "assunto": "Sistemas Operacionais",
-   "tags": [
-    "sistema operacional",
-    "kernel"
-   ],
-   "nivel": "exato",
-   "qtd": 17
-  },
-  "1027-b3-1": {
-   "rotulo": "História de MT 9 (Guerra do Paraguai)",
-   "disciplina": "História de MT",
-   "assunto": "História de MT",
-   "tags": [
-    "guerra do paraguai",
-    "tríplice aliança"
-   ],
-   "rel": {
-    "disciplina": "Humanas (ENEM)",
-    "assunto": "Ciências Humanas (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1027-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
-  "1028-b1-1": {
-   "rotulo": "Segurança da Informação: Ataques e Malwares 4",
-   "disciplina": "TI",
-   "assunto": "Segurança da Informação",
-   "tags": [
-    "malware",
-    "vírus",
-    "ataque",
-    "phishing",
-    "ransomware"
-   ],
-   "nivel": "exato",
-   "qtd": 32
-  },
-  "1028-b2-1": {
-   "rotulo": "DevOps 2",
-   "disciplina": "TI",
-   "assunto": "DevOps",
-   "tags": [
-    "devops",
-    "integração contínua",
-    "entrega contínua"
-   ],
-   "nivel": "exato",
-   "qtd": 42
-  },
-  "1028-b3-1": {
-   "rotulo": "Legislação: LC 112/02 aula 2",
-   "disciplina": "Legislação",
-   "assunto": "LC 112/02",
-   "tags": [
-    "ética funcional",
-    "servidor"
-   ],
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1028-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
   "1029-b1-1": {
    "rotulo": "CI/CD 1",
    "disciplina": "TI",
@@ -130,6 +46,13 @@
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
+  "1031-b2-1": {
+   "rotulo": "25 questões de Segurança da Informação e DevOps",
+   "disciplina": "TI",
+   "assunto": "Segurança da Informação",
+   "nivel": "exato",
+   "qtd": 148
+  },
   "1030-b1-1-v4": {
    "rotulo": "Ética e Filosofia: Assédio moral e sexual",
    "disciplina": "Ética e Filosofia",
@@ -172,13 +95,6 @@
   "1030-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1031-b2-1": {
-   "rotulo": "25 questões de Segurança da Informação e DevOps",
-   "disciplina": "TI",
-   "assunto": "Segurança da Informação",
-   "nivel": "exato",
-   "qtd": 148
   },
   "1102-b1-1": {
    "rotulo": "LGPD 2",
@@ -413,6 +329,12 @@
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
+  "1107-b2-1": {
+   "rotulo": "30 questões de TI",
+   "disciplina": "TI",
+   "nivel": "exato",
+   "qtd": 671
+  },
   "1106-b1-1": {
    "rotulo": "Banco de Dados: Projeto de BD 3",
    "disciplina": "TI",
@@ -475,12 +397,6 @@
   "1106-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1107-b2-1": {
-   "rotulo": "30 questões de TI",
-   "disciplina": "TI",
-   "nivel": "exato",
-   "qtd": 671
   },
   "1109-b1-1": {
    "rotulo": "LGPD 3",
@@ -670,6 +586,12 @@
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
+  "1114-b2-1": {
+   "rotulo": "35 questões de TI",
+   "disciplina": "TI",
+   "nivel": "exato",
+   "qtd": 671
+  },
   "1113-b1-1": {
    "rotulo": "Banco de Dados: Normalização 12",
    "disciplina": "TI",
@@ -714,12 +636,6 @@
   "1113-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1114-b2-1": {
-   "rotulo": "35 questões de TI",
-   "disciplina": "TI",
-   "nivel": "exato",
-   "qtd": 671
   },
   "1116-b1-1": {
    "rotulo": "Big Data: Vs 4",
@@ -939,6 +855,12 @@
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
+  "1121-b2-1": {
+   "rotulo": "35 questões (IA, Dados, SO, SQL)",
+   "disciplina": "TI",
+   "nivel": "exato",
+   "qtd": 671
+  },
   "1120-b1-1": {
    "rotulo": "SO: Processo 7",
    "disciplina": "TI",
@@ -972,12 +894,6 @@
   "1120-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1121-b2-1": {
-   "rotulo": "35 questões (IA, Dados, SO, SQL)",
-   "disciplina": "TI",
-   "nivel": "exato",
-   "qtd": 671
   },
   "1123-b1-1": {
    "rotulo": "SO: Sistema de Arquivos 15",
@@ -1170,6 +1086,12 @@
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
+  "1128-b2-1": {
+   "rotulo": "40 questões (ITIL, COBIT, IoT, Blockchain, SO)",
+   "disciplina": "TI",
+   "nivel": "exato",
+   "qtd": 671
+  },
   "1127-b1-1": {
    "rotulo": "COBIT 3",
    "disciplina": "TI",
@@ -1209,12 +1131,6 @@
   "1127-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1128-b2-1": {
-   "rotulo": "40 questões (ITIL, COBIT, IoT, Blockchain, SO)",
-   "disciplina": "TI",
-   "nivel": "exato",
-   "qtd": 671
   },
   "1130-b1-1": {
    "rotulo": "COBIT 7",
@@ -1449,6 +1365,16 @@
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
+  "1205-b1-1": {
+   "rotulo": "Simulado cronometrado de 40 questões de TI",
+   "acao": "simulado",
+   "disciplina": "TI",
+   "qtd": 40
+  },
+  "1205-b3-1": {
+   "rotulo": "Revisão dos erros",
+   "status": "erradas"
+  },
   "1204-b1-1": {
    "rotulo": "Estruturas de dados, busca e ordenação",
    "disciplina": "TI",
@@ -1519,16 +1445,6 @@
   "1204-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1205-b1-1": {
-   "rotulo": "Simulado cronometrado de 40 questões de TI",
-   "acao": "simulado",
-   "disciplina": "TI",
-   "qtd": 40
-  },
-  "1205-b3-1": {
-   "rotulo": "Revisão dos erros",
-   "status": "erradas"
   },
   "1207-b1-1": {
    "rotulo": "Simulado de 30 questões de Gerais e Básicos",
