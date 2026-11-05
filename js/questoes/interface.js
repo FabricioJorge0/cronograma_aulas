@@ -110,11 +110,14 @@
   function montarConjuntoDoDia(data, novo) {
     const salvos = lerHoje();
     const temas = (window.Cronograma && window.Cronograma.temasDoDia(data)) || [];
+    const assinatura = temas.map((t) => t.rotulo).join('|');          // muda quando as aulas do dia mudam de lugar
     let reg = !novo ? salvos[data] : null;
+    if (reg && reg.assinatura !== undefined && reg.assinatura !== assinatura) reg = null;
     if (reg) reg.ids = (reg.ids || []).filter((id) => S.porId.has(id));
     if (!reg || !reg.ids.length) {
       const semente = novo ? Math.floor(Math.random() * 1e9) : Number(data.replace(/-/g, '')) || 1;
       reg = Q.hoje.montar(temas, S.lista, S.ctx, semente, 10);
+      reg.assinatura = assinatura;
       salvos[data] = reg;
       salvarHoje(salvos);
     }

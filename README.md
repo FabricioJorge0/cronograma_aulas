@@ -26,6 +26,27 @@ Para usar no celular, hospede a pasta (por exemplo no GitHub Pages ou Netlify) o
 | Abrir o site no dia a dia | Nada |
 | Editei o JSON (links, textos) | Rodar `atualizar-dados.bat` uma vez e recarregar a página |
 | Quero backup do progresso | Botão Exportar |
+| Me atrasei e quero reorganizar as aulas | Botão **Redistribuir aulas** (veja abaixo) |
+| Quero mudar uma aula de dia | Segure e arraste a aula até o outro dia (veja abaixo) |
+
+### 3. Mudar as aulas de dia (redistribuir e arrastar)
+O `data/cronograma.json` é o cronograma **original** e o site nunca o altera. As mudanças que você faz ficam só no seu navegador (`localStorage`, chave `cronograma-sema-mt-posicoes-v1`) e são aplicadas por cima do original.
+
+- **🔄 Redistribuir aulas:** pega as aulas que você ainda **não marcou como feitas**, inclusive as de dias que já passaram, e as espalha a partir de hoje até a última aula do plano. Os **dias úteis** ficam com **3 aulas**; quando isso não basta, alguns passam a ter **4**, espalhados ao longo das semanas (cada semana tem pelo menos um dia de 4). Nunca há **duas aulas da mesma matéria** no mesmo dia (campo `subarea`: duas de História de MT, por exemplo, não caem juntas). A ordem de estudo dentro de cada matéria é mantida. Os **sábados só entram se nem 4 por dia bastar**. Aulas já feitas ficam onde estão.
+- **↩️ Cronograma original:** desfaz a redistribuição **e** as aulas que você arrastou. O que você marcou como feito não muda.
+- **Arrastar:** segure uma aula (com o mouse, ou o dedo por meio segundo) e solte sobre outro dia. Perto da borda da tela a página rola sozinha, e, ao passar sobre uma semana fechada ou outra aba de mês, ela abre. Pode soltar também num domingo. Só o dia da prova não aceita. Em cada aula há ainda o botão **⇄ Mover**, que lista os dias para escolher (útil no celular). Depois de qualquer mudança aparece uma mensagem com **Desfazer**.
+- Podem ser movidas as aulas de TI, Gerais, Básicos, Redação e os resumos. Os blocos de questões, simulados e revisão ficam no dia deles.
+- Um aviso amarelo no topo diz quantas aulas estão fora do dia original.
+- **Exportar** e **Importar** levam também as aulas que mudaram de dia (arquivos antigos, só com o progresso, continuam funcionando).
+- Se você estiver muito atrasado e não houver dias suficientes até o fim do plano, a redistribuição **não deixa aula de fora**: ela avisa antes de confirmar que alguns dias vão passar de 4 aulas ou repetir matéria.
+
+Para **refazer o cronograma original** (por exemplo, tirar os dias que já passaram e reorganizar tudo), use o script, que aplica a mesma regra do botão:
+```
+node scripts/redistribuir-cronograma.js --a-partir-de 2026-11-05          (só mostra)
+node scripts/redistribuir-cronograma.js --a-partir-de 2026-11-05 --gravar (grava o JSON e o data/cronograma.js)
+node scripts/gerar-mapa-temas.js
+```
+Os `id` das aulas não mudam, então o progresso marcado continua valendo. As mudanças do navegador são guardadas por `id`: se um `id` deixar de existir, a mudança é ignorada.
 
 ## Como editar o cronograma
 Estrutura de `data/cronograma.json`: `semanas > dias > blocos > itens`. Cada item tem:
@@ -136,4 +157,4 @@ As regras (que título vira que disciplina, assunto e tags) ficam na lista `REGR
 ## Outros ajustes
 - **Tema claro/escuro:** o botão ☀️/🌙, no canto da barra do topo, alterna entre os dois. Sem escolha sua, o site segue o tema do sistema (por isso pode aparecer claro num computador e escuro em outro). Ao clicar, a escolha fica salva neste navegador e vale nas duas telas. Quem cuida disso é `js/tema.js`.
 - Cores e visual: `css/style.css` e `css/questoes.css` (variáveis no topo; as cores escuras estão em dois blocos, o do tema automático e o do tema escolhido no botão, e devem ser editadas juntas).
-- Comportamento: `js/app.js` (cronograma) e `js/questoes/` (aba Questões), ambos comentados.
+- Comportamento: `js/app.js` (cronograma), `js/redistribuir.js` (regras de mover e redistribuir aulas) e `js/questoes/` (aba Questões), todos comentados.

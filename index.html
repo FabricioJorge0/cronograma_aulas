@@ -36,9 +36,13 @@
       <button id="btn-imprimir" type="button">🖨️ Imprimir</button>
       <button id="btn-exportar" type="button">⬇️ Exportar</button>
       <button id="btn-importar" type="button">⬆️ Importar</button>
+      <button id="btn-redistribuir" type="button" title="Redistribui as aulas que você ainda não fez, a partir de hoje">🔄 Redistribuir aulas</button>
+      <button id="btn-original" type="button" title="Desfaz a redistribuição e as aulas que você arrastou" disabled>↩️ Cronograma original</button>
       <button id="btn-reset" type="button" class="perigo">Resetar</button>
       <input type="file" id="arquivo" accept="application/json,.json" hidden>
     </div>
+
+    <p id="aviso-pers" class="aviso-pers" hidden></p>
 
     <div class="filtros">
       <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
@@ -51,7 +55,8 @@
 
   <nav class="abas" id="abas" aria-label="Meses"></nav>
   <main id="conteudo"></main>
-  <p class="rodape">Progresso salvo neste navegador. Use Exportar para guardar uma cópia.</p>
+  <p class="rodape">Progresso salvo neste navegador. Use Exportar para guardar uma cópia. Para mudar uma aula de dia, segure e arraste.</p>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   </div>
 
   <!-- Tela de Questões (carregada só na primeira vez que você abre) -->
@@ -59,6 +64,7 @@
 
   <!-- Cópia do JSON para funcionar ao abrir com duplo clique (file://). Ver README. -->
   <script src="data/cronograma.js"></script>
+  <script src="js/redistribuir.js"></script>
   <script src="js/app.js"></script>
 
   <!-- Aba Questões: adaptador, armazenamento (IndexedDB), banco, filtros, estatísticas, simulado e interface -->
