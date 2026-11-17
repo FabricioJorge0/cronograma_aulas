@@ -18,8 +18,19 @@ const desde = args.includes('--a-partir-de') ? args[args.indexOf('--a-partir-de'
 if (!/^\d{4}-\d{2}-\d{2}$/.test(desde || '')) { console.error('Informe a data: --a-partir-de AAAA-MM-DD'); process.exit(1); }
 
 const c = JSON.parse(fs.readFileSync(arqJson, 'utf8'));
+// --considerar-de AAAA-MM-DD: aulas dos dias entre essa data e --a-partir-de também entram na redistribuição
+// --manter id1,id2: aulas de dias anteriores que devem ser mantidas mesmo assim
+const considerarDe = args.includes('--considerar-de') ? args[args.indexOf('--considerar-de') + 1] : desde;
+const manter = args.includes('--manter') ? args[args.indexOf('--manter') + 1].split(',') : [];
+const extras = [];
+c.semanas.forEach((s) => s.dias.forEach((d) => {
+  if (d.data < desde) (d.blocos || []).forEach((b) => b.itens.forEach((i) => {
+    if (R.ehAula(i) && (d.data >= considerarDe || manter.includes(i.id))) extras.push(i);
+  }));
+}));
 c.semanas.forEach((s) => { s.dias = s.dias.filter((d) => d.data >= desde); });
 c.semanas = c.semanas.filter((s) => s.dias.length);
+if (extras.length) c.semanas[0].dias[0].blocos.unshift({ nome: 'Bloco 0', minutos: 0, itens: extras });
 
 const antes = R.listarItens(c.semanas).filter((x) => R.ehAula(x.item)).length;
 const plano = R.planejar({ semanas: c.semanas, base: c.semanas, feitos: {}, hoje: desde });

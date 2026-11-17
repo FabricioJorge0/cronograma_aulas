@@ -1,338 +1,7 @@
 {
- "versao": "a51f7dedd9",
- "geradoEm": "2026-11-05T23:17:58.142Z",
+ "versao": "4e7cf53e86",
+ "geradoEm": "2026-11-17T21:11:17.197Z",
  "itens": {
-  "1104-b1-1": {
-   "rotulo": "IA 2 (Turing e tipos de IA)",
-   "disciplina": "TI",
-   "assunto": "IA e Dados (Aprendizado de Máquina)",
-   "tags": [
-    "inteligência artificial",
-    "aprendizado",
-    "rede neural",
-    "linguagem natural",
-    "visão computacional"
-   ],
-   "nivel": "exato",
-   "qtd": 130
-  },
-  "1105-b1-2": {
-   "rotulo": "Segurança da Informação: Análise de Vulnerabilidades II",
-   "disciplina": "TI",
-   "assunto": "Segurança da Informação",
-   "tags": [
-    "penetração",
-    "pentest",
-    "vulnerabilidade",
-    "exploit",
-    "fuzz"
-   ],
-   "nivel": "exato",
-   "qtd": 23
-  },
-  "1104-b3-1-v2": {
-   "rotulo": "História de MT 12 (Cultura Guarani)",
-   "disciplina": "História de MT",
-   "assunto": "História de MT",
-   "tags": [
-    "guarani",
-    "cultura"
-   ],
-   "rel": {
-    "disciplina": "Humanas (ENEM)",
-    "assunto": "Ciências Humanas (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 7
-  },
-  "1105-b3-1-v2-v3": {
-   "rotulo": "Português: Morfologia IV",
-   "disciplina": "Português",
-   "assunto": "Gramática",
-   "tags": [
-    "morfologia"
-   ],
-   "rel": {
-    "disciplina": "Português",
-    "assunto": "Interpretação e linguagens (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 11
-  },
-  "1104-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
-  "1104-b2-1": {
-   "rotulo": "IA 3 (Áreas da IA)",
-   "disciplina": "TI",
-   "assunto": "IA e Dados (Aprendizado de Máquina)",
-   "tags": [
-    "inteligência artificial",
-    "aprendizado",
-    "rede neural",
-    "linguagem natural",
-    "visão computacional"
-   ],
-   "nivel": "exato",
-   "qtd": 130
-  },
-  "1106-b1-1": {
-   "rotulo": "Banco de Dados: Projeto de BD 3",
-   "disciplina": "TI",
-   "assunto": "Banco de Dados",
-   "tags": [
-    "sql",
-    "normalização",
-    "relacional",
-    "entidade",
-    "transação",
-    "acid"
-   ],
-   "nivel": "exato",
-   "qtd": 29
-  },
-  "1104-b3-2": {
-   "rotulo": "História de MT 14 (Economia na Primeira República)",
-   "disciplina": "História de MT",
-   "assunto": "História de MT",
-   "tags": [
-    "primeira república"
-   ],
-   "rel": {
-    "disciplina": "Humanas (ENEM)",
-    "assunto": "Ciências Humanas (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 10
-  },
-  "1105-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
-  "1107-b2-1": {
-   "rotulo": "30 questões de TI",
-   "disciplina": "TI",
-   "nivel": "exato",
-   "qtd": 671
-  },
-  "1105-b1-1": {
-   "rotulo": "IA 7 (Tipos de Aprendizado)",
-   "disciplina": "TI",
-   "assunto": "IA e Dados (Aprendizado de Máquina)",
-   "tags": [
-    "inteligência artificial",
-    "aprendizado",
-    "rede neural",
-    "linguagem natural",
-    "visão computacional"
-   ],
-   "nivel": "exato",
-   "qtd": 130
-  },
-  "1106-b1-2": {
-   "rotulo": "Banco de Dados: MER 5",
-   "disciplina": "TI",
-   "assunto": "Banco de Dados",
-   "tags": [
-    "sql",
-    "normalização",
-    "relacional",
-    "entidade",
-    "transação",
-    "acid"
-   ],
-   "nivel": "exato",
-   "qtd": 29
-  },
-  "1109-b1-1": {
-   "rotulo": "LGPD 3",
-   "disciplina": "TI",
-   "assunto": "LGPD",
-   "tags": [
-    "lgpd",
-    "proteção de dados",
-    "dados pessoais",
-    "privacidade"
-   ],
-   "rel": {
-    "disciplina": "TI",
-    "assunto": "Segurança da Informação"
-   },
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1106-b3-1-v3": {
-   "rotulo": "Português: Morfologia V",
-   "disciplina": "Português",
-   "assunto": "Gramática",
-   "tags": [
-    "morfologia"
-   ],
-   "rel": {
-    "disciplina": "Português",
-    "assunto": "Interpretação e linguagens (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 11
-  },
-  "1106-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
-  "1105-b2-1": {
-   "rotulo": "IA 24 (Aprendizado por Reforço)",
-   "disciplina": "TI",
-   "assunto": "IA e Dados (Aprendizado de Máquina)",
-   "tags": [
-    "inteligência artificial",
-    "aprendizado",
-    "rede neural",
-    "linguagem natural",
-    "visão computacional"
-   ],
-   "nivel": "exato",
-   "qtd": 130
-  },
-  "1106-b2-1": {
-   "rotulo": "Banco de Dados: Modelo Relacional 9",
-   "disciplina": "TI",
-   "assunto": "Banco de Dados",
-   "tags": [
-    "sql",
-    "normalização",
-    "relacional",
-    "entidade",
-    "transação",
-    "acid"
-   ],
-   "nivel": "exato",
-   "qtd": 29
-  },
-  "1109-b2-1": {
-   "rotulo": "Zero Trust, GDPR, Firewall, IDS/IPS e WAF",
-   "disciplina": "TI",
-   "assunto": "Segurança da Informação",
-   "tags": [
-    "firewall",
-    "zero trust",
-    "intrusão",
-    "ids"
-   ],
-   "nivel": "exato",
-   "qtd": 16
-  },
-  "1109-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
-  "1110-b1-1": {
-   "rotulo": "IA 19 (Redes Neurais)",
-   "disciplina": "TI",
-   "assunto": "IA e Dados (Aprendizado de Máquina)",
-   "tags": [
-    "inteligência artificial",
-    "aprendizado",
-    "rede neural",
-    "linguagem natural",
-    "visão computacional"
-   ],
-   "nivel": "exato",
-   "qtd": 130
-  },
-  "1111-b1-1": {
-   "rotulo": "Docker 2",
-   "disciplina": "TI",
-   "assunto": "DevOps",
-   "tags": [
-    "docker",
-    "container",
-    "imagem"
-   ],
-   "nivel": "exato",
-   "qtd": 29
-  },
-  "1109-b3-1-v2": {
-   "rotulo": "História de MT 13 (Coronelismo)",
-   "disciplina": "História de MT",
-   "assunto": "História de MT",
-   "tags": [
-    "coronelismo"
-   ],
-   "rel": {
-    "disciplina": "Humanas (ENEM)",
-    "assunto": "Ciências Humanas (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 6
-  },
-  "1110-b3-1": {
-   "rotulo": "Geografia de MT: Econômicas 1",
-   "disciplina": "Geografia de MT",
-   "assunto": "Geografia de MT",
-   "tags": [
-    "economia",
-    "agropecuária",
-    "indústria"
-   ],
-   "rel": {
-    "disciplina": "Humanas (ENEM)",
-    "assunto": "Ciências Humanas (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 15
-  },
-  "1110-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
-  "1110-b2-1": {
-   "rotulo": "IA 26 (Deep Learning)",
-   "disciplina": "TI",
-   "assunto": "IA e Dados (Aprendizado de Máquina)",
-   "tags": [
-    "inteligência artificial",
-    "aprendizado",
-    "rede neural",
-    "linguagem natural",
-    "visão computacional"
-   ],
-   "nivel": "exato",
-   "qtd": 130
-  },
-  "1111-b2-1": {
-   "rotulo": "JSON e API REST 1",
-   "disciplina": "TI",
-   "assunto": "Arquitetura de Software",
-   "tags": [
-    "microsserviços",
-    "soa",
-    "soap",
-    "rest",
-    "web service"
-   ],
-   "nivel": "exato",
-   "qtd": 9
-  },
-  "1111-b3-1": {
-   "rotulo": "Português: Sintaxe 13",
-   "disciplina": "Português",
-   "assunto": "Gramática",
-   "tags": [
-    "sintaxe",
-    "sujeito"
-   ],
-   "rel": {
-    "disciplina": "Português",
-    "assunto": "Interpretação e linguagens (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 13
-  },
-  "1111-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
   "1112-b1-1": {
    "rotulo": "IA 29 (PLN)",
    "disciplina": "TI",
@@ -388,15 +57,9 @@
    "nivel": "exato",
    "qtd": 17
   },
-  "1112-b4-1": {
+  "1117-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1114-b2-1": {
-   "rotulo": "35 questões de TI",
-   "disciplina": "TI",
-   "nivel": "exato",
-   "qtd": 671
   },
   "1112-b2-1": {
    "rotulo": "IA 32 (Visão Computacional)",
@@ -442,23 +105,7 @@
    "nivel": "exato",
    "qtd": 13
   },
-  "1118-b3-1": {
-   "rotulo": "Geografia de MT: População 1",
-   "disciplina": "Geografia de MT",
-   "assunto": "Geografia de MT",
-   "tags": [
-    "população",
-    "migração",
-    "urbanização"
-   ],
-   "rel": {
-    "disciplina": "Humanas (ENEM)",
-    "assunto": "Ciências Humanas (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 15
-  },
-  "1113-b4-1": {
+  "1118-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
@@ -500,14 +147,35 @@
    "nivel": "exato",
    "qtd": 9
   },
-  "1117-b3-1-v2": {
-   "rotulo": "Português: Compreensão e Interpretação",
-   "disciplina": "Português",
-   "assunto": "Interpretação e linguagens (ENEM)",
+  "1119-b1-1": {
+   "rotulo": "SO: Tipos 2",
+   "disciplina": "TI",
+   "assunto": "Sistemas Operacionais",
+   "tags": [
+    "tipos de sistema",
+    "multiprogramação",
+    "tempo real"
+   ],
    "nivel": "exato",
-   "qtd": 116
+   "qtd": 10
   },
-  "1116-b4-1": {
+  "1118-b3-1": {
+   "rotulo": "Geografia de MT: População 1",
+   "disciplina": "Geografia de MT",
+   "assunto": "Geografia de MT",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ],
+   "rel": {
+    "disciplina": "Humanas (ENEM)",
+    "assunto": "Ciências Humanas (ENEM)"
+   },
+   "nivel": "exato",
+   "qtd": 15
+  },
+  "1119-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
@@ -545,36 +213,30 @@
    "nivel": "exato",
    "qtd": 29
   },
-  "1119-b1-1": {
-   "rotulo": "SO: Tipos 2",
+  "1117-b3-1-v2": {
+   "rotulo": "Português: Compreensão e Interpretação",
+   "disciplina": "Português",
+   "assunto": "Interpretação e linguagens (ENEM)",
+   "nivel": "exato",
+   "qtd": 116
+  },
+  "1121-b2-1": {
+   "rotulo": "35 questões (IA, Dados, SO, SQL)",
+   "disciplina": "TI",
+   "nivel": "exato",
+   "qtd": 671
+  },
+  "1119-b2-1": {
+   "rotulo": "SO: Gerência do Processador 4 (escalonamento)",
    "disciplina": "TI",
    "assunto": "Sistemas Operacionais",
    "tags": [
-    "tipos de sistema",
-    "multiprogramação",
-    "tempo real"
+    "escalonamento",
+    "processador",
+    "round robin"
    ],
    "nivel": "exato",
-   "qtd": 10
-  },
-  "1119-b3-1": {
-   "rotulo": "História de MT 16 (Política Fundiária)",
-   "disciplina": "História de MT",
-   "assunto": "História de MT",
-   "tags": [
-    "política fundiária",
-    "conflito"
-   ],
-   "rel": {
-    "disciplina": "Humanas (ENEM)",
-    "assunto": "Ciências Humanas (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 9
-  },
-  "1117-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
+   "qtd": 16
   },
   "1117-b2-1": {
    "rotulo": "BI: ETL 5",
@@ -610,21 +272,37 @@
    "nivel": "exato",
    "qtd": 29
   },
-  "1119-b2-1": {
-   "rotulo": "SO: Gerência do Processador 4 (escalonamento)",
-   "disciplina": "TI",
-   "assunto": "Sistemas Operacionais",
+  "1119-b3-1": {
+   "rotulo": "História de MT 16 (Política Fundiária)",
+   "disciplina": "História de MT",
+   "assunto": "História de MT",
    "tags": [
-    "escalonamento",
-    "processador",
-    "round robin"
+    "política fundiária",
+    "conflito"
    ],
+   "rel": {
+    "disciplina": "Humanas (ENEM)",
+    "assunto": "Ciências Humanas (ENEM)"
+   },
    "nivel": "exato",
-   "qtd": 16
+   "qtd": 9
   },
-  "1118-b4-1": {
+  "1120-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
+  },
+  "1124-b1-1": {
+   "rotulo": "IoT 2",
+   "disciplina": "TI",
+   "assunto": "IoT e Edge",
+   "tags": [
+    "iot",
+    "internet das coisas",
+    "edge",
+    "sensor"
+   ],
+   "nivel": "exato",
+   "qtd": 13
   },
   "1118-b1-1": {
    "rotulo": "BI: Modelo Dimensional 7 (estrela e floco de neve)",
@@ -656,19 +334,6 @@
    "nivel": "exato",
    "qtd": 27
   },
-  "1124-b1-1": {
-   "rotulo": "IoT 2",
-   "disciplina": "TI",
-   "assunto": "IoT e Edge",
-   "tags": [
-    "iot",
-    "internet das coisas",
-    "edge",
-    "sensor"
-   ],
-   "nivel": "exato",
-   "qtd": 13
-  },
   "1120-b3-1-v2": {
    "rotulo": "Português: Coesão Textual",
    "disciplina": "Português",
@@ -676,27 +341,9 @@
    "nivel": "exato",
    "qtd": 116
   },
-  "1119-b4-1": {
+  "1123-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1121-b2-1": {
-   "rotulo": "35 questões (IA, Dados, SO, SQL)",
-   "disciplina": "TI",
-   "nivel": "exato",
-   "qtd": 671
-  },
-  "1120-b2-1": {
-   "rotulo": "SO: Gerência de Memória 13",
-   "disciplina": "TI",
-   "assunto": "Sistemas Operacionais",
-   "tags": [
-    "memória",
-    "paginação",
-    "segmentação"
-   ],
-   "nivel": "exato",
-   "qtd": 24
   },
   "1124-b1-2": {
    "rotulo": "Edge Computing",
@@ -710,6 +357,18 @@
    ],
    "nivel": "exato",
    "qtd": 13
+  },
+  "1120-b2-1": {
+   "rotulo": "SO: Gerência de Memória 13",
+   "disciplina": "TI",
+   "assunto": "Sistemas Operacionais",
+   "tags": [
+    "memória",
+    "paginação",
+    "segmentação"
+   ],
+   "nivel": "exato",
+   "qtd": 24
   },
   "1123-b3-1": {
    "rotulo": "Português: Pontuação 42",
@@ -725,20 +384,9 @@
    "nivel": "exato",
    "qtd": 11
   },
-  "1120-b4-1": {
+  "1124-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1123-b1-1": {
-   "rotulo": "SO: Sistema de Arquivos 15",
-   "disciplina": "TI",
-   "assunto": "Sistemas Operacionais",
-   "tags": [
-    "arquivo",
-    "diretório"
-   ],
-   "nivel": "exato",
-   "qtd": 26
   },
   "1124-b2-1": {
    "rotulo": "Blockchain 1",
@@ -751,6 +399,17 @@
    ],
    "nivel": "exato",
    "qtd": 14
+  },
+  "1123-b1-1": {
+   "rotulo": "SO: Sistema de Arquivos 15",
+   "disciplina": "TI",
+   "assunto": "Sistemas Operacionais",
+   "tags": [
+    "arquivo",
+    "diretório"
+   ],
+   "nivel": "exato",
+   "qtd": 26
   },
   "1124-b3-1-v2-v3": {
    "rotulo": "Legislação: LC 04/90 aula 2",
@@ -777,21 +436,9 @@
    "nivel": "exato",
    "qtd": 11
   },
-  "1123-b4-1": {
+  "1125-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1123-b2-1": {
-   "rotulo": "Linux: Shell 7",
-   "disciplina": "TI",
-   "assunto": "Sistemas Operacionais",
-   "tags": [
-    "linux",
-    "shell",
-    "unix"
-   ],
-   "nivel": "exato",
-   "qtd": 9
   },
   "1125-b1-1": {
    "rotulo": "ITIL 4 Introdução",
@@ -802,6 +449,18 @@
     "incidente",
     "problema",
     "serviço"
+   ],
+   "nivel": "exato",
+   "qtd": 9
+  },
+  "1123-b2-1": {
+   "rotulo": "Linux: Shell 7",
+   "disciplina": "TI",
+   "assunto": "Sistemas Operacionais",
+   "tags": [
+    "linux",
+    "shell",
+    "unix"
    ],
    "nivel": "exato",
    "qtd": 9
@@ -817,7 +476,7 @@
    "nivel": "exato",
    "qtd": 13
   },
-  "1124-b4-1": {
+  "1126-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
@@ -870,9 +529,11 @@
    "nivel": "exato",
    "qtd": 13
   },
-  "1125-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
+  "1128-b2-1": {
+   "rotulo": "40 questões (ITIL, COBIT, IoT, Blockchain, SO)",
+   "disciplina": "TI",
+   "nivel": "exato",
+   "qtd": 671
   },
   "1125-b2-1": {
    "rotulo": "ITIL 4 Sistema de Valor 3",
@@ -899,44 +560,21 @@
    "nivel": "exato",
    "qtd": 12
   },
-  "1201-b3-1": {
-   "rotulo": "História de MT 17 (Divisão do Estado)",
-   "disciplina": "História de MT",
-   "assunto": "História de MT",
+  "1203-b1-1": {
+   "rotulo": "Riscos, BCP/DRP",
+   "disciplina": "TI",
+   "assunto": "Segurança da Informação",
    "tags": [
-    "divisão do estado",
-    "mato grosso do sul"
+    "continuidade",
+    "risco",
+    "desastre"
    ],
-   "rel": {
-    "disciplina": "Humanas (ENEM)",
-    "assunto": "Ciências Humanas (ENEM)"
-   },
    "nivel": "exato",
-   "qtd": 18
+   "qtd": 12
   },
-  "1202-b3-1-v2": {
-   "rotulo": "Português: Colocação Pronominal",
-   "disciplina": "Português",
-   "assunto": "Gramática",
-   "tags": [
-    "colocação pronominal"
-   ],
-   "rel": {
-    "disciplina": "Português",
-    "assunto": "Interpretação e linguagens (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 10
-  },
-  "1126-b4-1": {
+  "1127-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1128-b2-1": {
-   "rotulo": "40 questões (ITIL, COBIT, IoT, Blockchain, SO)",
-   "disciplina": "TI",
-   "nivel": "exato",
-   "qtd": 671
   },
   "1126-b1-1": {
    "rotulo": "ITIL Práticas 6",
@@ -962,8 +600,8 @@
    "nivel": "exato",
    "qtd": 12
   },
-  "1203-b1-1": {
-   "rotulo": "Riscos, BCP/DRP",
+  "1203-b1-2": {
+   "rotulo": "NBR 22313 aula 1",
    "disciplina": "TI",
    "assunto": "Segurança da Informação",
    "tags": [
@@ -974,7 +612,22 @@
    "nivel": "exato",
    "qtd": 12
   },
-  "1127-b4-1": {
+  "1201-b3-1": {
+   "rotulo": "História de MT 17 (Divisão do Estado)",
+   "disciplina": "História de MT",
+   "assunto": "História de MT",
+   "tags": [
+    "divisão do estado",
+    "mato grosso do sul"
+   ],
+   "rel": {
+    "disciplina": "Humanas (ENEM)",
+    "assunto": "Ciências Humanas (ENEM)"
+   },
+   "nivel": "exato",
+   "qtd": 18
+  },
+  "1130-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
@@ -1008,18 +661,6 @@
    "nivel": "exato",
    "qtd": 14
   },
-  "1203-b1-2": {
-   "rotulo": "NBR 22313 aula 1",
-   "disciplina": "TI",
-   "assunto": "Segurança da Informação",
-   "tags": [
-    "continuidade",
-    "risco",
-    "desastre"
-   ],
-   "nivel": "exato",
-   "qtd": 12
-  },
   "1203-b2-1": {
    "rotulo": "DNS/DHCP",
    "disciplina": "TI",
@@ -1031,7 +672,21 @@
    "nivel": "exato",
    "qtd": 9
   },
-  "1130-b4-1": {
+  "1202-b3-1-v2": {
+   "rotulo": "Português: Colocação Pronominal",
+   "disciplina": "Português",
+   "assunto": "Gramática",
+   "tags": [
+    "colocação pronominal"
+   ],
+   "rel": {
+    "disciplina": "Português",
+    "assunto": "Interpretação e linguagens (ENEM)"
+   },
+   "nivel": "exato",
+   "qtd": 10
+  },
+  "1201-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
@@ -1060,6 +715,25 @@
    "nivel": "exato",
    "qtd": 9
   },
+  "1204-b1-1": {
+   "rotulo": "Estruturas de dados, busca e ordenação",
+   "disciplina": "TI",
+   "assunto": "Algoritmos e Estruturas de Dados",
+   "tags": [
+    "pilha",
+    "fila",
+    "árvore",
+    "ordenação",
+    "busca",
+    "hash"
+   ],
+   "nivel": "exato",
+   "qtd": 35
+  },
+  "1202-b4-1": {
+   "rotulo": "10 questões de TI do dia + caderno de erros",
+   "acao": "hoje"
+  },
   "1203-b2-2": {
    "rotulo": "Windows Server AD 8",
    "disciplina": "TI",
@@ -1071,10 +745,6 @@
    ],
    "nivel": "exato",
    "qtd": 7
-  },
-  "1201-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
   },
   "1127-b2-1": {
    "rotulo": "COBIT 4",
@@ -1101,36 +771,19 @@
    "nivel": "exato",
    "qtd": 9
   },
-  "1204-b1-1": {
-   "rotulo": "Estruturas de dados, busca e ordenação",
+  "1204-b1-2": {
+   "rotulo": "Complexidade 1",
    "disciplina": "TI",
    "assunto": "Algoritmos e Estruturas de Dados",
    "tags": [
-    "pilha",
-    "fila",
-    "árvore",
-    "ordenação",
-    "busca",
-    "hash"
+    "complexidade",
+    "notação",
+    "algoritmo"
    ],
    "nivel": "exato",
-   "qtd": 35
+   "qtd": 68
   },
-  "1203-b3-1": {
-   "rotulo": "Português: Concordância 65",
-   "disciplina": "Português",
-   "assunto": "Gramática",
-   "tags": [
-    "concordância"
-   ],
-   "rel": {
-    "disciplina": "Português",
-    "assunto": "Interpretação e linguagens (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1202-b4-1": {
+  "1203-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
@@ -1145,18 +798,6 @@
    "nivel": "exato",
    "qtd": 9
   },
-  "1204-b1-2": {
-   "rotulo": "Complexidade 1",
-   "disciplina": "TI",
-   "assunto": "Algoritmos e Estruturas de Dados",
-   "tags": [
-    "complexidade",
-    "notação",
-    "algoritmo"
-   ],
-   "nivel": "exato",
-   "qtd": 68
-  },
   "1204-b3-1": {
    "rotulo": "UX/UCD",
    "disciplina": "TI",
@@ -1170,9 +811,19 @@
    "nivel": "exato",
    "qtd": 14
   },
-  "1203-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
+  "1203-b3-1": {
+   "rotulo": "Português: Concordância 65",
+   "disciplina": "Português",
+   "assunto": "Gramática",
+   "tags": [
+    "concordância"
+   ],
+   "rel": {
+    "disciplina": "Português",
+    "assunto": "Interpretação e linguagens (ENEM)"
+   },
+   "nivel": "exato",
+   "qtd": 12
   },
   "1205-b1-1": {
    "rotulo": "Simulado cronometrado de 40 questões de TI",

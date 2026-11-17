@@ -19,7 +19,9 @@
   const ehAula = (i) => CATS_AULA.includes(i.categoria);
   const ehMovel = (i) => CATS_MOVEIS.includes(i.categoria);
   const diaUtil = (data) => { const w = new Date(data + 'T12:00:00').getDay(); return w >= 1 && w <= 5; };
-  const materia = (i) => i.subarea || String(i.titulo || '').split(':')[0];
+  // matérias que nunca ficam no mesmo dia (contam como uma só na hora de distribuir)
+  const GRUPOS = { 'Português': 'Português/História', 'História de MT': 'Português/História' };
+  const materia = (i) => { const m = i.subarea || String(i.titulo || '').split(':')[0]; return GRUPOS[m] || m; };
   const copia = (x) => JSON.parse(JSON.stringify(x));
   const grupo = (i) => (i.categoria === 'TI' || i.categoria === 'Resumo' ? 0 : (i.categoria === 'Redação' ? 2 : 1));
 
