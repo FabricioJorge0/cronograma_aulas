@@ -31,6 +31,15 @@ c.semanas.forEach((s) => s.dias.forEach((d) => {
 c.semanas.forEach((s) => { s.dias = s.dias.filter((d) => d.data >= desde); });
 c.semanas = c.semanas.filter((s) => s.dias.length);
 if (extras.length) c.semanas[0].dias[0].blocos.unshift({ nome: 'Bloco 0', minutos: 0, itens: extras });
+// --remover id1,id2: aulas que saem do cronograma (as de menor peso no edital, quando não há dias para todas)
+const remover = args.includes('--remover') ? args[args.indexOf('--remover') + 1].split(',') : [];
+if (remover.length) {
+  const achados = new Set();
+  c.semanas.forEach((s) => s.dias.forEach((d) => (d.blocos || []).forEach((b) => {
+    b.itens = b.itens.filter((i) => { if (remover.includes(i.id)) { achados.add(i.id); console.log('removida:', i.id, i.titulo); return false; } return true; });
+  })));
+  remover.filter((id) => !achados.has(id)).forEach((id) => console.log('AVISO: id não encontrado entre os dias mantidos:', id));
+}
 
 const antes = R.listarItens(c.semanas).filter((x) => R.ehAula(x.item)).length;
 const plano = R.planejar({ semanas: c.semanas, base: c.semanas, feitos: {}, hoje: desde });
