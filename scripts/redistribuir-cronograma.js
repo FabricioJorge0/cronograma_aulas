@@ -42,7 +42,36 @@ if (remover.length) {
 }
 
 const antes = R.listarItens(c.semanas).filter((x) => R.ehAula(x.item)).length;
-const plano = R.planejar({ semanas: c.semanas, base: c.semanas, feitos: {}, hoje: desde });
+// --ter-qui-4: cada dia com 3 aulas e só terça e quinta com 4 (sábados entram, domingos não). Não cabe mais aula do que isso.
+function planejarTerQui() {
+  const ult0 = R.listarItens(c.semanas).filter((x) => R.ehAula(x.item)).map((x) => x.data).sort().pop();
+  const ate = args.includes('--ate') ? args[args.indexOf('--ate') + 1] : ult0;   // --ate AAAA-MM-DD: último dia com aula
+  const ult = ate > ult0 ? ate : ult0;
+  const dias = c.semanas.flatMap((s) => s.dias).filter((d) => d.tipo === 'estudo' && d.data >= desde && d.data <= ult && new Date(d.data + 'T12:00:00').getDay() !== 0).map((d) => d.data);
+  const cap = (d) => ([2, 4].includes(new Date(d + 'T12:00:00').getDay()) ? 4 : 3);
+  const fila = R.listarItens(c.semanas).filter((x) => R.ehAula(x.item));
+  const total = dias.reduce((a, d) => a + cap(d), 0);
+  console.log('capacidade:', total, 'aulas:', fila.length, 'dias:', dias.length);
+  if (fila.length > total) throw new Error('Há ' + fila.length + ' aulas para ' + total + ' vagas: remova ' + (fila.length - total) + ' com --remover');
+  const q = new Map();
+  fila.forEach((x) => { const m = R.materia(x.item); if (!q.has(m)) q.set(m, []); q.get(m).push(x); });
+  const atribuicao = {};
+  let faltam = fila.length;
+  dias.forEach((d, i) => {
+    const vagasRestantes = dias.slice(i).reduce((a, x) => a + cap(x), 0);
+    const hoje = Math.min(cap(d), Math.ceil(faltam * cap(d) / vagasRestantes));
+    const usadas = new Set();
+    for (let n = 0; n < hoje; n++) {
+      const cand = [...q.entries()].filter(([m, l]) => l.length && !usadas.has(m)).sort((a, b) => b[1].length - a[1].length || a[1][0].ordem - b[1][0].ordem);
+      if (!cand.length) break;
+      const [m, l] = cand[0];
+      atribuicao[l.shift().item.id] = d; usadas.add(m); faltam--;
+    }
+  });
+  if (faltam) throw new Error('Sobraram ' + faltam + ' aulas sem lugar');
+  return { atribuicao, avisos: [], dias: dias.length, aulas: fila.length };
+}
+const plano = args.includes('--ter-qui-4') ? planejarTerQui() : R.planejar({ semanas: c.semanas, base: c.semanas, feitos: {}, hoje: desde });
 console.log('aulas:', plano.aulas, '| dias usados:', plano.dias, '| avisos:', plano.avisos.length ? plano.avisos.join(' ') : 'nenhum');
 const novas = R.aplicar(c.semanas, plano.atribuicao);
 const depois = R.listarItens(novas).filter((x) => R.ehAula(x.item)).length;

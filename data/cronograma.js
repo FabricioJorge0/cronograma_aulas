@@ -20,36 +20,6 @@ window.CRONOGRAMA = {
        "minutos": 40,
        "itens": [
         {
-         "id": "1112-b2-1",
-         "titulo": "IA 32 (Visão Computacional)",
-         "categoria": "TI",
-         "subarea": "IA e Dados",
-         "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/CrmSnqgm3rY%3D",
-         "youtube": "https://www.youtube.com/watch?v=RSkbjZZb-1c"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 2 (TI)",
-       "minutos": 40,
-       "itens": [
-        {
-         "id": "1113-b2-1",
-         "titulo": "Banco de Dados: SQL 16",
-         "categoria": "TI",
-         "subarea": "Banco de Dados",
-         "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/AnnX8ainBIM%3D",
-         "youtube": "https://www.youtube.com/watch?v=-HSyOYvksVw"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 3 (TI)",
-       "minutos": 40,
-       "itens": [
-        {
          "id": "1119-b2-1",
          "titulo": "SO: Gerência do Processador 4 (escalonamento)",
          "categoria": "TI",
@@ -61,7 +31,22 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 4 (Básicos)",
+       "nome": "Bloco 2 (TI)",
+       "minutos": 25,
+       "itens": [
+        {
+         "id": "1124-b1-1",
+         "titulo": "IoT 2",
+         "categoria": "TI",
+         "subarea": "Emergentes e Gestão",
+         "duracaoMin": 25,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/ViC%2FQUfOpgc%3D",
+         "youtube": "https://www.youtube.com/watch?v=TqI8y1OYGsY"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 3 (Básicos)",
        "minutos": 35,
        "itens": [
         {
@@ -76,22 +61,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 5 (Gerais)",
-       "minutos": 35,
-       "itens": [
-        {
-         "id": "1118-b3-1",
-         "titulo": "Geografia de MT: População 1",
-         "categoria": "Gerais",
-         "subarea": "Geografia de MT",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/uRGwFEiLqEI%3D",
-         "youtube": "https://www.youtube.com/watch?v=x_7bzt37Xwg"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 6 (Questões)",
+       "nome": "Bloco 4 (Questões)",
        "minutos": 15,
        "itens": [
         {
@@ -115,43 +85,42 @@ window.CRONOGRAMA = {
        "minutos": 50,
        "itens": [
         {
-         "id": "1116-b1-1",
-         "titulo": "Big Data: Vs 4",
+         "id": "1120-b1-1",
+         "titulo": "SO: Processo 7",
          "categoria": "TI",
-         "subarea": "IA e Dados",
+         "subarea": "Sistemas Operacionais",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/KXtf%2B0p9aIk%3D",
-         "youtube": "https://www.youtube.com/watch?v=IBHOJI2hR2A"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/1Yx1HPLzFbs%3D",
+         "youtube": "https://www.youtube.com/watch?v=Km77pBdt-9Y"
         }
        ]
       },
       {
-       "nome": "Bloco 2 (TI)",
-       "minutos": 50,
+       "nome": "Bloco 2 (Resumo)",
+       "minutos": 25,
        "itens": [
         {
-         "id": "1117-b1-1",
-         "titulo": "NoSQL 17",
-         "categoria": "TI",
-         "subarea": "Banco de Dados",
-         "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/RaLD97aDmdQ%3D",
-         "youtube": "https://www.youtube.com/watch?v=CGhG34159DU"
+         "id": "1124-b1-2",
+         "titulo": "Edge Computing",
+         "categoria": "Resumo",
+         "subarea": "Emergentes e Gestão",
+         "duracaoMin": 25,
+         "url": ""
         }
        ]
       },
       {
        "nome": "Bloco 3 (TI)",
-       "minutos": 25,
+       "minutos": 40,
        "itens": [
         {
-         "id": "1124-b1-1",
-         "titulo": "IoT 2",
+         "id": "1130-b2-1",
+         "titulo": "Scrum 27",
          "categoria": "TI",
-         "subarea": "Emergentes e Gestão",
-         "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/ViC%2FQUfOpgc%3D",
-         "youtube": "https://www.youtube.com/watch?v=TqI8y1OYGsY"
+         "subarea": "Arquitetura e Ágil",
+         "duracaoMin": 40,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/2Tmjl%2Ft1HkA%3D",
+         "youtube": "https://www.youtube.com/watch?v=KaBPJDPRLAo"
         }
        ]
       },
@@ -195,62 +164,33 @@ window.CRONOGRAMA = {
        "minutos": 40,
        "itens": [
         {
-         "id": "1116-b2-1",
-         "titulo": "Hadoop 12",
+         "id": "1112-b2-1",
+         "titulo": "IA 32 (Visão Computacional)",
          "categoria": "TI",
          "subarea": "IA e Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/XT6pnPmdknA%3D",
-         "youtube": "https://www.youtube.com/watch?v=uFwiBT01Kzg"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/CrmSnqgm3rY%3D",
+         "youtube": "https://www.youtube.com/watch?v=RSkbjZZb-1c"
         }
        ]
       },
       {
        "nome": "Bloco 2 (TI)",
-       "minutos": 20,
-       "itens": [
-        {
-         "id": "1118-b2-1",
-         "titulo": "SQL 17",
-         "categoria": "TI",
-         "subarea": "Banco de Dados",
-         "duracaoMin": 20,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/IyTfXUCDI18%3D",
-         "youtube": "https://www.youtube.com/watch?v=-HSyOYvksVw"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 3 (TI)",
-       "minutos": 50,
-       "itens": [
-        {
-         "id": "1120-b1-1",
-         "titulo": "SO: Processo 7",
-         "categoria": "TI",
-         "subarea": "Sistemas Operacionais",
-         "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/1Yx1HPLzFbs%3D",
-         "youtube": "https://www.youtube.com/watch?v=Km77pBdt-9Y"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 4 (Resumo)",
        "minutos": 25,
        "itens": [
         {
-         "id": "1124-b1-2",
-         "titulo": "Edge Computing",
-         "categoria": "Resumo",
-         "subarea": "Emergentes e Gestão",
+         "id": "1201-b1-1",
+         "titulo": "XP 30",
+         "categoria": "TI",
+         "subarea": "Arquitetura e Ágil",
          "duracaoMin": 25,
-         "url": ""
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/e%2FrI7Hzjklg%3D",
+         "youtube": "https://www.youtube.com/watch?v=TtaKvi9LyNs"
         }
        ]
       },
       {
-       "nome": "Bloco 5 (Gerais)",
+       "nome": "Bloco 3 (Gerais)",
        "minutos": 35,
        "itens": [
         {
@@ -265,7 +205,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 6 (Questões)",
+       "nome": "Bloco 4 (Questões)",
        "minutos": 15,
        "itens": [
         {
@@ -289,36 +229,6 @@ window.CRONOGRAMA = {
        "minutos": 40,
        "itens": [
         {
-         "id": "1117-b2-1",
-         "titulo": "BI: ETL 5",
-         "categoria": "TI",
-         "subarea": "IA e Dados",
-         "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/y04QsQKgR70%3D",
-         "youtube": "https://www.youtube.com/watch?v=abf6Chx6uKg"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 2 (TI)",
-       "minutos": 20,
-       "itens": [
-        {
-         "id": "1118-b2-2",
-         "titulo": "Banco de Dados: Transações 2 (ACID)",
-         "categoria": "TI",
-         "subarea": "Banco de Dados",
-         "duracaoMin": 20,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/6gvqFuCJG4c%3D",
-         "youtube": "https://www.youtube.com/watch?v=ANUnMUJUx4A"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 3 (TI)",
-       "minutos": 40,
-       "itens": [
-        {
          "id": "1120-b2-1",
          "titulo": "SO: Gerência de Memória 13",
          "categoria": "TI",
@@ -330,7 +240,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 4 (TI)",
+       "nome": "Bloco 2 (TI)",
        "minutos": 40,
        "itens": [
         {
@@ -345,7 +255,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 5 (Básicos)",
+       "nome": "Bloco 3 (Básicos)",
        "minutos": 30,
        "itens": [
         {
@@ -360,7 +270,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 6 (Redação)",
+       "nome": "Bloco 4 (Redação)",
        "minutos": 40,
        "itens": [
         {
@@ -375,7 +285,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 7",
+       "nome": "Bloco 5",
        "minutos": 40,
        "itens": [
         {
@@ -389,7 +299,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 8",
+       "nome": "Bloco 6",
        "minutos": 40,
        "itens": [
         {
@@ -422,51 +332,36 @@ window.CRONOGRAMA = {
      "blocos": [
       {
        "nome": "Bloco 1 (TI)",
-       "minutos": 50,
+       "minutos": 40,
        "itens": [
         {
-         "id": "1118-b1-1",
-         "titulo": "BI: Modelo Dimensional 7 (estrela e floco de neve)",
+         "id": "1113-b2-1",
+         "titulo": "Banco de Dados: SQL 16",
          "categoria": "TI",
-         "subarea": "IA e Dados",
-         "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/BWdcaKqOwCI%3D",
-         "youtube": "https://www.youtube.com/watch?v=lptq0Otlgsk"
+         "subarea": "Banco de Dados",
+         "duracaoMin": 40,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/AnnX8ainBIM%3D",
+         "youtube": "https://www.youtube.com/watch?v=-HSyOYvksVw"
         }
        ]
       },
       {
        "nome": "Bloco 2 (TI)",
-       "minutos": 50,
+       "minutos": 25,
        "itens": [
         {
-         "id": "1123-b1-1",
-         "titulo": "SO: Sistema de Arquivos 15",
-         "categoria": "TI",
-         "subarea": "Sistemas Operacionais",
-         "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/i7oHPyuddSs%3D",
-         "youtube": "https://www.youtube.com/watch?v=lWMkLx3Di7Y"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 3 (TI)",
-       "minutos": 40,
-       "itens": [
-        {
-         "id": "1130-b2-1",
-         "titulo": "Scrum 27",
+         "id": "1201-b1-2",
+         "titulo": "Kanban 35",
          "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
-         "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/2Tmjl%2Ft1HkA%3D",
-         "youtube": "https://www.youtube.com/watch?v=KaBPJDPRLAo"
+         "duracaoMin": 25,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8XNcGcf0yy8%3D",
+         "youtube": "https://www.youtube.com/watch?v=8MaJUWhvDUw"
         }
        ]
       },
       {
-       "nome": "Bloco 4 (Básicos)",
+       "nome": "Bloco 3 (Básicos)",
        "minutos": 35,
        "itens": [
         {
@@ -481,7 +376,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 5 (Questões)",
+       "nome": "Bloco 4 (Questões)",
        "minutos": 15,
        "itens": [
         {
@@ -502,66 +397,51 @@ window.CRONOGRAMA = {
      "blocos": [
       {
        "nome": "Bloco 1 (TI)",
-       "minutos": 40,
+       "minutos": 50,
        "itens": [
         {
-         "id": "1123-b2-1",
-         "titulo": "Linux: Shell 7",
+         "id": "1116-b1-1",
+         "titulo": "Big Data: Vs 4",
          "categoria": "TI",
-         "subarea": "Sistemas Operacionais",
-         "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/T5bQujaV4as%3D",
-         "youtube": "https://www.youtube.com/watch?v=oGwgVaXETec"
+         "subarea": "IA e Dados",
+         "duracaoMin": 50,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/KXtf%2B0p9aIk%3D",
+         "youtube": "https://www.youtube.com/watch?v=IBHOJI2hR2A"
         }
        ]
       },
       {
        "nome": "Bloco 2 (TI)",
-       "minutos": 25,
+       "minutos": 50,
        "itens": [
         {
-         "id": "1201-b1-1",
-         "titulo": "XP 30",
+         "id": "1123-b1-1",
+         "titulo": "SO: Sistema de Arquivos 15",
          "categoria": "TI",
-         "subarea": "Arquitetura e Ágil",
-         "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/e%2FrI7Hzjklg%3D",
-         "youtube": "https://www.youtube.com/watch?v=TtaKvi9LyNs"
+         "subarea": "Sistemas Operacionais",
+         "duracaoMin": 50,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/i7oHPyuddSs%3D",
+         "youtube": "https://www.youtube.com/watch?v=lWMkLx3Di7Y"
         }
        ]
       },
       {
-       "nome": "Bloco 3 (Resumo)",
-       "minutos": 25,
+       "nome": "Bloco 3 (TI)",
+       "minutos": 50,
        "itens": [
         {
-         "id": "1203-b1-1",
-         "titulo": "Riscos, BCP/DRP",
-         "categoria": "Resumo",
-         "subarea": "Segurança",
-         "duracaoMin": 25,
-         "url": "",
-         "obs": "Fonte no Gran (curso CRECI DF): Segurança da Informação > ISO/IEC 22301 (Continuidade de Negócios)."
+         "id": "1126-b1-1",
+         "titulo": "ITIL Práticas 6",
+         "categoria": "TI",
+         "subarea": "Emergentes e Gestão",
+         "duracaoMin": 50,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/mCLLCJ3lpq0%3D",
+         "youtube": "https://www.youtube.com/watch?v=ioAOrQLN86A"
         }
        ]
       },
       {
-       "nome": "Bloco 4 (Gerais)",
-       "minutos": 35,
-       "itens": [
-        {
-         "id": "1124-b3-1-v2-v3",
-         "titulo": "Legislação: LC 04/90 aula 2",
-         "categoria": "Gerais",
-         "subarea": "Legislação",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/K76GjhYX%2Fp0%3D",
-         "youtube": "https://www.youtube.com/watch?v=vJE1B9IF9Y0"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 5 (Básicos)",
+       "nome": "Bloco 4 (Básicos)",
        "minutos": 27,
        "itens": [
         {
@@ -576,7 +456,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 6 (Questões)",
+       "nome": "Bloco 5 (Questões)",
        "minutos": 15,
        "itens": [
         {
@@ -600,48 +480,33 @@ window.CRONOGRAMA = {
        "minutos": 50,
        "itens": [
         {
-         "id": "1126-b1-1",
-         "titulo": "ITIL Práticas 6",
+         "id": "1117-b1-1",
+         "titulo": "NoSQL 17",
          "categoria": "TI",
-         "subarea": "Emergentes e Gestão",
+         "subarea": "Banco de Dados",
          "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/mCLLCJ3lpq0%3D",
-         "youtube": "https://www.youtube.com/watch?v=ioAOrQLN86A"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/RaLD97aDmdQ%3D",
+         "youtube": "https://www.youtube.com/watch?v=CGhG34159DU"
         }
        ]
       },
       {
        "nome": "Bloco 2 (TI)",
-       "minutos": 25,
+       "minutos": 40,
        "itens": [
         {
-         "id": "1201-b1-2",
-         "titulo": "Kanban 35",
+         "id": "1201-b2-1",
+         "titulo": "Padrões de Projeto 6 e 7",
          "categoria": "TI",
          "subarea": "Arquitetura e Ágil",
-         "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/8XNcGcf0yy8%3D",
-         "youtube": "https://www.youtube.com/watch?v=8MaJUWhvDUw"
+         "duracaoMin": 40,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/oMKQfvOwucM%3D",
+         "youtube": "https://www.youtube.com/watch?v=PUfuNRNgieo"
         }
        ]
       },
       {
-       "nome": "Bloco 3 (Gerais)",
-       "minutos": 35,
-       "itens": [
-        {
-         "id": "1126-b3-1",
-         "titulo": "Legislação: LC 38/95 aula 1",
-         "categoria": "Gerais",
-         "subarea": "Legislação",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/yQhH7thVGaA%3D",
-         "youtube": "https://www.youtube.com/watch?v=OpMg0MPXxbA"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 4 (Básicos)",
+       "nome": "Bloco 3 (Básicos)",
        "minutos": 22,
        "itens": [
         {
@@ -656,7 +521,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 5 (Questões)",
+       "nome": "Bloco 4 (Questões)",
        "minutos": 15,
        "itens": [
         {
@@ -677,21 +542,36 @@ window.CRONOGRAMA = {
      "blocos": [
       {
        "nome": "Bloco 1 (TI)",
-       "minutos": 25,
+       "minutos": 40,
        "itens": [
         {
-         "id": "1203-b1-2",
-         "titulo": "NBR 22313 aula 1",
+         "id": "1116-b2-1",
+         "titulo": "Hadoop 12",
          "categoria": "TI",
-         "subarea": "Segurança",
-         "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/CqmxkI0fY3Y%3D",
-         "youtube": "https://www.youtube.com/watch?v=qdAlHsKI0kY"
+         "subarea": "IA e Dados",
+         "duracaoMin": 40,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/XT6pnPmdknA%3D",
+         "youtube": "https://www.youtube.com/watch?v=uFwiBT01Kzg"
         }
        ]
       },
       {
        "nome": "Bloco 2 (TI)",
+       "minutos": 40,
+       "itens": [
+        {
+         "id": "1123-b2-1",
+         "titulo": "Linux: Shell 7",
+         "categoria": "TI",
+         "subarea": "Sistemas Operacionais",
+         "duracaoMin": 40,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/T5bQujaV4as%3D",
+         "youtube": "https://www.youtube.com/watch?v=oGwgVaXETec"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 3 (TI)",
        "minutos": 40,
        "itens": [
         {
@@ -706,37 +586,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 3 (TI)",
-       "minutos": 40,
-       "itens": [
-        {
-         "id": "1201-b2-1",
-         "titulo": "Padrões de Projeto 6 e 7",
-         "categoria": "TI",
-         "subarea": "Arquitetura e Ágil",
-         "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/oMKQfvOwucM%3D",
-         "youtube": "https://www.youtube.com/watch?v=PUfuNRNgieo"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 4 (Resumo)",
-       "minutos": 20,
-       "itens": [
-        {
-         "id": "1203-b2-1",
-         "titulo": "DNS/DHCP",
-         "categoria": "Resumo",
-         "subarea": "Sistemas Operacionais",
-         "duracaoMin": 20,
-         "url": "",
-         "obs": "Fonte no Gran (curso SEMA MT TI): Fundamentos Essenciais e Lógica > Windows Server: Active Directory, Exchange, DNS, DHCP (aulas 1 a 7)."
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 5 (Gerais)",
+       "nome": "Bloco 4 (Gerais)",
        "minutos": 35,
        "itens": [
         {
@@ -751,7 +601,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 6 (Questões)",
+       "nome": "Bloco 5 (Questões)",
        "minutos": 15,
        "itens": [
         {
@@ -772,16 +622,16 @@ window.CRONOGRAMA = {
      "blocos": [
       {
        "nome": "Bloco 1 (TI)",
-       "minutos": 50,
+       "minutos": 20,
        "itens": [
         {
-         "id": "1127-b1-1",
-         "titulo": "COBIT 3",
+         "id": "1118-b2-1",
+         "titulo": "SQL 17",
          "categoria": "TI",
-         "subarea": "Emergentes e Gestão",
-         "duracaoMin": 50,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/91uPpyKE5xE%3D",
-         "youtube": "https://www.youtube.com/watch?v=30VQm9sEOdA"
+         "subarea": "Banco de Dados",
+         "duracaoMin": 20,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/IyTfXUCDI18%3D",
+         "youtube": "https://www.youtube.com/watch?v=-HSyOYvksVw"
         }
        ]
       },
@@ -815,37 +665,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 4 (TI)",
-       "minutos": 20,
-       "itens": [
-        {
-         "id": "1203-b2-2",
-         "titulo": "Windows Server AD 8",
-         "categoria": "TI",
-         "subarea": "Sistemas Operacionais",
-         "duracaoMin": 20,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/i4v9bDH4Tr4%3D",
-         "youtube": "https://www.youtube.com/watch?v=MORMbCKX_eI"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 5 (Básicos)",
-       "minutos": 35,
-       "itens": [
-        {
-         "id": "1202-b3-1-v2",
-         "titulo": "Português: Colocação Pronominal",
-         "categoria": "Básicos",
-         "subarea": "Português",
-         "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/LXLz%2F6NQrdI%3D",
-         "youtube": "https://www.youtube.com/watch?v=6zsVwix7Uh0"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 6 (Questões)",
+       "nome": "Bloco 4 (Questões)",
        "minutos": 15,
        "itens": [
         {
@@ -869,63 +689,48 @@ window.CRONOGRAMA = {
        "minutos": 40,
        "itens": [
         {
-         "id": "1127-b2-1",
-         "titulo": "COBIT 4",
+         "id": "1117-b2-1",
+         "titulo": "BI: ETL 5",
          "categoria": "TI",
-         "subarea": "Emergentes e Gestão",
+         "subarea": "IA e Dados",
          "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/pO3NBiVbx44%3D",
-         "youtube": "https://www.youtube.com/watch?v=30VQm9sEOdA"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/y04QsQKgR70%3D",
+         "youtube": "https://www.youtube.com/watch?v=abf6Chx6uKg"
         }
        ]
       },
       {
-       "nome": "Bloco 2 (TI)",
+       "nome": "Bloco 2 (Resumo)",
        "minutos": 25,
        "itens": [
         {
-         "id": "1202-b1-2",
-         "titulo": "SOA (Interoperabilidade 1)",
-         "categoria": "TI",
-         "subarea": "Arquitetura e Ágil",
-         "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/h2ZnvZHUwJk%3D",
-         "youtube": "https://www.youtube.com/watch?v=eJ7giVunBkg"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 3 (TI)",
-       "minutos": 25,
-       "itens": [
-        {
-         "id": "1204-b1-2",
-         "titulo": "Complexidade 1",
-         "categoria": "TI",
-         "subarea": "Programação e Estrutura de Dados",
-         "duracaoMin": 25,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/PnMVoV2Ud38%3D",
-         "youtube": "https://www.youtube.com/watch?v=zXBaLEGv0iM"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 4 (Resumo)",
-       "minutos": 18,
-       "itens": [
-        {
-         "id": "1204-b3-1",
-         "titulo": "UX/UCD",
+         "id": "1203-b1-1",
+         "titulo": "Riscos, BCP/DRP",
          "categoria": "Resumo",
-         "subarea": "UX",
-         "duracaoMin": 18,
+         "subarea": "Segurança",
+         "duracaoMin": 25,
          "url": "",
-         "obs": "Resumo curto."
+         "obs": "Fonte no Gran (curso CRECI DF): Segurança da Informação > ISO/IEC 22301 (Continuidade de Negócios)."
         }
        ]
       },
       {
-       "nome": "Bloco 5 (Redação)",
+       "nome": "Bloco 3 (Gerais)",
+       "minutos": 35,
+       "itens": [
+        {
+         "id": "1124-b3-1-v2-v3",
+         "titulo": "Legislação: LC 04/90 aula 2",
+         "categoria": "Gerais",
+         "subarea": "Legislação",
+         "duracaoMin": 35,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/K76GjhYX%2Fp0%3D",
+         "youtube": "https://www.youtube.com/watch?v=vJE1B9IF9Y0"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 4 (Redação)",
        "minutos": 40,
        "itens": [
         {
@@ -940,7 +745,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 6",
+       "nome": "Bloco 5",
        "minutos": 40,
        "itens": [
         {
@@ -954,7 +759,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 7",
+       "nome": "Bloco 6",
        "minutos": 40,
        "itens": [
         {
@@ -987,80 +792,51 @@ window.CRONOGRAMA = {
      "blocos": [
       {
        "nome": "Bloco 1 (Resumo)",
-       "minutos": 25,
+       "minutos": 20,
        "itens": [
         {
-         "id": "1130-b1-2",
-         "titulo": "Alinhamento estratégico TI-negócio",
+         "id": "1203-b2-1",
+         "titulo": "DNS/DHCP",
          "categoria": "Resumo",
-         "subarea": "Emergentes e Gestão",
-         "duracaoMin": 25,
-         "url": ""
+         "subarea": "Sistemas Operacionais",
+         "duracaoMin": 20,
+         "url": "",
+         "obs": "Fonte no Gran (curso SEMA MT TI): Fundamentos Essenciais e Lógica > Windows Server: Active Directory, Exchange, DNS, DHCP (aulas 1 a 7)."
         }
        ]
       },
       {
        "nome": "Bloco 2 (TI)",
-       "minutos": 40,
+       "minutos": 50,
        "itens": [
         {
-         "id": "1202-b2-1",
-         "titulo": "SOAP 2",
+         "id": "1127-b1-1",
+         "titulo": "COBIT 3",
          "categoria": "TI",
-         "subarea": "Arquitetura e Ágil",
-         "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/kA7wFwGJ%2F6M%3D",
-         "youtube": "https://www.youtube.com/watch?v=uBJDUqRcm0A"
+         "subarea": "Emergentes e Gestão",
+         "duracaoMin": 50,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/91uPpyKE5xE%3D",
+         "youtube": "https://www.youtube.com/watch?v=30VQm9sEOdA"
         }
        ]
       },
       {
-       "nome": "Bloco 3 (TI)",
-       "minutos": 40,
-       "itens": [
-        {
-         "id": "1204-b2-1",
-         "titulo": "Python POO 72, 80 e 83",
-         "categoria": "TI",
-         "subarea": "Programação e Estrutura de Dados",
-         "duracaoMin": 40,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/ayHgSPBYLbo%3D",
-         "youtube": "https://www.youtube.com/watch?v=BQsv_BkoBCU"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 4 (TI)",
-       "minutos": 17,
-       "itens": [
-        {
-         "id": "1204-b3-2",
-         "titulo": "WCAG/eMAG 1",
-         "categoria": "TI",
-         "subarea": "UX",
-         "duracaoMin": 17,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/mw%2FCFdegBIM%3D",
-         "youtube": "https://www.youtube.com/watch?v=u-zz7dqjvH4"
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 5 (Básicos)",
+       "nome": "Bloco 3 (Básicos)",
        "minutos": 35,
        "itens": [
         {
-         "id": "1203-b3-1",
-         "titulo": "Português: Concordância 65",
+         "id": "1202-b3-1-v2",
+         "titulo": "Português: Colocação Pronominal",
          "categoria": "Básicos",
          "subarea": "Português",
          "duracaoMin": 35,
-         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/y8IxFcMa%2Fqg%3D",
-         "youtube": "https://www.youtube.com/watch?v=jdqhnVUvqOc"
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/LXLz%2F6NQrdI%3D",
+         "youtube": "https://www.youtube.com/watch?v=6zsVwix7Uh0"
         }
        ]
       },
       {
-       "nome": "Bloco 6 (Questões)",
+       "nome": "Bloco 4 (Questões)",
        "minutos": 15,
        "itens": [
         {
@@ -1080,7 +856,67 @@ window.CRONOGRAMA = {
      "tipo": "estudo",
      "blocos": [
       {
-       "nome": "Bloco 1 (Simulado)",
+       "nome": "Bloco 1 (TI)",
+       "minutos": 25,
+       "itens": [
+        {
+         "id": "1202-b1-2",
+         "titulo": "SOA (Interoperabilidade 1)",
+         "categoria": "TI",
+         "subarea": "Arquitetura e Ágil",
+         "duracaoMin": 25,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/h2ZnvZHUwJk%3D",
+         "youtube": "https://www.youtube.com/watch?v=eJ7giVunBkg"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 2 (TI)",
+       "minutos": 25,
+       "itens": [
+        {
+         "id": "1204-b1-2",
+         "titulo": "Complexidade 1",
+         "categoria": "TI",
+         "subarea": "Programação e Estrutura de Dados",
+         "duracaoMin": 25,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/PnMVoV2Ud38%3D",
+         "youtube": "https://www.youtube.com/watch?v=zXBaLEGv0iM"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 3 (Resumo)",
+       "minutos": 18,
+       "itens": [
+        {
+         "id": "1204-b3-1",
+         "titulo": "UX/UCD",
+         "categoria": "Resumo",
+         "subarea": "UX",
+         "duracaoMin": 18,
+         "url": "",
+         "obs": "Resumo curto."
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 4 (Gerais)",
+       "minutos": 35,
+       "itens": [
+        {
+         "id": "1118-b3-1",
+         "titulo": "Geografia de MT: População 1",
+         "categoria": "Gerais",
+         "subarea": "Geografia de MT",
+         "duracaoMin": 35,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/uRGwFEiLqEI%3D",
+         "youtube": "https://www.youtube.com/watch?v=x_7bzt37Xwg"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 5 (Simulado)",
        "minutos": 50,
        "itens": [
         {
@@ -1095,7 +931,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 2 (Lei seca)",
+       "nome": "Bloco 6 (Lei seca)",
        "minutos": 45,
        "itens": [
         {
@@ -1109,7 +945,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 3 (Lei seca)",
+       "nome": "Bloco 7 (Lei seca)",
        "minutos": 45,
        "itens": [
         {
@@ -1123,7 +959,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 4 (Revisão)",
+       "nome": "Bloco 8 (Revisão)",
        "minutos": 45,
        "itens": [
         {
@@ -1143,7 +979,52 @@ window.CRONOGRAMA = {
      "tipo": "estudo",
      "blocos": [
       {
-       "nome": "Bloco 1 (Revisão)",
+       "nome": "Bloco 1 (TI)",
+       "minutos": 20,
+       "itens": [
+        {
+         "id": "1118-b2-2",
+         "titulo": "Banco de Dados: Transações 2 (ACID)",
+         "categoria": "TI",
+         "subarea": "Banco de Dados",
+         "duracaoMin": 20,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/6gvqFuCJG4c%3D",
+         "youtube": "https://www.youtube.com/watch?v=ANUnMUJUx4A"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 2 (TI)",
+       "minutos": 50,
+       "itens": [
+        {
+         "id": "1118-b1-1",
+         "titulo": "BI: Modelo Dimensional 7 (estrela e floco de neve)",
+         "categoria": "TI",
+         "subarea": "IA e Dados",
+         "duracaoMin": 50,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/BWdcaKqOwCI%3D",
+         "youtube": "https://www.youtube.com/watch?v=lptq0Otlgsk"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 3 (Gerais)",
+       "minutos": 35,
+       "itens": [
+        {
+         "id": "1126-b3-1",
+         "titulo": "Legislação: LC 38/95 aula 1",
+         "categoria": "Gerais",
+         "subarea": "Legislação",
+         "duracaoMin": 35,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/yQhH7thVGaA%3D",
+         "youtube": "https://www.youtube.com/watch?v=OpMg0MPXxbA"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 4 (Revisão)",
        "minutos": 45,
        "itens": [
         {
@@ -1157,7 +1038,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 2 (Questões)",
+       "nome": "Bloco 5 (Questões)",
        "minutos": 50,
        "itens": [
         {
@@ -1171,7 +1052,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 3 (Revisão)",
+       "nome": "Bloco 6 (Revisão)",
        "minutos": 45,
        "itens": [
         {
@@ -1185,7 +1066,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 4 (Revisão)",
+       "nome": "Bloco 7 (Revisão)",
        "minutos": 45,
        "itens": [
         {
@@ -1205,7 +1086,67 @@ window.CRONOGRAMA = {
      "tipo": "estudo",
      "blocos": [
       {
-       "nome": "Bloco 1 (Questões)",
+       "nome": "Bloco 1 (TI)",
+       "minutos": 25,
+       "itens": [
+        {
+         "id": "1203-b1-2",
+         "titulo": "NBR 22313 aula 1",
+         "categoria": "TI",
+         "subarea": "Segurança",
+         "duracaoMin": 25,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/CqmxkI0fY3Y%3D",
+         "youtube": "https://www.youtube.com/watch?v=qdAlHsKI0kY"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 2 (TI)",
+       "minutos": 20,
+       "itens": [
+        {
+         "id": "1203-b2-2",
+         "titulo": "Windows Server AD 8",
+         "categoria": "TI",
+         "subarea": "Sistemas Operacionais",
+         "duracaoMin": 20,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/i4v9bDH4Tr4%3D",
+         "youtube": "https://www.youtube.com/watch?v=MORMbCKX_eI"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 3 (TI)",
+       "minutos": 40,
+       "itens": [
+        {
+         "id": "1127-b2-1",
+         "titulo": "COBIT 4",
+         "categoria": "TI",
+         "subarea": "Emergentes e Gestão",
+         "duracaoMin": 40,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/pO3NBiVbx44%3D",
+         "youtube": "https://www.youtube.com/watch?v=30VQm9sEOdA"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 4 (TI)",
+       "minutos": 40,
+       "itens": [
+        {
+         "id": "1202-b2-1",
+         "titulo": "SOAP 2",
+         "categoria": "TI",
+         "subarea": "Arquitetura e Ágil",
+         "duracaoMin": 40,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/kA7wFwGJ%2F6M%3D",
+         "youtube": "https://www.youtube.com/watch?v=uBJDUqRcm0A"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 5 (Questões)",
        "minutos": 50,
        "itens": [
         {
@@ -1219,7 +1160,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 2 (Revisão)",
+       "nome": "Bloco 6 (Revisão)",
        "minutos": 40,
        "itens": [
         {
@@ -1233,7 +1174,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 3 (Revisão)",
+       "nome": "Bloco 7 (Revisão)",
        "minutos": 40,
        "itens": [
         {
@@ -1247,7 +1188,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 4 (Simulado)",
+       "nome": "Bloco 8 (Simulado)",
        "minutos": 60,
        "itens": [
         {
@@ -1267,7 +1208,67 @@ window.CRONOGRAMA = {
      "tipo": "estudo",
      "blocos": [
       {
-       "nome": "Bloco 1 (Erros)",
+       "nome": "Bloco 1 (TI)",
+       "minutos": 40,
+       "itens": [
+        {
+         "id": "1204-b2-1",
+         "titulo": "Python POO 72, 80 e 83",
+         "categoria": "TI",
+         "subarea": "Programação e Estrutura de Dados",
+         "duracaoMin": 40,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/ayHgSPBYLbo%3D",
+         "youtube": "https://www.youtube.com/watch?v=BQsv_BkoBCU"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 2 (TI)",
+       "minutos": 17,
+       "itens": [
+        {
+         "id": "1204-b3-2",
+         "titulo": "WCAG/eMAG 1",
+         "categoria": "TI",
+         "subarea": "UX",
+         "duracaoMin": 17,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/h%2Fm8qcVuAag%3D/v/mw%2FCFdegBIM%3D",
+         "youtube": "https://www.youtube.com/watch?v=u-zz7dqjvH4"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 3 (Básicos)",
+       "minutos": 35,
+       "itens": [
+        {
+         "id": "1203-b3-1",
+         "titulo": "Português: Concordância 65",
+         "categoria": "Básicos",
+         "subarea": "Português",
+         "duracaoMin": 35,
+         "url": "https://www.grancursosonline.com.br/aluno/curso/video/codigo/weWoxV%2BbqVk%3D/v/y8IxFcMa%2Fqg%3D",
+         "youtube": "https://www.youtube.com/watch?v=jdqhnVUvqOc"
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 4 (Redação)",
+       "minutos": 30,
+       "itens": [
+        {
+         "id": "1211-b3-1",
+         "titulo": "Uma redação rápida",
+         "categoria": "Redação",
+         "subarea": "",
+         "duracaoMin": 30,
+         "url": "",
+         "obs": "Tema de TI: IA e dados na gestão pública."
+        }
+       ]
+      },
+      {
+       "nome": "Bloco 5 (Erros)",
        "minutos": 50,
        "itens": [
         {
@@ -1281,7 +1282,7 @@ window.CRONOGRAMA = {
        ]
       },
       {
-       "nome": "Bloco 2 (Questões)",
+       "nome": "Bloco 6 (Questões)",
        "minutos": 60,
        "itens": [
         {
@@ -1291,21 +1292,6 @@ window.CRONOGRAMA = {
          "subarea": "",
          "duracaoMin": 60,
          "url": ""
-        }
-       ]
-      },
-      {
-       "nome": "Bloco 3 (Redação)",
-       "minutos": 30,
-       "itens": [
-        {
-         "id": "1211-b3-1",
-         "titulo": "Uma redação rápida",
-         "categoria": "Redação",
-         "subarea": "",
-         "duracaoMin": 30,
-         "url": "",
-         "obs": "Tema de TI: IA e dados na gestão pública."
         }
        ]
       }

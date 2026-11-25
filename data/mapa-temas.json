@@ -1,36 +1,7 @@
 {
- "versao": "419d46dfd5",
- "geradoEm": "2026-11-24T14:18:19.210Z",
+ "versao": "eb9eafe1ea",
+ "geradoEm": "2026-11-25T12:39:51.401Z",
  "itens": {
-  "1112-b2-1": {
-   "rotulo": "IA 32 (Visão Computacional)",
-   "disciplina": "TI",
-   "assunto": "IA e Dados (Aprendizado de Máquina)",
-   "tags": [
-    "inteligência artificial",
-    "aprendizado",
-    "rede neural",
-    "linguagem natural",
-    "visão computacional"
-   ],
-   "nivel": "exato",
-   "qtd": 130
-  },
-  "1113-b2-1": {
-   "rotulo": "Banco de Dados: SQL 16",
-   "disciplina": "TI",
-   "assunto": "Banco de Dados",
-   "tags": [
-    "sql",
-    "normalização",
-    "relacional",
-    "entidade",
-    "transação",
-    "acid"
-   ],
-   "nivel": "exato",
-   "qtd": 29
-  },
   "1119-b2-1": {
    "rotulo": "SO: Gerência do Processador 4 (escalonamento)",
    "disciplina": "TI",
@@ -42,6 +13,19 @@
    ],
    "nivel": "exato",
    "qtd": 16
+  },
+  "1124-b1-1": {
+   "rotulo": "IoT 2",
+   "disciplina": "TI",
+   "assunto": "IoT e Edge",
+   "tags": [
+    "iot",
+    "internet das coisas",
+    "edge",
+    "sensor"
+   ],
+   "nivel": "exato",
+   "qtd": 13
   },
   "1116-b3-1": {
    "rotulo": "Português: Sujeito 14",
@@ -58,121 +42,9 @@
    "nivel": "exato",
    "qtd": 13
   },
-  "1118-b3-1": {
-   "rotulo": "Geografia de MT: População 1",
-   "disciplina": "Geografia de MT",
-   "assunto": "Geografia de MT",
-   "tags": [
-    "população",
-    "migração",
-    "urbanização"
-   ],
-   "rel": {
-    "disciplina": "Humanas (ENEM)",
-    "assunto": "Ciências Humanas (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 15
-  },
   "1124-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1116-b1-1": {
-   "rotulo": "Big Data: Vs 4",
-   "disciplina": "TI",
-   "assunto": "Big Data e BI",
-   "tags": [
-    "big data",
-    "hadoop",
-    "nosql",
-    "etl",
-    "data warehouse",
-    "dimensional"
-   ],
-   "rel": {
-    "disciplina": "TI",
-    "assunto": "Banco de Dados"
-   },
-   "nivel": "exato",
-   "qtd": 9
-  },
-  "1117-b1-1": {
-   "rotulo": "NoSQL 17",
-   "disciplina": "TI",
-   "assunto": "Big Data e BI",
-   "tags": [
-    "big data",
-    "hadoop",
-    "nosql",
-    "etl",
-    "data warehouse",
-    "dimensional"
-   ],
-   "rel": {
-    "disciplina": "TI",
-    "assunto": "Banco de Dados"
-   },
-   "nivel": "exato",
-   "qtd": 9
-  },
-  "1124-b1-1": {
-   "rotulo": "IoT 2",
-   "disciplina": "TI",
-   "assunto": "IoT e Edge",
-   "tags": [
-    "iot",
-    "internet das coisas",
-    "edge",
-    "sensor"
-   ],
-   "nivel": "exato",
-   "qtd": 13
-  },
-  "1117-b3-1-v2": {
-   "rotulo": "Português: Compreensão e Interpretação",
-   "disciplina": "Português",
-   "assunto": "Interpretação e linguagens (ENEM)",
-   "nivel": "exato",
-   "qtd": 116
-  },
-  "1125-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
-  "1116-b2-1": {
-   "rotulo": "Hadoop 12",
-   "disciplina": "TI",
-   "assunto": "Big Data e BI",
-   "tags": [
-    "big data",
-    "hadoop",
-    "nosql",
-    "etl",
-    "data warehouse",
-    "dimensional"
-   ],
-   "rel": {
-    "disciplina": "TI",
-    "assunto": "Banco de Dados"
-   },
-   "nivel": "exato",
-   "qtd": 9
-  },
-  "1118-b2-1": {
-   "rotulo": "SQL 17",
-   "disciplina": "TI",
-   "assunto": "Banco de Dados",
-   "tags": [
-    "sql",
-    "normalização",
-    "relacional",
-    "entidade",
-    "transação",
-    "acid"
-   ],
-   "nivel": "exato",
-   "qtd": 29
   },
   "1120-b1-1": {
    "rotulo": "SO: Processo 7",
@@ -198,6 +70,55 @@
    "nivel": "exato",
    "qtd": 13
   },
+  "1130-b2-1": {
+   "rotulo": "Scrum 27",
+   "disciplina": "TI",
+   "assunto": "Metodologias Ágeis",
+   "tags": [
+    "scrum",
+    "sprint",
+    "product owner"
+   ],
+   "nivel": "exato",
+   "qtd": 12
+  },
+  "1117-b3-1-v2": {
+   "rotulo": "Português: Compreensão e Interpretação",
+   "disciplina": "Português",
+   "assunto": "Interpretação e linguagens (ENEM)",
+   "nivel": "exato",
+   "qtd": 116
+  },
+  "1125-b4-1": {
+   "rotulo": "10 questões de TI do dia + caderno de erros",
+   "acao": "hoje"
+  },
+  "1112-b2-1": {
+   "rotulo": "IA 32 (Visão Computacional)",
+   "disciplina": "TI",
+   "assunto": "IA e Dados (Aprendizado de Máquina)",
+   "tags": [
+    "inteligência artificial",
+    "aprendizado",
+    "rede neural",
+    "linguagem natural",
+    "visão computacional"
+   ],
+   "nivel": "exato",
+   "qtd": 130
+  },
+  "1201-b1-1": {
+   "rotulo": "XP 30",
+   "disciplina": "TI",
+   "assunto": "Metodologias Ágeis",
+   "tags": [
+    "extreme programming",
+    "xp",
+    "refatoração"
+   ],
+   "nivel": "exato",
+   "qtd": 12
+  },
   "1119-b3-1": {
    "rotulo": "História de MT 16 (Política Fundiária)",
    "disciplina": "História de MT",
@@ -216,40 +137,6 @@
   "1126-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1117-b2-1": {
-   "rotulo": "BI: ETL 5",
-   "disciplina": "TI",
-   "assunto": "Big Data e BI",
-   "tags": [
-    "big data",
-    "hadoop",
-    "nosql",
-    "etl",
-    "data warehouse",
-    "dimensional"
-   ],
-   "rel": {
-    "disciplina": "TI",
-    "assunto": "Banco de Dados"
-   },
-   "nivel": "exato",
-   "qtd": 9
-  },
-  "1118-b2-2": {
-   "rotulo": "Banco de Dados: Transações 2 (ACID)",
-   "disciplina": "TI",
-   "assunto": "Banco de Dados",
-   "tags": [
-    "sql",
-    "normalização",
-    "relacional",
-    "entidade",
-    "transação",
-    "acid"
-   ],
-   "nivel": "exato",
-   "qtd": 29
   },
   "1120-b2-1": {
    "rotulo": "SO: Gerência de Memória 13",
@@ -288,8 +175,52 @@
    "nivel": "exato",
    "qtd": 671
   },
-  "1118-b1-1": {
-   "rotulo": "BI: Modelo Dimensional 7 (estrela e floco de neve)",
+  "1113-b2-1": {
+   "rotulo": "Banco de Dados: SQL 16",
+   "disciplina": "TI",
+   "assunto": "Banco de Dados",
+   "tags": [
+    "sql",
+    "normalização",
+    "relacional",
+    "entidade",
+    "transação",
+    "acid"
+   ],
+   "nivel": "exato",
+   "qtd": 29
+  },
+  "1201-b1-2": {
+   "rotulo": "Kanban 35",
+   "disciplina": "TI",
+   "assunto": "Metodologias Ágeis",
+   "tags": [
+    "kanban",
+    "wip"
+   ],
+   "nivel": "exato",
+   "qtd": 12
+  },
+  "1123-b3-1": {
+   "rotulo": "Português: Pontuação 42",
+   "disciplina": "Português",
+   "assunto": "Gramática",
+   "tags": [
+    "pontuação"
+   ],
+   "rel": {
+    "disciplina": "Português",
+    "assunto": "Interpretação e linguagens (ENEM)"
+   },
+   "nivel": "exato",
+   "qtd": 11
+  },
+  "1127-b4-1": {
+   "rotulo": "10 questões de TI do dia + caderno de erros",
+   "acao": "hoje"
+  },
+  "1116-b1-1": {
+   "rotulo": "Big Data: Vs 4",
    "disciplina": "TI",
    "assunto": "Big Data e BI",
    "tags": [
@@ -318,82 +249,18 @@
    "nivel": "exato",
    "qtd": 26
   },
-  "1130-b2-1": {
-   "rotulo": "Scrum 27",
+  "1126-b1-1": {
+   "rotulo": "ITIL Práticas 6",
    "disciplina": "TI",
-   "assunto": "Metodologias Ágeis",
+   "assunto": "ITIL",
    "tags": [
-    "scrum",
-    "sprint",
-    "product owner"
-   ],
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1123-b3-1": {
-   "rotulo": "Português: Pontuação 42",
-   "disciplina": "Português",
-   "assunto": "Gramática",
-   "tags": [
-    "pontuação"
-   ],
-   "rel": {
-    "disciplina": "Português",
-    "assunto": "Interpretação e linguagens (ENEM)"
-   },
-   "nivel": "exato",
-   "qtd": 11
-  },
-  "1127-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
-  "1123-b2-1": {
-   "rotulo": "Linux: Shell 7",
-   "disciplina": "TI",
-   "assunto": "Sistemas Operacionais",
-   "tags": [
-    "linux",
-    "shell",
-    "unix"
+    "itil",
+    "incidente",
+    "problema",
+    "serviço"
    ],
    "nivel": "exato",
    "qtd": 9
-  },
-  "1201-b1-1": {
-   "rotulo": "XP 30",
-   "disciplina": "TI",
-   "assunto": "Metodologias Ágeis",
-   "tags": [
-    "extreme programming",
-    "xp",
-    "refatoração"
-   ],
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1203-b1-1": {
-   "rotulo": "Riscos, BCP/DRP",
-   "disciplina": "TI",
-   "assunto": "Segurança da Informação",
-   "tags": [
-    "continuidade",
-    "risco",
-    "desastre"
-   ],
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1124-b3-1-v2-v3": {
-   "rotulo": "Legislação: LC 04/90 aula 2",
-   "disciplina": "Legislação",
-   "assunto": "LC 04/90",
-   "tags": [
-    "estatuto",
-    "servidor"
-   ],
-   "nivel": "exato",
-   "qtd": 17
   },
   "1125-b3-1-v2": {
    "rotulo": "Português: Regência",
@@ -413,81 +280,22 @@
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
-  "1126-b1-1": {
-   "rotulo": "ITIL Práticas 6",
+  "1117-b1-1": {
+   "rotulo": "NoSQL 17",
    "disciplina": "TI",
-   "assunto": "ITIL",
+   "assunto": "Big Data e BI",
    "tags": [
-    "itil",
-    "incidente",
-    "problema",
-    "serviço"
-   ],
-   "nivel": "exato",
-   "qtd": 9
-  },
-  "1201-b1-2": {
-   "rotulo": "Kanban 35",
-   "disciplina": "TI",
-   "assunto": "Metodologias Ágeis",
-   "tags": [
-    "kanban",
-    "wip"
-   ],
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1126-b3-1": {
-   "rotulo": "Legislação: LC 38/95 aula 1",
-   "disciplina": "Legislação",
-   "assunto": "LC 38/95",
-   "tags": [
-    "meio ambiente",
-    "licenciamento"
-   ],
-   "nivel": "exato",
-   "qtd": 13
-  },
-  "1127-b3-1-v2": {
-   "rotulo": "Português: Crase",
-   "disciplina": "Português",
-   "assunto": "Gramática",
-   "tags": [
-    "crase"
+    "big data",
+    "hadoop",
+    "nosql",
+    "etl",
+    "data warehouse",
+    "dimensional"
    ],
    "rel": {
-    "disciplina": "Português",
-    "assunto": "Interpretação e linguagens (ENEM)"
+    "disciplina": "TI",
+    "assunto": "Banco de Dados"
    },
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1201-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
-  "1203-b1-2": {
-   "rotulo": "NBR 22313 aula 1",
-   "disciplina": "TI",
-   "assunto": "Segurança da Informação",
-   "tags": [
-    "continuidade",
-    "risco",
-    "desastre"
-   ],
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1126-b2-1": {
-   "rotulo": "ITIL Práticas 7 (incidentes, problemas, mudanças, configuração)",
-   "disciplina": "TI",
-   "assunto": "ITIL",
-   "tags": [
-    "itil",
-    "incidente",
-    "problema",
-    "serviço"
-   ],
    "nivel": "exato",
    "qtd": 9
   },
@@ -508,13 +316,64 @@
    "nivel": "exato",
    "qtd": 14
   },
-  "1203-b2-1": {
-   "rotulo": "DNS/DHCP",
-   "disciplina": "TI",
-   "assunto": "Redes",
+  "1127-b3-1-v2": {
+   "rotulo": "Português: Crase",
+   "disciplina": "Português",
+   "assunto": "Gramática",
    "tags": [
-    "dns",
-    "dhcp"
+    "crase"
+   ],
+   "rel": {
+    "disciplina": "Português",
+    "assunto": "Interpretação e linguagens (ENEM)"
+   },
+   "nivel": "exato",
+   "qtd": 12
+  },
+  "1201-b4-1": {
+   "rotulo": "10 questões de TI do dia + caderno de erros",
+   "acao": "hoje"
+  },
+  "1116-b2-1": {
+   "rotulo": "Hadoop 12",
+   "disciplina": "TI",
+   "assunto": "Big Data e BI",
+   "tags": [
+    "big data",
+    "hadoop",
+    "nosql",
+    "etl",
+    "data warehouse",
+    "dimensional"
+   ],
+   "rel": {
+    "disciplina": "TI",
+    "assunto": "Banco de Dados"
+   },
+   "nivel": "exato",
+   "qtd": 9
+  },
+  "1123-b2-1": {
+   "rotulo": "Linux: Shell 7",
+   "disciplina": "TI",
+   "assunto": "Sistemas Operacionais",
+   "tags": [
+    "linux",
+    "shell",
+    "unix"
+   ],
+   "nivel": "exato",
+   "qtd": 9
+  },
+  "1126-b2-1": {
+   "rotulo": "ITIL Práticas 7 (incidentes, problemas, mudanças, configuração)",
+   "disciplina": "TI",
+   "assunto": "ITIL",
+   "tags": [
+    "itil",
+    "incidente",
+    "problema",
+    "serviço"
    ],
    "nivel": "exato",
    "qtd": 9
@@ -538,16 +397,20 @@
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
   },
-  "1127-b1-1": {
-   "rotulo": "COBIT 3",
+  "1118-b2-1": {
+   "rotulo": "SQL 17",
    "disciplina": "TI",
-   "assunto": "COBIT e governança de TI",
+   "assunto": "Banco de Dados",
    "tags": [
-    "cobit",
-    "governança"
+    "sql",
+    "normalização",
+    "relacional",
+    "entidade",
+    "transação",
+    "acid"
    ],
    "nivel": "exato",
-   "qtd": 9
+   "qtd": 29
   },
   "1202-b1-1-v2": {
    "rotulo": "Arquitetura de Microsserviços (Microsserviços vs monolito)",
@@ -578,17 +441,83 @@
    "nivel": "exato",
    "qtd": 35
   },
-  "1203-b2-2": {
-   "rotulo": "Windows Server AD 8",
+  "1203-b4-1": {
+   "rotulo": "10 questões de TI do dia + caderno de erros",
+   "acao": "hoje"
+  },
+  "1117-b2-1": {
+   "rotulo": "BI: ETL 5",
    "disciplina": "TI",
-   "assunto": "Sistemas Operacionais",
+   "assunto": "Big Data e BI",
    "tags": [
-    "active directory",
-    "windows",
-    "domínio"
+    "big data",
+    "hadoop",
+    "nosql",
+    "etl",
+    "data warehouse",
+    "dimensional"
+   ],
+   "rel": {
+    "disciplina": "TI",
+    "assunto": "Banco de Dados"
+   },
+   "nivel": "exato",
+   "qtd": 9
+  },
+  "1203-b1-1": {
+   "rotulo": "Riscos, BCP/DRP",
+   "disciplina": "TI",
+   "assunto": "Segurança da Informação",
+   "tags": [
+    "continuidade",
+    "risco",
+    "desastre"
    ],
    "nivel": "exato",
-   "qtd": 7
+   "qtd": 12
+  },
+  "1124-b3-1-v2-v3": {
+   "rotulo": "Legislação: LC 04/90 aula 2",
+   "disciplina": "Legislação",
+   "assunto": "LC 04/90",
+   "tags": [
+    "estatuto",
+    "servidor"
+   ],
+   "nivel": "exato",
+   "qtd": 17
+  },
+  "1205-b1-1": {
+   "rotulo": "Simulado cronometrado de 40 questões de TI",
+   "acao": "simulado",
+   "disciplina": "TI",
+   "qtd": 40
+  },
+  "1205-b3-1": {
+   "rotulo": "Revisão dos erros",
+   "status": "erradas"
+  },
+  "1203-b2-1": {
+   "rotulo": "DNS/DHCP",
+   "disciplina": "TI",
+   "assunto": "Redes",
+   "tags": [
+    "dns",
+    "dhcp"
+   ],
+   "nivel": "exato",
+   "qtd": 9
+  },
+  "1127-b1-1": {
+   "rotulo": "COBIT 3",
+   "disciplina": "TI",
+   "assunto": "COBIT e governança de TI",
+   "tags": [
+    "cobit",
+    "governança"
+   ],
+   "nivel": "exato",
+   "qtd": 9
   },
   "1202-b3-1-v2": {
    "rotulo": "Português: Colocação Pronominal",
@@ -604,20 +533,9 @@
    "nivel": "exato",
    "qtd": 10
   },
-  "1203-b4-1": {
+  "1204-b4-1": {
    "rotulo": "10 questões de TI do dia + caderno de erros",
    "acao": "hoje"
-  },
-  "1127-b2-1": {
-   "rotulo": "COBIT 4",
-   "disciplina": "TI",
-   "assunto": "COBIT e governança de TI",
-   "tags": [
-    "cobit",
-    "governança"
-   ],
-   "nivel": "exato",
-   "qtd": 9
   },
   "1202-b1-2": {
    "rotulo": "SOA (Interoperabilidade 1)",
@@ -658,18 +576,152 @@
    "nivel": "exato",
    "qtd": 14
   },
-  "1205-b1-1": {
-   "rotulo": "Simulado cronometrado de 40 questões de TI",
+  "1118-b3-1": {
+   "rotulo": "Geografia de MT: População 1",
+   "disciplina": "Geografia de MT",
+   "assunto": "Geografia de MT",
+   "tags": [
+    "população",
+    "migração",
+    "urbanização"
+   ],
+   "rel": {
+    "disciplina": "Humanas (ENEM)",
+    "assunto": "Ciências Humanas (ENEM)"
+   },
+   "nivel": "exato",
+   "qtd": 15
+  },
+  "1207-b1-1": {
+   "rotulo": "Simulado de 30 questões de Gerais e Básicos",
    "acao": "simulado",
+   "disciplina": "__gerais",
+   "qtd": 30
+  },
+  "1207-b2-1": {
+   "rotulo": "Lei seca: LC 112/02",
+   "disciplina": "Legislação",
+   "assunto": "LC 112/02",
+   "tags": [
+    "ética funcional"
+   ],
+   "nivel": "exato",
+   "qtd": 12
+  },
+  "1207-b3-1": {
+   "rotulo": "Lei seca: LC 04/90 e LC 38/95",
+   "disciplina": "Legislação",
+   "assunto": "LC 04/90",
+   "tags": [
+    "estatuto"
+   ],
+   "nivel": "exato",
+   "qtd": 17
+  },
+  "1208-b1-1": {
+   "rotulo": "Revisão de Segurança (resumos)",
    "disciplina": "TI",
-   "qtd": 40
+   "assunto": "Segurança da Informação",
+   "nivel": "exato",
+   "qtd": 148
   },
-  "1205-b3-1": {
-   "rotulo": "Revisão dos erros",
-   "status": "erradas"
+  "1118-b2-2": {
+   "rotulo": "Banco de Dados: Transações 2 (ACID)",
+   "disciplina": "TI",
+   "assunto": "Banco de Dados",
+   "tags": [
+    "sql",
+    "normalização",
+    "relacional",
+    "entidade",
+    "transação",
+    "acid"
+   ],
+   "nivel": "exato",
+   "qtd": 29
   },
-  "1130-b1-2": {
-   "rotulo": "Alinhamento estratégico TI-negócio",
+  "1118-b1-1": {
+   "rotulo": "BI: Modelo Dimensional 7 (estrela e floco de neve)",
+   "disciplina": "TI",
+   "assunto": "Big Data e BI",
+   "tags": [
+    "big data",
+    "hadoop",
+    "nosql",
+    "etl",
+    "data warehouse",
+    "dimensional"
+   ],
+   "rel": {
+    "disciplina": "TI",
+    "assunto": "Banco de Dados"
+   },
+   "nivel": "exato",
+   "qtd": 9
+  },
+  "1126-b3-1": {
+   "rotulo": "Legislação: LC 38/95 aula 1",
+   "disciplina": "Legislação",
+   "assunto": "LC 38/95",
+   "tags": [
+    "meio ambiente",
+    "licenciamento"
+   ],
+   "nivel": "exato",
+   "qtd": 13
+  },
+  "1208-b2-1": {
+   "rotulo": "Revisão de DevOps e Arquitetura (resumos)",
+   "disciplina": "TI",
+   "assunto": "DevOps",
+   "nivel": "exato",
+   "qtd": 42
+  },
+  "1208-b3-1": {
+   "rotulo": "Refazer questões erradas de Segurança, DevOps e Arquitetura",
+   "status": "erradas",
+   "disciplina": "TI"
+  },
+  "1209-b1-1": {
+   "rotulo": "Revisão de IA e Dados (resumos)",
+   "disciplina": "TI",
+   "assunto": "IA e Dados (Aprendizado de Máquina)",
+   "nivel": "exato",
+   "qtd": 130
+  },
+  "1209-b2-1": {
+   "rotulo": "Revisão de Emergentes e Gestão: ITIL e COBIT (resumos)",
+   "disciplina": "TI",
+   "assunto": "ITIL",
+   "nivel": "exato",
+   "qtd": 9
+  },
+  "1203-b1-2": {
+   "rotulo": "NBR 22313 aula 1",
+   "disciplina": "TI",
+   "assunto": "Segurança da Informação",
+   "tags": [
+    "continuidade",
+    "risco",
+    "desastre"
+   ],
+   "nivel": "exato",
+   "qtd": 12
+  },
+  "1203-b2-2": {
+   "rotulo": "Windows Server AD 8",
+   "disciplina": "TI",
+   "assunto": "Sistemas Operacionais",
+   "tags": [
+    "active directory",
+    "windows",
+    "domínio"
+   ],
+   "nivel": "exato",
+   "qtd": 7
+  },
+  "1127-b2-1": {
+   "rotulo": "COBIT 4",
    "disciplina": "TI",
    "assunto": "COBIT e governança de TI",
    "tags": [
@@ -692,6 +744,31 @@
    ],
    "nivel": "exato",
    "qtd": 9
+  },
+  "1209-b3-1": {
+   "rotulo": "Refazer questões erradas de IA, Dados e Gestão",
+   "status": "erradas",
+   "disciplina": "TI"
+  },
+  "1210-b1-1": {
+   "rotulo": "Revisão de BD/SQL",
+   "disciplina": "TI",
+   "assunto": "Banco de Dados",
+   "nivel": "exato",
+   "qtd": 34
+  },
+  "1210-b2-1": {
+   "rotulo": "Revisão de SO e POO",
+   "disciplina": "TI",
+   "assunto": "Sistemas Operacionais",
+   "nivel": "exato",
+   "qtd": 58
+  },
+  "1210-b3-1": {
+   "rotulo": "Simulado de 30 questões de TI",
+   "acao": "simulado",
+   "disciplina": "TI",
+   "qtd": 30
   },
   "1204-b2-1": {
    "rotulo": "Python POO 72, 80 e 83",
@@ -733,94 +810,6 @@
    },
    "nivel": "exato",
    "qtd": 12
-  },
-  "1204-b4-1": {
-   "rotulo": "10 questões de TI do dia + caderno de erros",
-   "acao": "hoje"
-  },
-  "1207-b1-1": {
-   "rotulo": "Simulado de 30 questões de Gerais e Básicos",
-   "acao": "simulado",
-   "disciplina": "__gerais",
-   "qtd": 30
-  },
-  "1207-b2-1": {
-   "rotulo": "Lei seca: LC 112/02",
-   "disciplina": "Legislação",
-   "assunto": "LC 112/02",
-   "tags": [
-    "ética funcional"
-   ],
-   "nivel": "exato",
-   "qtd": 12
-  },
-  "1207-b3-1": {
-   "rotulo": "Lei seca: LC 04/90 e LC 38/95",
-   "disciplina": "Legislação",
-   "assunto": "LC 04/90",
-   "tags": [
-    "estatuto"
-   ],
-   "nivel": "exato",
-   "qtd": 17
-  },
-  "1208-b1-1": {
-   "rotulo": "Revisão de Segurança (resumos)",
-   "disciplina": "TI",
-   "assunto": "Segurança da Informação",
-   "nivel": "exato",
-   "qtd": 148
-  },
-  "1208-b2-1": {
-   "rotulo": "Revisão de DevOps e Arquitetura (resumos)",
-   "disciplina": "TI",
-   "assunto": "DevOps",
-   "nivel": "exato",
-   "qtd": 42
-  },
-  "1208-b3-1": {
-   "rotulo": "Refazer questões erradas de Segurança, DevOps e Arquitetura",
-   "status": "erradas",
-   "disciplina": "TI"
-  },
-  "1209-b1-1": {
-   "rotulo": "Revisão de IA e Dados (resumos)",
-   "disciplina": "TI",
-   "assunto": "IA e Dados (Aprendizado de Máquina)",
-   "nivel": "exato",
-   "qtd": 130
-  },
-  "1209-b2-1": {
-   "rotulo": "Revisão de Emergentes e Gestão: ITIL e COBIT (resumos)",
-   "disciplina": "TI",
-   "assunto": "ITIL",
-   "nivel": "exato",
-   "qtd": 9
-  },
-  "1209-b3-1": {
-   "rotulo": "Refazer questões erradas de IA, Dados e Gestão",
-   "status": "erradas",
-   "disciplina": "TI"
-  },
-  "1210-b1-1": {
-   "rotulo": "Revisão de BD/SQL",
-   "disciplina": "TI",
-   "assunto": "Banco de Dados",
-   "nivel": "exato",
-   "qtd": 34
-  },
-  "1210-b2-1": {
-   "rotulo": "Revisão de SO e POO",
-   "disciplina": "TI",
-   "assunto": "Sistemas Operacionais",
-   "nivel": "exato",
-   "qtd": 58
-  },
-  "1210-b3-1": {
-   "rotulo": "Simulado de 30 questões de TI",
-   "acao": "simulado",
-   "disciplina": "TI",
-   "qtd": 30
   },
   "1211-b1-1": {
    "rotulo": "Caderno de erros",
