@@ -482,7 +482,7 @@
                 <span class="d-selo ${aprovado ? 'aprovado' : 'eliminado'}">${aprovado ? '✅ Aprovado (≥ 6,0)' : '❌ Eliminado (< 6,0)'}</span>
                 <span class="d-selo ${clsVeredito}">${esc(c.veredito)}</span>
               </div>
-              <p class="q-sub">Referência — Técnica: <b>${fmtNota(c.notaTecnica)}</b> · Português/Redação: <b>${fmtNota(c.notaPortugues)}</b></p>
+              <p class="q-sub">Composição — Técnica (70%): <b>${fmtNota(c.notaTecnica)}</b> · Português/Redação (30%): <b>${fmtNota(c.notaPortugues)}</b></p>
               ${diffTxt}
             </div>
           </div>

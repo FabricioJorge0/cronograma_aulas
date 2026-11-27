@@ -117,27 +117,6 @@ const SCHEMA_QUESTAO = {
 const SCHEMA_CORRECAO = {
   type: 'OBJECT',
   properties: {
-    veredito: {
-      type: 'STRING',
-      enum: ['Correta', 'Parcialmente Correta', 'Errada'],
-      description: 'Veredito geral da resposta discursiva.'
-    },
-    nota: {
-      type: 'NUMBER',
-      description: 'Nota final estimada de 0.0 a 10.0.'
-    },
-    notaTecnica: {
-      type: 'NUMBER',
-      description: 'Nota de referência do domínio técnico (0.0 a 10.0).'
-    },
-    notaPortugues: {
-      type: 'NUMBER',
-      description: 'Nota de referência de Língua Portuguesa, coesão e coerência (0.0 a 10.0).'
-    },
-    resumoAvaliacao: {
-      type: 'STRING',
-      description: 'Síntese objetiva do desempenho do candidato.'
-    },
     pontosAcertados: {
       type: 'ARRAY',
       description: 'Até 4 tópicos curtos de acertos técnicos.',
@@ -145,12 +124,12 @@ const SCHEMA_CORRECAO = {
     },
     errosELacunas: {
       type: 'ARRAY',
-      description: 'Até 4 tópicos curtos de erros conceituais ou lacunas.',
+      description: 'Até 4 tópicos curtos de erros conceituais, explicações rasas ou lacunas nos subitens.',
       items: { type: 'STRING' }
     },
     analiseGramatical: {
       type: 'STRING',
-      description: 'Análise concisa de ortografia, acentuação, pontuação, crase, concordância e regência.'
+      description: 'Análise rigorosa e concisa de ortografia, acentuação, pontuação, crase, concordância, regência e adequação vocabular.'
     },
     analiseCoesaoCoerencia: {
       type: 'STRING',
@@ -158,7 +137,7 @@ const SCHEMA_CORRECAO = {
     },
     trechosCorrigidos: {
       type: 'ARRAY',
-      description: 'Até 5 trechos com desvio e correção.',
+      description: 'Até 5 trechos com desvio gramatical, inadequação ou falta de clareza e sua forma corrigida.',
       items: {
         type: 'OBJECT',
         properties: {
@@ -168,6 +147,27 @@ const SCHEMA_CORRECAO = {
         },
         required: ['trechoOriginal', 'formaCorrigida', 'explicacao']
       }
+    },
+    notaTecnica: {
+      type: 'NUMBER',
+      description: 'Nota técnica realista de 0.0 a 10.0 (peso 70%), descontando explicações rasas, incompletas ou omissões nos subitens.'
+    },
+    notaPortugues: {
+      type: 'NUMBER',
+      description: 'Nota de Língua Portuguesa e coesão de 0.0 a 10.0 (peso 30%), descontando erros de crase, concordância, regência, ortografia, termos inadequados e clareza.'
+    },
+    nota: {
+      type: 'NUMBER',
+      description: 'Nota final realista de 0.0 a 10.0 calculada por (0.7 * notaTecnica + 0.3 * notaPortugues), ajustada se fora de 20–30 linhas, sem inflar.'
+    },
+    veredito: {
+      type: 'STRING',
+      enum: ['Correta', 'Parcialmente Correta', 'Errada'],
+      description: 'Veredito geral da resposta discursiva.'
+    },
+    resumoAvaliacao: {
+      type: 'STRING',
+      description: 'Síntese objetiva e realista do desempenho do candidato.'
     },
     guiaMelhoria: {
       type: 'ARRAY',
@@ -180,16 +180,16 @@ const SCHEMA_CORRECAO = {
     }
   },
   required: [
-    'veredito',
-    'nota',
-    'notaTecnica',
-    'notaPortugues',
-    'resumoAvaliacao',
     'pontosAcertados',
     'errosELacunas',
     'analiseGramatical',
     'analiseCoesaoCoerencia',
     'trechosCorrigidos',
+    'notaTecnica',
+    'notaPortugues',
+    'nota',
+    'veredito',
+    'resumoAvaliacao',
     'guiaMelhoria',
     'espelhoCorrecao'
   ]
@@ -302,9 +302,12 @@ function validarCorrecao(raw) {
   }
   const vereditosValidos = ['Correta', 'Parcialmente Correta', 'Errada'];
   const veredito = vereditosValidos.includes(obj.veredito) ? obj.veredito : 'Parcialmente Correta';
-  const nota = limitarNota(obj.nota, 0);
-  const notaTecnica = limitarNota(obj.notaTecnica, nota);
-  const notaPortugues = limitarNota(obj.notaPortugues, nota);
+  const notaBruta = limitarNota(obj.nota, 0);
+  const temSubnotas = obj.notaTecnica !== undefined && obj.notaPortugues !== undefined && Number.isFinite(Number(obj.notaTecnica)) && Number.isFinite(Number(obj.notaPortugues));
+  const notaTecnica = limitarNota(obj.notaTecnica, notaBruta);
+  const notaPortugues = limitarNota(obj.notaPortugues, notaBruta);
+  const notaPonderada = limitarNota(0.7 * notaTecnica + 0.3 * notaPortugues, notaBruta);
+  const nota = temSubnotas ? Math.min(notaBruta, notaPonderada) : notaBruta;
   const status = nota >= 6 ? 'Aprovado' : 'Eliminado';
   const resumoAvaliacao = String(obj.resumoAvaliacao || '').trim();
   const pontosAcertados = Array.isArray(obj.pontosAcertados) ? obj.pontosAcertados.map((x) => String(x || '').trim()).filter(Boolean) : [];
@@ -362,10 +365,15 @@ function construirPromptGeracao(eixo, subtopicoFoco) {
 
 function construirPromptCorrecao(questao, resposta, metricas, notaAnterior) {
   const systemInstruction = [
-    'Você é avaliador da Fundação Cesgranrio corrigindo a Prova Discursiva da SEMA/MT (Perfil 2: Analista em TI, item 7.1.3 do edital: 0,0 a 10,0; mínimo 6,0).',
-    'Avalie domínio técnico de TI, norma-padrão da Língua Portuguesa (texto digitado sem corretor), coesão/coerência e adequação a 20–30 linhas (nota 0,0 se houver identificação ou texto inarticulado).',
-    'Seja objetivo e conciso: até 4 tópicos em pontosAcertados, errosELacunas e guiaMelhoria; até 5 trechosCorrigidos; e espelhoCorrecao nota 10 direto (20 a 25 linhas).',
-    'Retorne estritamente o JSON do schema.'
+    'Você é avaliador rigoroso, justo e realista da Fundação Cesgranrio corrigindo a Prova Discursiva da SEMA/MT (Perfil 2: Analista em TI, item 7.1.3 do edital: 0,0 a 10,0; mínimo 6,0). Nunca infle a nota por educação.',
+    '1. Avaliação Técnica (70% da nota — notaTecnica): verifique se o candidato respondeu corretamente a todos os subitens (a, b, c) conforme seus valores. Se a resposta estiver certa na direção geral, mas rasa, genérica ou incompleta em algum ponto, desconte proporcionalmente em vez de dar nota máxima; penalize erros conceituais e subitens omitidos.',
+    '2. Língua Portuguesa (30% da nota — notaPortugues): avalie norma-padrão (texto digitado sem corretor). Desconte de forma moderada e justa (~0,4 a 0,8 na notaPortugues por desvio claro, conforme gravidade e recorrência) quando houver erros de crase, concordância, regência, ortografia, acentuação, pontuação, uso inadequado de termos ou falhas de coesão e clareza.',
+    '3. Calibração da Nota Final (nota = 0,7 * notaTecnica + 0,3 * notaPortugues, ajustada se fora de 20–30 linhas; nota 0,0 se houver identificação ou texto inarticulado):',
+    '- 9,0 a 10,0: resposta completa em todos os subitens, tecnicamente precisa/profunda e praticamente sem erros de português.',
+    '- 7,0 a 8,5: boa resposta técnica, mas com explicações um pouco rasas em algum item ou com alguns deslizes de português.',
+    '- 6,0 a 6,9: atingiu o mínimo, mas deixou lacunas importantes ou teve vários erros de escrita.',
+    '- Abaixo de 6,0: erros conceituais graves, fuga parcial do tema ou não respondeu partes essenciais.',
+    'Seja objetivo e conciso: até 4 tópicos em pontosAcertados, errosELacunas e guiaMelhoria; até 5 trechosCorrigidos; e espelhoCorrecao nota 10 direto (20 a 25 linhas). Retorne estritamente o JSON do schema.'
   ].join('\n');
 
   const itensTxt = Array.isArray(questao.itens)
