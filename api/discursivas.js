@@ -6,9 +6,11 @@
  */
 
 const MODELO_PADRAO = 'gemini-3.8-flash';
-const TIMEOUT_MS = 55000;
-const MAX_TOKENS_GERACAO = 1500;
-const MAX_TOKENS_CORRECAO = 3000;
+const MODELO_FALLBACK = 'gemini-3.5-flash-lite';
+const TIMEOUT_PRIMARIO_MS = 38000;
+const TIMEOUT_FALLBACK_MS = 17000;
+const MAX_TOKENS_GERACAO = 1200;
+const MAX_TOKENS_CORRECAO = 2200;
 const CHARS_POR_LINHA = 75;
 const MAX_RESPOSTA_CHARS = 15000;
 
@@ -309,7 +311,7 @@ function validarCorrecao(raw) {
   const notaPonderada = limitarNota(0.7 * notaTecnica + 0.3 * notaPortugues, notaBruta);
   const nota = temSubnotas ? Math.min(notaBruta, notaPonderada) : notaBruta;
   const status = nota >= 6 ? 'Aprovado' : 'Eliminado';
-  const resumoAvaliacao = String(obj.resumoAvaliacao || '').trim();
+  const resumoAvaliacao = String(obj.resumoAvaliacao || '').trim() || `Nota final ${nota.toFixed(1)} (${veredito}).`;
   const pontosAcertados = Array.isArray(obj.pontosAcertados) ? obj.pontosAcertados.map((x) => String(x || '').trim()).filter(Boolean) : [];
   const errosELacunas = Array.isArray(obj.errosELacunas) ? obj.errosELacunas.map((x) => String(x || '').trim()).filter(Boolean) : [];
   const analiseGramatical = String(obj.analiseGramatical || '').trim();
@@ -351,8 +353,8 @@ function construirPromptGeracao(eixo, subtopicoFoco) {
   const systemInstruction = [
     'Você é examinador da Fundação Cesgranrio (SEMA/MT — Analista em Tecnologia da Informação). Escreva em português brasileiro formal.',
     'Crie 1 questão discursiva INÉDITA (nível superior) focada EXCLUSIVAMENTE no subtópico de TI informado (nunca cobre legislação ambiental como foco técnico).',
-    'Estruture com 1 parágrafo curto de estudo de caso (máx. 90 palavras) e 2 a 3 itens (a, b, c) somando 10,0 pontos para redação de 20 a 30 linhas.',
-    'Retorne estritamente o JSON do schema.'
+    'Estruture com 1 parágrafo curto de estudo de caso (máx. 80 palavras) e 2 a 3 itens (a, b, c) somando 10,0 pontos para redação de 20 a 30 linhas.',
+    'Retorne APENAS um JSON válido neste formato exato: {"titulo":"...","subtopico":"...","textoMotivador":"1 parágrafo curto (máx. 80 palavras)","comando":"...","itens":[{"letra":"a","descricao":"...","valor":"5,0 pontos"},{"letra":"b","descricao":"...","valor":"5,0 pontos"}],"criteriosCorrecao":["...","...","..."]}'
   ].join('\n');
 
   const input = [
@@ -373,7 +375,8 @@ function construirPromptCorrecao(questao, resposta, metricas, notaAnterior) {
     '- 7,0 a 8,5: boa resposta técnica, mas com explicações um pouco rasas em algum item ou com alguns deslizes de português.',
     '- 6,0 a 6,9: atingiu o mínimo, mas deixou lacunas importantes ou teve vários erros de escrita.',
     '- Abaixo de 6,0: erros conceituais graves, fuga parcial do tema ou não respondeu partes essenciais.',
-    'Seja objetivo e conciso: até 4 tópicos em pontosAcertados, errosELacunas e guiaMelhoria; até 5 trechosCorrigidos; e espelhoCorrecao nota 10 direto (20 a 25 linhas). Retorne estritamente o JSON do schema.'
+    'Limites de tamanho: pontosAcertados, errosELacunas e guiaMelhoria com até 3 tópicos curtos cada; trechosCorrigidos com até 4 itens; analiseGramatical e analiseCoesaoCoerencia com 2 a 3 frases objetivas; espelhoCorrecao em 3 parágrafos contínuos totalizando 190 a 240 palavras (~20 a 25 linhas de 75 caracteres).',
+    'Retorne APENAS um JSON válido com estas chaves nesta ordem: {"pontosAcertados":["..."],"errosELacunas":["..."],"analiseGramatical":"...","analiseCoesaoCoerencia":"...","trechosCorrigidos":[{"trechoOriginal":"...","formaCorrigida":"...","explicacao":"..."}],"notaTecnica":0.0,"notaPortugues":0.0,"nota":0.0,"veredito":"Correta|Parcialmente Correta|Errada","resumoAvaliacao":"...","guiaMelhoria":["..."],"espelhoCorrecao":"..."}'
   ].join('\n');
 
   const itensTxt = Array.isArray(questao.itens)
@@ -460,24 +463,16 @@ function construirThinkingConfig(model, thinkingBudget) {
   if (/^gemini-2\.5/i.test(model)) {
     return { thinkingBudget: typeof thinkingBudget === 'number' ? thinkingBudget : 0 };
   }
+  if (/flash-lite|gemini-3\.6-flash/i.test(model)) {
+    return { thinkingLevel: 'minimal' };
+  }
   return { thinkingLevel: 'low' };
 }
 
-async function chamarGemini({ systemInstruction, input, schema, maxOutputTokens, thinkingBudget }) {
-  const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || '';
-  if (!apiKey.trim()) {
-    throw new ErroApi(
-      'SEM_CHAVE',
-      'Chave da API do Gemini não configurada no servidor. Defina GEMINI_API_KEY no arquivo .env (local) ou nas variáveis de ambiente da Vercel.',
-      503,
-      'Variável GEMINI_API_KEY ausente.'
-    );
-  }
-
-  const model = resolverModelo();
+async function executarRequisicaoGemini({ model, apiKey, systemInstruction, input, maxOutputTokens, thinkingBudget, timeoutMs }) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
 
   try {
     const resp = await fetch(url, {
@@ -498,7 +493,6 @@ async function chamarGemini({ systemInstruction, input, schema, maxOutputTokens,
         ],
         generationConfig: {
           responseMimeType: 'application/json',
-          responseSchema: schema,
           maxOutputTokens,
           thinkingConfig: construirThinkingConfig(model, thinkingBudget)
         }
@@ -527,12 +521,56 @@ async function chamarGemini({ systemInstruction, input, schema, maxOutputTokens,
         'TIMEOUT',
         'A API do Gemini demorou demais para responder. Tente novamente em instantes.',
         504,
-        `AbortError: timeout após ${TIMEOUT_MS}ms`
+        `AbortError: timeout após ${timeoutMs}ms (${model})`
       );
     }
     throw traduzirErroGemini(err);
   } finally {
     clearTimeout(timer);
+  }
+}
+
+async function chamarGemini({ systemInstruction, input, maxOutputTokens, thinkingBudget }) {
+  const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || '';
+  if (!apiKey.trim()) {
+    throw new ErroApi(
+      'SEM_CHAVE',
+      'Chave da API do Gemini não configurada no servidor. Defina GEMINI_API_KEY no arquivo .env (local) ou nas variáveis de ambiente da Vercel.',
+      503,
+      'Variável GEMINI_API_KEY ausente.'
+    );
+  }
+
+  const model = resolverModelo();
+  try {
+    return await executarRequisicaoGemini({
+      model,
+      apiKey,
+      systemInstruction,
+      input,
+      maxOutputTokens,
+      thinkingBudget,
+      timeoutMs: TIMEOUT_PRIMARIO_MS
+    });
+  } catch (err) {
+    const podeFallback = model !== MODELO_FALLBACK && (
+      err.codigo === 'TIMEOUT' ||
+      err.status === 502 ||
+      err.status === 503 ||
+      err.status === 504
+    );
+    if (!podeFallback) throw err;
+
+    console.warn('Fallback Gemini acionado:', model, '->', MODELO_FALLBACK, err.detalhe || err.message);
+    return executarRequisicaoGemini({
+      model: MODELO_FALLBACK,
+      apiKey,
+      systemInstruction,
+      input,
+      maxOutputTokens,
+      thinkingBudget: 0,
+      timeoutMs: TIMEOUT_FALLBACK_MS
+    });
   }
 }
 
@@ -580,7 +618,6 @@ async function handler(req, res) {
       const bruto = await chamarGemini({
         systemInstruction,
         input,
-        schema: SCHEMA_QUESTAO,
         maxOutputTokens: MAX_TOKENS_GERACAO,
         thinkingBudget: 0
       });
@@ -606,7 +643,6 @@ async function handler(req, res) {
       const bruto = await chamarGemini({
         systemInstruction,
         input,
-        schema: SCHEMA_CORRECAO,
         maxOutputTokens: MAX_TOKENS_CORRECAO,
         thinkingBudget: 512
       });

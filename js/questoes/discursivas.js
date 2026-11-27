@@ -15,7 +15,7 @@
   const CHAVE_RASCUNHO = 'cronograma-discursiva-ativa-v1';
   const CHAVE_HISTORICO = 'cronograma-discursivas-v1';
   const CHARS_POR_LINHA = 75;
-  const TIMEOUT_CLIENT_MS = 58000;
+  const TIMEOUT_CLIENT_MS = 59500;
 
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g,
     (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
