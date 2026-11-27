@@ -2,13 +2,19 @@
 
 /**
  * Serverless Function (Vercel) e módulo Node para o Simulador de Questões Discursivas (SEMA/MT - Cesgranrio - Analista em TI).
- * Usa o SDK oficial @google/genai com a Interactions API e saída JSON estruturada.
+ * Usa fetch nativo contra a REST API v1beta do Gemini (generateContent) com saída JSON estruturada.
  */
 
-const MODELO_PADRAO = 'gemini-3.8-flash';
+const MODELO_PADRAO = 'gemini-2.5-flash';
 const TIMEOUT_MS = 52000;
 const CHARS_POR_LINHA = 75;
 const MAX_RESPOSTA_CHARS = 15000;
+
+function resolverModelo() {
+  const bruto = String(process.env.GEMINI_MODEL || '').trim().replace(/^models\//i, '');
+  if (!bruto || bruto === 'gemini-3.8-flash') return MODELO_PADRAO;
+  return bruto;
+}
 
 /**
  * Catálogo estrito dos 5 eixos de Conhecimentos Específicos — Perfil 2: Analista em Tecnologia da Informação
@@ -66,108 +72,108 @@ const EIXOS = [
 ];
 
 const SCHEMA_QUESTAO = {
-  type: 'object',
+  type: 'OBJECT',
   properties: {
     titulo: {
-      type: 'string',
+      type: 'STRING',
       description: 'Título curto e objetivo da questão discursiva.'
     },
     subtopico: {
-      type: 'string',
+      type: 'STRING',
       description: 'Identificação exata do subtópico do edital abordado.'
     },
     textoMotivador: {
-      type: 'string',
+      type: 'STRING',
       description: 'Contextualização ou estudo de caso prático realista no setor público/órgão ambiental estadual, com 1 a 2 parágrafos.'
     },
     comando: {
-      type: 'string',
+      type: 'STRING',
       description: 'Enunciado principal orientando a redação dissertativa entre 20 e 30 linhas, valendo 10,0 pontos.'
     },
     itens: {
-      type: 'array',
+      type: 'ARRAY',
       description: 'Lista de 2 a 3 comandos específicos (a, b, c) cuja soma de valores seja 10,0 pontos.',
       items: {
-        type: 'object',
+        type: 'OBJECT',
         properties: {
-          letra: { type: 'string', description: 'Letra do item, ex.: a, b, c.' },
-          descricao: { type: 'string', description: 'O que o candidato deve explicar/propor neste item.' },
-          valor: { type: 'string', description: 'Pontuação do item, ex.: 3,5 pontos.' }
+          letra: { type: 'STRING', description: 'Letra do item, ex.: a, b, c.' },
+          descricao: { type: 'STRING', description: 'O que o candidato deve explicar/propor neste item.' },
+          valor: { type: 'STRING', description: 'Pontuação do item, ex.: 3,5 pontos.' }
         },
         required: ['letra', 'descricao', 'valor']
       }
     },
     criteriosCorrecao: {
-      type: 'array',
+      type: 'ARRAY',
       description: 'Lista de 3 a 5 critérios técnicos essenciais esperados na resposta.',
-      items: { type: 'string' }
+      items: { type: 'STRING' }
     }
   },
   required: ['titulo', 'subtopico', 'textoMotivador', 'comando', 'itens', 'criteriosCorrecao']
 };
 
 const SCHEMA_CORRECAO = {
-  type: 'object',
+  type: 'OBJECT',
   properties: {
     veredito: {
-      type: 'string',
+      type: 'STRING',
       enum: ['Correta', 'Parcialmente Correta', 'Errada'],
       description: 'Veredito geral da resposta discursiva.'
     },
     nota: {
-      type: 'number',
+      type: 'NUMBER',
       description: 'Nota final estimada de 0.0 a 10.0.'
     },
     notaTecnica: {
-      type: 'number',
+      type: 'NUMBER',
       description: 'Nota de referência do domínio técnico (0.0 a 10.0).'
     },
     notaPortugues: {
-      type: 'number',
+      type: 'NUMBER',
       description: 'Nota de referência de Língua Portuguesa, coesão e coerência (0.0 a 10.0).'
     },
     resumoAvaliacao: {
-      type: 'string',
+      type: 'STRING',
       description: 'Síntese objetiva do desempenho do candidato.'
     },
     pontosAcertados: {
-      type: 'array',
+      type: 'ARRAY',
       description: 'Lista de conceitos e argumentos técnicos corretos apresentados.',
-      items: { type: 'string' }
+      items: { type: 'STRING' }
     },
     errosELacunas: {
-      type: 'array',
+      type: 'ARRAY',
       description: 'Lista de erros conceituais, omissões, imprecisões técnicas ou falta de objetividade.',
-      items: { type: 'string' }
+      items: { type: 'STRING' }
     },
     analiseGramatical: {
-      type: 'string',
+      type: 'STRING',
       description: 'Análise de ortografia, acentuação, pontuação, crase, concordância nominal/verbal e regência.'
     },
     analiseCoesaoCoerencia: {
-      type: 'string',
+      type: 'STRING',
       description: 'Análise de coesão, coerência, clareza, concisão, estrutura dissertativa e semântica.'
     },
     trechosCorrigidos: {
-      type: 'array',
+      type: 'ARRAY',
       description: 'Lista de trechos específicos do texto com erro e sua forma corrigida.',
       items: {
-        type: 'object',
+        type: 'OBJECT',
         properties: {
-          trechoOriginal: { type: 'string' },
-          formaCorrigida: { type: 'string' },
-          explicacao: { type: 'string' }
+          trechoOriginal: { type: 'STRING' },
+          formaCorrigida: { type: 'STRING' },
+          explicacao: { type: 'STRING' }
         },
         required: ['trechoOriginal', 'formaCorrigida', 'explicacao']
       }
     },
     guiaMelhoria: {
-      type: 'array',
+      type: 'ARRAY',
       description: 'Recomendações práticas para aprimorar a argumentação técnica e a redação.',
-      items: { type: 'string' }
+      items: { type: 'STRING' }
     },
     espelhoCorrecao: {
-      type: 'string',
+      type: 'STRING',
       description: 'Resposta modelo nota 10 completa e estruturada em parágrafos contínuos (20 a 30 linhas), respondendo todos os itens.'
     }
   },
@@ -201,22 +207,28 @@ function estimarLinhas(texto) {
 /** Remove eventuais cercas de código markdown e faz parse seguro de JSON. */
 function parseJsonSeguro(texto) {
   let s = String(texto || '').trim();
-  if (!s) throw new ErroApi('JSON_INVALIDO', 'A resposta da IA veio vazia.', 502);
+  if (!s) throw new ErroApi('JSON_INVALIDO', 'A resposta da IA veio vazia.', 502, 'Resposta vazia recebida do Gemini.');
   if (s.startsWith('```')) {
     s = s.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
   }
   try {
     return JSON.parse(s);
   } catch (e) {
-    throw new ErroApi('JSON_INVALIDO', 'A resposta da IA veio em formato inesperado. Tente novamente (seu texto continua salvo).', 502);
+    throw new ErroApi(
+      'JSON_INVALIDO',
+      'A resposta da IA veio em formato inesperado. Tente novamente (seu texto continua salvo).',
+      502,
+      e && e.message ? `JSON.parse: ${e.message}` : 'JSON inválido'
+    );
   }
 }
 
 class ErroApi extends Error {
-  constructor(codigo, message, status) {
+  constructor(codigo, message, status, detalhe) {
     super(message);
     this.codigo = codigo;
     this.status = status || 500;
+    this.detalhe = detalhe || null;
   }
 }
 
@@ -392,22 +404,38 @@ function construirPromptCorrecao(questao, resposta, metricas, notaAnterior) {
 
 function traduzirErroGemini(err) {
   if (err instanceof ErroApi) return err;
-  const msg = String((err && err.message) || err || '');
+  const msg = String((err && (err.detalhe || err.message)) || err || '').trim();
   const status = err && (err.status || err.statusCode || (err.error && err.error.code));
+  const detalhe = (status && !msg.startsWith('HTTP ')) ? `HTTP ${status}${msg ? `: ${msg}` : ''}` : (msg || (status ? `HTTP ${status}` : 'Erro desconhecido'));
   if (/abort|timeout|timed out/i.test(msg)) {
-    return new ErroApi('TIMEOUT', 'A API do Gemini demorou demais para responder. Tente novamente em instantes.', 504);
+    return new ErroApi('TIMEOUT', 'A API do Gemini demorou demais para responder. Tente novamente em instantes.', 504, detalhe);
   }
   if (status === 429 || /429|RESOURCE_EXHAUSTED|quota|rate limit/i.test(msg)) {
-    return new ErroApi('COTA_EXCEDIDA', 'Limite de cota ou requisições da API do Gemini atingido. Aguarde cerca de 1 minuto e tente novamente.', 429);
+    return new ErroApi('COTA_EXCEDIDA', 'Limite de cota ou requisições da API do Gemini atingido. Aguarde cerca de 1 minuto e tente novamente.', 429, detalhe);
   }
   if (status === 401 || status === 403 || /API_KEY_INVALID|invalid api key|permission denied|unauthenticated/i.test(msg)) {
-    return new ErroApi('CHAVE_INVALIDA', 'A chave GEMINI_API_KEY configurada é inválida ou não tem permissão.', 401);
+    return new ErroApi('CHAVE_INVALIDA', 'A chave GEMINI_API_KEY configurada é inválida ou não tem permissão.', 401, detalhe);
   }
-  return new ErroApi('ERRO_GEMINI', 'Não foi possível concluir a chamada à API do Gemini agora. Tente novamente.', 502);
+  return new ErroApi('ERRO_GEMINI', 'Não foi possível concluir a chamada à API do Gemini agora. Tente novamente.', 502, detalhe);
 }
 
-function extrairTextoInteraction(data) {
+function extrairTextoResposta(data) {
   if (!data || typeof data !== 'object') return '';
+
+  if (Array.isArray(data.candidates) && data.candidates.length) {
+    const cand = data.candidates[0];
+    const parts = cand && cand.content && Array.isArray(cand.content.parts) ? cand.content.parts : [];
+    const textos = parts
+      .filter((p) => p && !p.thought && typeof p.text === 'string')
+      .map((p) => p.text);
+    if (textos.length) return textos.join('\n');
+
+    const motivo = (data.promptFeedback && data.promptFeedback.blockReason) || (cand && cand.finishReason) || '';
+    if (motivo) {
+      throw new ErroApi('RESPOSTA_VAZIA_IA', 'A resposta da IA foi bloqueada ou veio sem conteúdo.', 502, `Motivo Gemini: ${motivo}`);
+    }
+  }
+
   if (typeof data.output_text === 'string' && data.output_text.trim()) {
     return data.output_text;
   }
@@ -431,40 +459,42 @@ function extrairTextoInteraction(data) {
   return '';
 }
 
-async function chamarGemini({ systemInstruction, input, schema, thinkingLevel }) {
+async function chamarGemini({ systemInstruction, input, schema }) {
   const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || '';
   if (!apiKey.trim()) {
     throw new ErroApi(
       'SEM_CHAVE',
       'Chave da API do Gemini não configurada no servidor. Defina GEMINI_API_KEY no arquivo .env (local) ou nas variáveis de ambiente da Vercel.',
-      503
+      503,
+      'Variável GEMINI_API_KEY ausente.'
     );
   }
 
-  const model = (process.env.GEMINI_MODEL || MODELO_PADRAO).trim();
+  const model = resolverModelo();
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
 
   try {
-    const resp = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
+    const resp = await fetch(url, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'x-goog-api-key': apiKey.trim(),
-        'Api-Revision': '2026-05-20'
+        'x-goog-api-key': apiKey.trim()
       },
       body: JSON.stringify({
-        model,
-        system_instruction: systemInstruction,
-        input,
-        store: false,
-        generation_config: {
-          thinking_level: thinkingLevel || 'low'
+        system_instruction: {
+          parts: [{ text: systemInstruction }]
         },
-        response_format: {
-          type: 'text',
-          mime_type: 'application/json',
-          schema
+        contents: [
+          {
+            role: 'user',
+            parts: [{ text: input }]
+          }
+        ],
+        generationConfig: {
+          responseMimeType: 'application/json',
+          responseSchema: schema
         }
       }),
       signal: controller.signal
@@ -472,19 +502,27 @@ async function chamarGemini({ systemInstruction, input, schema, thinkingLevel })
 
     if (!resp.ok) {
       const txt = await resp.text().catch(() => '');
-      let detalhe = txt;
+      let msg = txt;
       try {
         const j = JSON.parse(txt);
-        detalhe = (j && j.error && j.error.message) || (j && j.message) || txt;
+        msg = (j && j.error && j.error.message) || (j && j.message) || txt;
       } catch (e) { /* texto puro */ }
-      throw traduzirErroGemini({ status: resp.status, message: detalhe });
+      const errHttp = new Error(`HTTP ${resp.status}${msg ? `: ${msg}` : ''}`);
+      errHttp.status = resp.status;
+      errHttp.detalhe = errHttp.message;
+      throw errHttp;
     }
 
     const data = await resp.json();
-    return extrairTextoInteraction(data);
+    return extrairTextoResposta(data);
   } catch (err) {
     if (err && err.name === 'AbortError') {
-      throw new ErroApi('TIMEOUT', 'A API do Gemini demorou demais para responder. Tente novamente em instantes.', 504);
+      throw new ErroApi(
+        'TIMEOUT',
+        'A API do Gemini demorou demais para responder. Tente novamente em instantes.',
+        504,
+        `AbortError: timeout após ${TIMEOUT_MS}ms`
+      );
     }
     throw traduzirErroGemini(err);
   } finally {
@@ -536,8 +574,7 @@ async function handler(req, res) {
       const bruto = await chamarGemini({
         systemInstruction,
         input,
-        schema: SCHEMA_QUESTAO,
-        thinkingLevel: 'low'
+        schema: SCHEMA_QUESTAO
       });
       const questao = validarQuestao(bruto, eixo);
       return enviarJson(res, 200, { questao });
@@ -561,29 +598,34 @@ async function handler(req, res) {
       const bruto = await chamarGemini({
         systemInstruction,
         input,
-        schema: SCHEMA_CORRECAO,
-        thinkingLevel: 'medium'
+        schema: SCHEMA_CORRECAO
       });
       const correcao = validarCorrecao(bruto);
       return enviarJson(res, 200, { correcao, metricas });
     }
 
     throw new ErroApi('ACAO_INVALIDA', 'Ação inválida. Use "gerar" ou "corrigir".', 400);
-  } catch (err) {
-    const tratado = err instanceof ErroApi ? err : traduzirErroGemini(err);
+  } catch (error) {
+    console.error("Erro detalhado Gemini:", error);
+    const tratado = error instanceof ErroApi ? error : traduzirErroGemini(error);
+    const detalhe = tratado.detalhe || (error && error.message) || (error && error.status ? `HTTP ${error.status}` : 'Erro desconhecido');
     return enviarJson(res, tratado.status || 500, {
       erro: tratado.message,
-      codigo: tratado.codigo || 'ERRO_INTERNO'
+      codigo: tratado.codigo || 'ERRO_INTERNO',
+      detalhe
     });
   }
 }
 
 handler.EIXOS = EIXOS;
 handler.estimarLinhas = estimarLinhas;
-handler.extrairTextoInteraction = extrairTextoInteraction;
+handler.extrairTextoResposta = extrairTextoResposta;
+handler.extrairTextoInteraction = extrairTextoResposta;
 handler.validarQuestao = validarQuestao;
 handler.validarCorrecao = validarCorrecao;
 handler.parseJsonSeguro = parseJsonSeguro;
 handler.ErroApi = ErroApi;
+handler.config = { maxDuration: 60 };
+handler.maxDuration = 60;
 
 module.exports = handler;

@@ -186,9 +186,11 @@
       try { json = texto ? JSON.parse(texto) : null; } catch (e) { json = null; }
       if (!resp.ok) {
         if (resp.status === 404 || resp.status === 405) {
-          throw new Error('O endpoint /api/discursivas não está ativo neste servidor. Para usar a IA localmente, rode "npm start" (ou publique na Vercel com GEMINI_API_KEY).');
+          throw new Error('O endpoint /api/discursivas não está ativo neste servidor. Para usar a IA localmente, rode "node scripts/servidor.js" (ou publique na Vercel com GEMINI_API_KEY).');
         }
-        throw new Error((json && json.erro) || `Erro HTTP ${resp.status} ao consultar a API do Gemini.`);
+        const msgErro = (json && json.erro) || `Erro HTTP ${resp.status} ao consultar a API do Gemini.`;
+        const detalhe = json && json.detalhe && json.detalhe !== msgErro ? ` [Detalhe: ${json.detalhe}]` : '';
+        throw new Error(msgErro + detalhe);
       }
       if (!json) throw new Error('Resposta inválida do servidor.');
       return json;
@@ -197,7 +199,7 @@
         throw new Error('Tempo limite esgotado aguardando a resposta da IA. Tente novamente em instantes.');
       }
       if (err && /Failed to fetch|NetworkError|Load failed/i.test(err.message || '')) {
-        throw new Error('Sem conexão com o servidor /api/discursivas. Verifique sua internet ou se o servidor local ("npm start") está rodando.');
+        throw new Error('Sem conexão com o servidor /api/discursivas. Verifique sua internet ou se o servidor local ("node scripts/servidor.js") está rodando.');
       }
       throw err;
     } finally {
