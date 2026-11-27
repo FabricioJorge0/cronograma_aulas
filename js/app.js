@@ -121,6 +121,9 @@
   }
 
   function htmlPraticar(i, data) {
+    if (i.categoria === 'Redação') {
+      return '<a class="praticar" href="#questoes?aba=discursivas" title="Praticar questão discursiva inédita com correção por IA">✍️ Simulador discursivo</a>';
+    }
     const t = mapa[i.id];
     if (!t) return '';
     if (t.acao === 'hoje') {

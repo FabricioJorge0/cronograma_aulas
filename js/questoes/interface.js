@@ -74,6 +74,11 @@
    *  #questoes?aba=simulado&disciplina=TI&qtd=40   simulado já preenchido */
   function aplicarParametros(params) {
     S.rotuloTema = ''; S.avisoTema = ''; S.conjunto = null; S.simPre = null;
+    if (params.get('aba') === 'discursivas') {
+      S.aba = 'discursivas';
+      if (Q.discursivas && Q.discursivas.preSelecionar) Q.discursivas.preSelecionar(params.get('eixo'));
+      return;
+    }
     if (params.get('aba') === 'simulado') {
       S.aba = 'simulado';
       S.simPre = { disciplina: params.get('disciplina') || '', qtd: params.get('qtd') || '' };
@@ -164,6 +169,7 @@
       <div class="q-abas" role="tablist" aria-label="Seções de questões">
         <button type="button" role="tab" data-acao="aba" data-aba="praticar">📝 Praticar</button>
         <button type="button" role="tab" data-acao="aba" data-aba="simulado">⏱️ Simulado</button>
+        <button type="button" role="tab" data-acao="aba" data-aba="discursivas">✍️ Discursivas</button>
         <button type="button" role="tab" data-acao="aba" data-aba="stats">📊 Estatísticas</button>
       </div>
       <div id="q-aviso"></div>
@@ -183,9 +189,14 @@
     S.aba = nome;
     pararTimer();
     if (S.observador) { S.observador.disconnect(); S.observador = null; }
-    raiz().querySelectorAll('.q-abas button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.aba === nome)));
+    raiz().querySelectorAll('.q-abas button').forEach((b) => {
+      const sel = b.dataset.aba === nome;
+      b.setAttribute('aria-selected', String(sel));
+      if (sel && b.scrollIntoView) b.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    });
     if (nome === 'praticar') viewPraticar();
     else if (nome === 'simulado') viewSimulado();
+    else if (nome === 'discursivas' && Q.discursivas) Q.discursivas.render(corpo());
     else viewStats();
   }
 
@@ -578,9 +589,10 @@
     URL.revokeObjectURL(a.href);
   }
 
-  function exportar() {
+  async function exportar() {
     const respostas = S.respostas.map((r) => { const c = Object.assign({}, r); delete c.n; return c; });
-    baixar('questoes-historico.json', JSON.stringify({ versao: 1, exportadoEm: new Date().toISOString(), respostas, estado: Array.from(S.ctx.estado.values()) }, null, 1));
+    const discursivas = Q.discursivas && Q.discursivas.lerHistorico ? Q.discursivas.lerHistorico() : [];
+    baixar('questoes-historico.json', JSON.stringify({ versao: 2, exportadoEm: new Date().toISOString(), respostas, estado: Array.from(S.ctx.estado.values()), discursivas }, null, 1));
   }
 
   async function importar(arquivo) {
@@ -598,6 +610,9 @@
         if (!e || !e.id) continue;
         const l = S.ctx.estado.get(e.id) || { id: e.id, favorita: false, duvidosa: false, nota: '' };
         await A().gravar('estado', { id: e.id, favorita: !!(l.favorita || e.favorita), duvidosa: !!(l.duvidosa || e.duvidosa), nota: l.nota || e.nota || '' });
+      }
+      if (Array.isArray(obj.discursivas) && Q.discursivas && Q.discursivas.importarLista) {
+        Q.discursivas.importarLista(obj.discursivas);
       }
       await recarregarHistorico();
       alert('Histórico importado: ' + novas + ' respostas novas.');
@@ -638,8 +653,8 @@
       if (acao === 'exportar') return exportar();
       if (acao === 'importar') return $('#q-arquivo').click();
       if (acao === 'apagar') {
-        if (!confirm('Apagar todo o histórico de respostas, favoritas e anotações? Isso não pode ser desfeito (exporte antes, se quiser).')) return;
-        await A().limpar('respostas'); await A().limpar('estado'); Q.simulado.descartar();
+        if (!confirm('Apagar todo o histórico de respostas, favoritas, anotações e discursivas? Isso não pode ser desfeito (exporte antes, se quiser).')) return;
+        await A().limpar('respostas'); await A().limpar('estado'); if (Q.discursivas && Q.discursivas.limparHistorico) Q.discursivas.limparHistorico(); Q.simulado.descartar();
         S.refazendo.clear(); S.resultadoSim = null; S.sim = null;
         await recarregarHistorico();
         return mostrarAba(S.aba);

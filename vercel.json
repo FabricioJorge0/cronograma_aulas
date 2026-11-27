@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/discursivas.js": {
+      "maxDuration": 60
+    }
+  }
+}

@@ -1,0 +1,589 @@
+'use strict';
+
+/**
+ * Serverless Function (Vercel) e módulo Node para o Simulador de Questões Discursivas (SEMA/MT - Cesgranrio - Analista em TI).
+ * Usa o SDK oficial @google/genai com a Interactions API e saída JSON estruturada.
+ */
+
+const MODELO_PADRAO = 'gemini-3.8-flash';
+const TIMEOUT_MS = 52000;
+const CHARS_POR_LINHA = 75;
+const MAX_RESPOSTA_CHARS = 15000;
+
+/**
+ * Catálogo estrito dos 5 eixos de Conhecimentos Específicos — Perfil 2: Analista em Tecnologia da Informação
+ * (Anexo III do Edital nº 1 - SEMA/MT).
+ */
+const EIXOS = [
+  {
+    id: '1',
+    nome: 'Segurança da Informação e Privacidade',
+    subtopicos: [
+      '1.1 Segurança Cibernética: LGPD (Lei Geral de Proteção de Dados Pessoais) e GDPR, Zero Trust Architecture, Conceitos de Firewall, IDS/IPS e WAF, Análise de Vulnerabilidades e Testes de Penetração (Pentesting)',
+      '1.2 Criptografia: tipos de criptografia (simétrica e assimétrica), funções hash, certificados digitais e PKI (Infraestrutura de Chave Pública)',
+      '1.3 Gestão de Riscos e Continuidade de Negócios (BCP/DRP)'
+    ]
+  },
+  {
+    id: '2',
+    nome: 'Desenvolvimento de Software e Metodologias',
+    subtopicos: [
+      '2.1 DevOps e DevSecOps: cultura e princípios (CAMS), CI/CD (Integração Contínua e Entrega Contínua), ferramentas Git, Docker e Kubernetes',
+      '2.2 Arquitetura de Software: Microsserviços vs. Arquitetura Monolítica, SOA (Service-Oriented Architecture), APIs (REST e SOAP) e Padrões de Projeto de Software',
+      '2.3 Metodologias Ágeis: Scrum, Kanban e práticas de eXtreme Programming (XP)'
+    ]
+  },
+  {
+    id: '3',
+    nome: 'Inteligência Artificial (IA) e Dados',
+    subtopicos: [
+      '3.1 Inteligência Artificial e Machine Learning: aprendizado supervisionado, não supervisionado e por reforço, Deep Learning (redes neurais), Processamento de Linguagem Natural (NLP) e Visão Computacional',
+      '3.2 Big Data e Analytics: os "Vs" do Big Data (Volume, Velocidade, Variedade, etc.), Sistemas NoSQL e Hadoop',
+      '3.3 Business Intelligence (BI): ETL (Extract, Transform, Load) e modelagem de dados dimensional (estrela e floco de neve)'
+    ]
+  },
+  {
+    id: '4',
+    nome: 'Tecnologias Emergentes e Gestão',
+    subtopicos: [
+      '4.1 Internet das Coisas (IoT): arquitetura (sensores, gateway e nuvem) e Edge Computing',
+      '4.2 Blockchain e Criptoativos: conceito de ledger distribuído e mecanismos de consenso',
+      '4.3 Gestão de Serviços de TI (ITSM): ITIL e gerenciamento de incidentes, problemas, mudanças e configurações',
+      '4.4 Governança de TI: COBIT e alinhamento estratégico de TI com o negócio'
+    ]
+  },
+  {
+    id: '5',
+    nome: 'Fundamentos Essenciais e Lógica',
+    subtopicos: [
+      '5.1 Estrutura de Dados e Algoritmos: algoritmos de busca e ordenação (ex.: Bubble Sort, Quick Sort), listas, pilhas, filas, árvores (AVL, B+), tabelas hash e análise de complexidade (notação O(n))',
+      '5.2 Sistemas Operacionais: gerenciamento de processos, memória e escalonamento, fundamentos de Linux (comandos básicos), Windows Server (Active Directory, DNS e DHCP) e sistemas de arquivos',
+      '5.3 Lógica de Programação e Linguagens: Programação Orientada a Objetos (POO: encapsulamento, herança e polimorfismo), Python e Java (sintaxe e estruturas de controle)',
+      '5.4 Banco de Dados: modelagem de dados (MER e normalização), linguagem SQL (DDL, DML e DCL), transações e propriedades ACID',
+      '5.5 Experiência do Usuário (UX/UI): Design Centrado no Usuário (UCD), usabilidade, acessibilidade, prototipação e testes'
+    ]
+  }
+];
+
+const SCHEMA_QUESTAO = {
+  type: 'object',
+  properties: {
+    titulo: {
+      type: 'string',
+      description: 'Título curto e objetivo da questão discursiva.'
+    },
+    subtopico: {
+      type: 'string',
+      description: 'Identificação exata do subtópico do edital abordado.'
+    },
+    textoMotivador: {
+      type: 'string',
+      description: 'Contextualização ou estudo de caso prático realista no setor público/órgão ambiental estadual, com 1 a 2 parágrafos.'
+    },
+    comando: {
+      type: 'string',
+      description: 'Enunciado principal orientando a redação dissertativa entre 20 e 30 linhas, valendo 10,0 pontos.'
+    },
+    itens: {
+      type: 'array',
+      description: 'Lista de 2 a 3 comandos específicos (a, b, c) cuja soma de valores seja 10,0 pontos.',
+      items: {
+        type: 'object',
+        properties: {
+          letra: { type: 'string', description: 'Letra do item, ex.: a, b, c.' },
+          descricao: { type: 'string', description: 'O que o candidato deve explicar/propor neste item.' },
+          valor: { type: 'string', description: 'Pontuação do item, ex.: 3,5 pontos.' }
+        },
+        required: ['letra', 'descricao', 'valor']
+      }
+    },
+    criteriosCorrecao: {
+      type: 'array',
+      description: 'Lista de 3 a 5 critérios técnicos essenciais esperados na resposta.',
+      items: { type: 'string' }
+    }
+  },
+  required: ['titulo', 'subtopico', 'textoMotivador', 'comando', 'itens', 'criteriosCorrecao']
+};
+
+const SCHEMA_CORRECAO = {
+  type: 'object',
+  properties: {
+    veredito: {
+      type: 'string',
+      enum: ['Correta', 'Parcialmente Correta', 'Errada'],
+      description: 'Veredito geral da resposta discursiva.'
+    },
+    nota: {
+      type: 'number',
+      description: 'Nota final estimada de 0.0 a 10.0.'
+    },
+    notaTecnica: {
+      type: 'number',
+      description: 'Nota de referência do domínio técnico (0.0 a 10.0).'
+    },
+    notaPortugues: {
+      type: 'number',
+      description: 'Nota de referência de Língua Portuguesa, coesão e coerência (0.0 a 10.0).'
+    },
+    resumoAvaliacao: {
+      type: 'string',
+      description: 'Síntese objetiva do desempenho do candidato.'
+    },
+    pontosAcertados: {
+      type: 'array',
+      description: 'Lista de conceitos e argumentos técnicos corretos apresentados.',
+      items: { type: 'string' }
+    },
+    errosELacunas: {
+      type: 'array',
+      description: 'Lista de erros conceituais, omissões, imprecisões técnicas ou falta de objetividade.',
+      items: { type: 'string' }
+    },
+    analiseGramatical: {
+      type: 'string',
+      description: 'Análise de ortografia, acentuação, pontuação, crase, concordância nominal/verbal e regência.'
+    },
+    analiseCoesaoCoerencia: {
+      type: 'string',
+      description: 'Análise de coesão, coerência, clareza, concisão, estrutura dissertativa e semântica.'
+    },
+    trechosCorrigidos: {
+      type: 'array',
+      description: 'Lista de trechos específicos do texto com erro e sua forma corrigida.',
+      items: {
+        type: 'object',
+        properties: {
+          trechoOriginal: { type: 'string' },
+          formaCorrigida: { type: 'string' },
+          explicacao: { type: 'string' }
+        },
+        required: ['trechoOriginal', 'formaCorrigida', 'explicacao']
+      }
+    },
+    guiaMelhoria: {
+      type: 'array',
+      description: 'Recomendações práticas para aprimorar a argumentação técnica e a redação.',
+      items: { type: 'string' }
+    },
+    espelhoCorrecao: {
+      type: 'string',
+      description: 'Resposta modelo nota 10 completa e estruturada em parágrafos contínuos (20 a 30 linhas), respondendo todos os itens.'
+    }
+  },
+  required: [
+    'veredito',
+    'nota',
+    'notaTecnica',
+    'notaPortugues',
+    'resumoAvaliacao',
+    'pontosAcertados',
+    'errosELacunas',
+    'analiseGramatical',
+    'analiseCoesaoCoerencia',
+    'trechosCorrigidos',
+    'guiaMelhoria',
+    'espelhoCorrecao'
+  ]
+};
+
+/** Calcula estimativa de linhas (baseada em ~75 chars por linha + quebras), palavras e caracteres. */
+function estimarLinhas(texto) {
+  const bruto = String(texto || '');
+  if (!bruto.length) return { linhas: 0, palavras: 0, caracteres: 0 };
+  const paragrafos = bruto.split(/\r?\n/);
+  const linhas = paragrafos.reduce((acc, p) => acc + Math.max(1, Math.ceil(p.length / CHARS_POR_LINHA)), 0);
+  const limpo = bruto.trim();
+  const palavras = limpo ? limpo.split(/\s+/).length : 0;
+  return { linhas, palavras, caracteres: bruto.length };
+}
+
+/** Remove eventuais cercas de código markdown e faz parse seguro de JSON. */
+function parseJsonSeguro(texto) {
+  let s = String(texto || '').trim();
+  if (!s) throw new ErroApi('JSON_INVALIDO', 'A resposta da IA veio vazia.', 502);
+  if (s.startsWith('```')) {
+    s = s.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
+  }
+  try {
+    return JSON.parse(s);
+  } catch (e) {
+    throw new ErroApi('JSON_INVALIDO', 'A resposta da IA veio em formato inesperado. Tente novamente (seu texto continua salvo).', 502);
+  }
+}
+
+class ErroApi extends Error {
+  constructor(codigo, message, status) {
+    super(message);
+    this.codigo = codigo;
+    this.status = status || 500;
+  }
+}
+
+function escolherEixoESubtopico(eixoId, recentes) {
+  const listaRecentes = Array.isArray(recentes) ? recentes.map((r) => String(r).toLowerCase()) : [];
+  let eixo = EIXOS.find((e) => e.id === String(eixoId));
+  if (!eixo) {
+    eixo = EIXOS[Math.floor(Math.random() * EIXOS.length)];
+  }
+  const candidatos = eixo.subtopicos.filter((sub) => {
+    const prefixo = sub.slice(0, 4).toLowerCase();
+    return !listaRecentes.some((r) => r.includes(prefixo));
+  });
+  const pool = candidatos.length ? candidatos : eixo.subtopicos;
+  const subtopicoFoco = pool[Math.floor(Math.random() * pool.length)];
+  return { eixo, subtopicoFoco };
+}
+
+function validarQuestao(raw, eixo) {
+  const obj = typeof raw === 'string' ? parseJsonSeguro(raw) : raw;
+  if (!obj || typeof obj !== 'object') {
+    throw new ErroApi('JSON_INVALIDO', 'Estrutura de questão inválida retornada pela IA.', 502);
+  }
+  const titulo = String(obj.titulo || '').trim();
+  const subtopico = String(obj.subtopico || '').trim();
+  const textoMotivador = String(obj.textoMotivador || '').trim();
+  const comando = String(obj.comando || '').trim();
+  const itens = Array.isArray(obj.itens)
+    ? obj.itens
+      .map((it) => ({
+        letra: String((it && it.letra) || '').trim().toLowerCase().replace(/[^a-z]/g, '') || 'a',
+        descricao: String((it && it.descricao) || '').trim(),
+        valor: String((it && it.valor) || '').trim()
+      }))
+      .filter((it) => it.descricao)
+    : [];
+  const criteriosCorrecao = Array.isArray(obj.criteriosCorrecao)
+    ? obj.criteriosCorrecao.map((c) => String(c || '').trim()).filter(Boolean)
+    : [];
+
+  if (!titulo || !textoMotivador || !comando || !itens.length) {
+    throw new ErroApi('JSON_INVALIDO', 'A questão gerada veio incompleta. Clique em "Gerar Nova Questão" para tentar novamente.', 502);
+  }
+
+  return {
+    id: 'disc-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7),
+    geradaEm: new Date().toISOString(),
+    eixoId: eixo.id,
+    eixoNome: eixo.nome,
+    subtopico: subtopico || eixo.subtopicos[0],
+    titulo,
+    textoMotivador,
+    comando,
+    itens,
+    criteriosCorrecao
+  };
+}
+
+function limitarNota(valor, padrao) {
+  const n = Number(valor);
+  if (!Number.isFinite(n)) return padrao;
+  return Math.max(0, Math.min(10, Math.round(n * 10) / 10));
+}
+
+function validarCorrecao(raw) {
+  const obj = typeof raw === 'string' ? parseJsonSeguro(raw) : raw;
+  if (!obj || typeof obj !== 'object') {
+    throw new ErroApi('JSON_INVALIDO', 'Estrutura de correção inválida retornada pela IA.', 502);
+  }
+  const vereditosValidos = ['Correta', 'Parcialmente Correta', 'Errada'];
+  const veredito = vereditosValidos.includes(obj.veredito) ? obj.veredito : 'Parcialmente Correta';
+  const nota = limitarNota(obj.nota, 0);
+  const notaTecnica = limitarNota(obj.notaTecnica, nota);
+  const notaPortugues = limitarNota(obj.notaPortugues, nota);
+  const status = nota >= 6 ? 'Aprovado' : 'Eliminado';
+  const resumoAvaliacao = String(obj.resumoAvaliacao || '').trim();
+  const pontosAcertados = Array.isArray(obj.pontosAcertados) ? obj.pontosAcertados.map((x) => String(x || '').trim()).filter(Boolean) : [];
+  const errosELacunas = Array.isArray(obj.errosELacunas) ? obj.errosELacunas.map((x) => String(x || '').trim()).filter(Boolean) : [];
+  const analiseGramatical = String(obj.analiseGramatical || '').trim();
+  const analiseCoesaoCoerencia = String(obj.analiseCoesaoCoerencia || '').trim();
+  const trechosCorrigidos = Array.isArray(obj.trechosCorrigidos)
+    ? obj.trechosCorrigidos
+      .map((t) => ({
+        trechoOriginal: String((t && t.trechoOriginal) || '').trim(),
+        formaCorrigida: String((t && t.formaCorrigida) || '').trim(),
+        explicacao: String((t && t.explicacao) || '').trim()
+      }))
+      .filter((t) => t.trechoOriginal || t.formaCorrigida)
+    : [];
+  const guiaMelhoria = Array.isArray(obj.guiaMelhoria) ? obj.guiaMelhoria.map((x) => String(x || '').trim()).filter(Boolean) : [];
+  const espelhoCorrecao = String(obj.espelhoCorrecao || '').trim();
+
+  if (!resumoAvaliacao || !espelhoCorrecao) {
+    throw new ErroApi('JSON_INVALIDO', 'A correção retornou incompleta. Tente reenviar (seu texto continua salvo).', 502);
+  }
+
+  return {
+    veredito,
+    nota,
+    notaTecnica,
+    notaPortugues,
+    status,
+    resumoAvaliacao,
+    pontosAcertados,
+    errosELacunas,
+    analiseGramatical,
+    analiseCoesaoCoerencia,
+    trechosCorrigidos,
+    guiaMelhoria,
+    espelhoCorrecao
+  };
+}
+
+function construirPromptGeracao(eixo, subtopicoFoco) {
+  const systemInstruction = [
+    'Você é membro da banca examinadora da Fundação Cesgranrio responsável pela elaboração da Prova Discursiva do concurso público da SEMA/MT (Secretaria de Estado de Meio Ambiente de Mato Grosso), Cargo: Analista de Desenvolvimento Econômico e Social — Perfil 2: Analista em Tecnologia da Informação.',
+    'Escreva exclusivamente em português brasileiro formal, padrão de concurso de nível superior.',
+    'Regras estritas de escopo:',
+    '1. A questão DEVE abordar exclusivamente o eixo e o subtópico de Tecnologia da Informação informados pelo usuário.',
+    '2. NUNCA cobre legislação ambiental específica (como Código Florestal, licenciamento ambiental ou CONAMA) como foco técnico da resposta; o contexto pode citar sistemas ou dados de um órgão público ambiental apenas como cenário realista de TI.',
+    '3. Crie uma questão discursiva INÉDITA (estudo de caso prático ou teórico-aplicada), dimensionada para ser respondida em texto dissertativo contínuo de 20 a 30 linhas, valendo exatamente 10,0 pontos.',
+    '4. Divida o comando em 2 ou 3 itens claros (a, b, c) cuja soma de pontuações seja 10,0 pontos.',
+    '5. Retorne estritamente no formato JSON do schema.'
+  ].join('\n');
+
+  const input = [
+    `Elabore uma questão discursiva inédita para o Eixo ${eixo.id} — ${eixo.nome}.`,
+    `Subtópico prioritário do edital: ${subtopicoFoco}`,
+    'Todos os subtópicos permitidos neste eixo:',
+    ...eixo.subtopicos.map((s) => `- ${s}`),
+    'Lembre-se: estilo Fundação Cesgranrio, nível superior, objetiva, clara e com 2 a 3 subitens (a, b, c) totalizando 10,0 pontos.'
+  ].join('\n');
+
+  return { systemInstruction, input };
+}
+
+function construirPromptCorrecao(questao, resposta, metricas, notaAnterior) {
+  const systemInstruction = [
+    'Você é avaliador oficial da Fundação Cesgranrio corrigindo a 2ª Etapa (Prova Discursiva) do concurso da SEMA/MT, Cargo: Analista de Desenvolvimento Econômico e Social — Perfil 2: Analista em Tecnologia da Informação.',
+    'Critérios oficiais do Edital SEMA/MT (item 7.1.3):',
+    '- A questão vale de 0,0 a 10,0 pontos. Aproveitamento mínimo exigido: 60% (6,0 pontos).',
+    '- Avalie a capacidade de expor com clareza, concisão, precisão e coerência, bem como o domínio objetivo dos conceitos, técnicas e atividades ligados ao Perfil 2 (TI).',
+    '- Avalie rigorosamente a norma-padrão da Língua Portuguesa (ortografia, acentuação, pontuação, crase, concordância nominal/verbal, regência), além de coesão, coerência e semântica (considere que o candidato digitou sem corretor ortográfico, simulando a prova manuscrita).',
+    '- Penalize proporcionalmente se o texto estiver muito abaixo de 20 linhas ou se ultrapassar 30 linhas (no edital, fragmentos fora do espaço apropriado de até 30 linhas são desconsiderados).',
+    '- Conforme item 7.1.3.2, atribua nota 0,0 se o texto apresentar assinatura/sinal de identificação do candidato ou não estiver articulado verbalmente em língua portuguesa.',
+    '- No campo espelhoCorrecao, redija uma resposta modelo Nota 10 completa, técnica e coesa, em parágrafos dissertativos contínuos (entre 20 e 30 linhas), cobrindo todos os itens do comando.',
+    'Retorne estritamente no formato JSON do schema.'
+  ].join('\n');
+
+  const itensTxt = Array.isArray(questao.itens)
+    ? questao.itens.map((it) => `${it.letra}) ${it.descricao} (${it.valor})`).join('\n')
+    : '';
+
+  const input = [
+    `EIXO DO EDITAL: ${questao.eixoId || ''} — ${questao.eixoNome || ''}`,
+    `SUBTÓPICO: ${questao.subtopico || ''}`,
+    `TÍTULO: ${questao.titulo || ''}`,
+    `TEXTO MOTIVADOR:\n${questao.textoMotivador || ''}`,
+    `COMANDO:\n${questao.comando || ''}`,
+    itensTxt ? `ITENS:\n${itensTxt}` : '',
+    Array.isArray(questao.criteriosCorrecao) && questao.criteriosCorrecao.length
+      ? `CRITÉRIOS ESPERADOS:\n- ${questao.criteriosCorrecao.join('\n- ')}`
+      : '',
+    `MÉTRICAS DO TEXTO DO CANDIDATO: ${metricas.linhas} linhas estimadas (~75 caracteres/linha), ${metricas.palavras} palavras, ${metricas.caracteres} caracteres.`,
+    typeof notaAnterior === 'number'
+      ? `CONTEXTO DE REESCRITA: Esta é uma reescrita; na tentativa anterior o candidato obteve nota ${notaAnterior.toFixed(1)}. Avalie o texto atual com rigor isento.`
+      : '',
+    `RESPOSTA DO CANDIDATO:\n"""\n${resposta}\n"""`
+  ].filter(Boolean).join('\n\n');
+
+  return { systemInstruction, input };
+}
+
+function traduzirErroGemini(err) {
+  if (err instanceof ErroApi) return err;
+  const msg = String((err && err.message) || err || '');
+  const status = err && (err.status || err.statusCode || (err.error && err.error.code));
+  if (/abort|timeout|timed out/i.test(msg)) {
+    return new ErroApi('TIMEOUT', 'A API do Gemini demorou demais para responder. Tente novamente em instantes.', 504);
+  }
+  if (status === 429 || /429|RESOURCE_EXHAUSTED|quota|rate limit/i.test(msg)) {
+    return new ErroApi('COTA_EXCEDIDA', 'Limite de cota ou requisições da API do Gemini atingido. Aguarde cerca de 1 minuto e tente novamente.', 429);
+  }
+  if (status === 401 || status === 403 || /API_KEY_INVALID|invalid api key|permission denied|unauthenticated/i.test(msg)) {
+    return new ErroApi('CHAVE_INVALIDA', 'A chave GEMINI_API_KEY configurada é inválida ou não tem permissão.', 401);
+  }
+  return new ErroApi('ERRO_GEMINI', 'Não foi possível concluir a chamada à API do Gemini agora. Tente novamente.', 502);
+}
+
+function extrairTextoInteraction(data) {
+  if (!data || typeof data !== 'object') return '';
+  if (typeof data.output_text === 'string' && data.output_text.trim()) {
+    return data.output_text;
+  }
+  if (Array.isArray(data.outputs)) {
+    const partes = data.outputs
+      .filter((o) => o && o.type === 'text' && typeof o.text === 'string')
+      .map((o) => o.text);
+    if (partes.length) return partes.join('\n');
+  }
+  if (Array.isArray(data.steps)) {
+    for (let i = data.steps.length - 1; i >= 0; i--) {
+      const step = data.steps[i];
+      if (!step || !Array.isArray(step.content)) continue;
+      if (step.type && step.type !== 'model_output') continue;
+      const partes = step.content
+        .filter((p) => p && p.type === 'text' && typeof p.text === 'string')
+        .map((p) => p.text);
+      if (partes.length) return partes.join('\n');
+    }
+  }
+  return '';
+}
+
+async function chamarGemini({ systemInstruction, input, schema, thinkingLevel }) {
+  const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || '';
+  if (!apiKey.trim()) {
+    throw new ErroApi(
+      'SEM_CHAVE',
+      'Chave da API do Gemini não configurada no servidor. Defina GEMINI_API_KEY no arquivo .env (local) ou nas variáveis de ambiente da Vercel.',
+      503
+    );
+  }
+
+  const model = (process.env.GEMINI_MODEL || MODELO_PADRAO).trim();
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
+
+  try {
+    const resp = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': apiKey.trim(),
+        'Api-Revision': '2026-05-20'
+      },
+      body: JSON.stringify({
+        model,
+        system_instruction: systemInstruction,
+        input,
+        store: false,
+        generation_config: {
+          thinking_level: thinkingLevel || 'low'
+        },
+        response_format: {
+          type: 'text',
+          mime_type: 'application/json',
+          schema
+        }
+      }),
+      signal: controller.signal
+    });
+
+    if (!resp.ok) {
+      const txt = await resp.text().catch(() => '');
+      let detalhe = txt;
+      try {
+        const j = JSON.parse(txt);
+        detalhe = (j && j.error && j.error.message) || (j && j.message) || txt;
+      } catch (e) { /* texto puro */ }
+      throw traduzirErroGemini({ status: resp.status, message: detalhe });
+    }
+
+    const data = await resp.json();
+    return extrairTextoInteraction(data);
+  } catch (err) {
+    if (err && err.name === 'AbortError') {
+      throw new ErroApi('TIMEOUT', 'A API do Gemini demorou demais para responder. Tente novamente em instantes.', 504);
+    }
+    throw traduzirErroGemini(err);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function lerBody(req) {
+  if (req.body && typeof req.body === 'object') return req.body;
+  if (typeof req.body === 'string') return parseJsonSeguro(req.body);
+  return new Promise((resolve, reject) => {
+    let dados = '';
+    req.on('data', (chunk) => {
+      dados += chunk;
+      if (dados.length > 200000) {
+        reject(new ErroApi('PAYLOAD_GRANDE', 'Requisição excede o tamanho máximo permitido.', 413));
+      }
+    });
+    req.on('end', () => {
+      if (!dados.trim()) return resolve({});
+      try { resolve(JSON.parse(dados)); } catch (e) {
+        reject(new ErroApi('BODY_INVALIDO', 'Corpo da requisição não é um JSON válido.', 400));
+      }
+    });
+    req.on('error', () => reject(new ErroApi('ERRO_REDE', 'Falha ao ler os dados da requisição.', 400)));
+  });
+}
+
+function enviarJson(res, status, payload) {
+  if (typeof res.status === 'function' && typeof res.json === 'function') {
+    return res.status(status).json(payload);
+  }
+  res.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8' });
+  res.end(JSON.stringify(payload));
+}
+
+async function handler(req, res) {
+  if (req.method !== 'POST') {
+    return enviarJson(res, 405, { erro: 'Método não permitido. Use POST.', codigo: 'METODO_INVALIDO' });
+  }
+
+  try {
+    const body = await lerBody(req);
+    const acao = body && body.acao;
+
+    if (acao === 'gerar') {
+      const { eixo, subtopicoFoco } = escolherEixoESubtopico(body.eixoId, body.recentes);
+      const { systemInstruction, input } = construirPromptGeracao(eixo, subtopicoFoco);
+      const bruto = await chamarGemini({
+        systemInstruction,
+        input,
+        schema: SCHEMA_QUESTAO,
+        thinkingLevel: 'low'
+      });
+      const questao = validarQuestao(bruto, eixo);
+      return enviarJson(res, 200, { questao });
+    }
+
+    if (acao === 'corrigir') {
+      const questao = body.questao;
+      const resposta = typeof body.resposta === 'string' ? body.resposta : '';
+      if (!questao || typeof questao !== 'object' || !questao.comando) {
+        throw new ErroApi('QUESTAO_INVALIDA', 'Dados da questão discursiva ausentes ou inválidos.', 400);
+      }
+      if (!resposta.trim()) {
+        throw new ErroApi('RESPOSTA_VAZIA', 'Escreva sua resposta antes de enviar para correção.', 400);
+      }
+      if (resposta.length > MAX_RESPOSTA_CHARS) {
+        throw new ErroApi('RESPOSTA_LONGA', `A resposta excedeu o limite de ${MAX_RESPOSTA_CHARS} caracteres.`, 400);
+      }
+      const metricas = estimarLinhas(resposta);
+      const notaAnterior = typeof body.notaAnterior === 'number' ? body.notaAnterior : undefined;
+      const { systemInstruction, input } = construirPromptCorrecao(questao, resposta, metricas, notaAnterior);
+      const bruto = await chamarGemini({
+        systemInstruction,
+        input,
+        schema: SCHEMA_CORRECAO,
+        thinkingLevel: 'medium'
+      });
+      const correcao = validarCorrecao(bruto);
+      return enviarJson(res, 200, { correcao, metricas });
+    }
+
+    throw new ErroApi('ACAO_INVALIDA', 'Ação inválida. Use "gerar" ou "corrigir".', 400);
+  } catch (err) {
+    const tratado = err instanceof ErroApi ? err : traduzirErroGemini(err);
+    return enviarJson(res, tratado.status || 500, {
+      erro: tratado.message,
+      codigo: tratado.codigo || 'ERRO_INTERNO'
+    });
+  }
+}
+
+handler.EIXOS = EIXOS;
+handler.estimarLinhas = estimarLinhas;
+handler.extrairTextoInteraction = extrairTextoInteraction;
+handler.validarQuestao = validarQuestao;
+handler.validarCorrecao = validarCorrecao;
+handler.parseJsonSeguro = parseJsonSeguro;
+handler.ErroApi = ErroApi;
+
+module.exports = handler;

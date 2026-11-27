@@ -71,9 +71,26 @@ O botão **📝 Questões**, no topo, abre uma tela para praticar: filtros combi
 
 **Custo zero:** tudo roda no navegador. Não há API paga, chave, servidor nem função serverless. As questões ficam em arquivos JSON do próprio site, e o histórico fica no IndexedDB do seu aparelho. O site só conversa com o próprio endereço.
 
-- **Funciona só no site publicado** (ou num servidor local, como `npx serve`). Abrindo o `index.html` por duplo clique, o cronograma funciona, mas a aba Questões não consegue ler os arquivos.
-- **Endereço direto:** `#questoes` abre a aba; `#questoes?disciplina=TI&texto=docker` já abre filtrada.
-- **Seu histórico** (respostas, favoritas, anotações) fica só neste navegador. Use **Exportar** em Estatísticas de vez em quando.
+- **Funciona só no site publicado** (ou num servidor local, como `npm start` ou `npx serve`). Abrindo o `index.html` por duplo clique, o cronograma funciona, mas a aba Questões não consegue ler os arquivos.
+- **Endereço direto:** `#questoes` abre a aba; `#questoes?disciplina=TI&texto=docker` já abre filtrada; `#questoes?aba=discursivas` abre o Simulador de Discursivas.
+- **Seu histórico** (respostas, favoritas, anotações e discursivas) fica só neste navegador. Use **Exportar** em Estatísticas de vez em quando.
+
+### Aba Discursivas (Simulador com IA Gemini)
+Dentro de **📝 Questões > ✍️ Discursivas** há um simulador completo para a 2ª Etapa do edital SEMA-MT (Fundação Cesgranrio — Analista em TI, 20 a 30 linhas, mínimo de 6,0/10,0):
+- Geração dinâmica e inédita de questões por eixo do edital (1 a 5) ou aleatório via API do Gemini (`gemini-3.8-flash`), com modo simulado (cronômetro configurável).
+- Campo de resposta sem corretor ortográfico (`spellcheck="false"`) e medidor em tempo real de caracteres, palavras e estimativa de linhas (20–30).
+- Correção estruturada com nota, status (`Aprovado`/`Eliminado`), análise técnica, análise de Língua Portuguesa (gramática, coesão, coerência e trechos corrigidos), guia de melhoria, **Espelho de Correção (Nota 10)**, modo **Reescrever e Reavaliar** com comparação de notas e histórico/média por eixo no IndexedDB.
+
+**Como rodar localmente com a API do Gemini protegida:**
+1. Copie `.env.example` para `.env` na raiz do projeto e preencha `GEMINI_API_KEY=...` (nunca envie o `.env` para o Git).
+2. Inicie o servidor local (sem precisar de `npm install` ou `node_modules` — usa apenas `fetch` nativo do Node 18+):
+   ```
+   node scripts/servidor.js
+   ```
+3. Acesse `http://127.0.0.1:3000/#questoes?aba=discursivas`.
+4. Na **Vercel**, cadastre `GEMINI_API_KEY` em *Project Settings > Environment Variables* (a função serverless `api/discursivas.js` usa `fetch` nativo sem dependências externas).
+
+**Persistência:** o rascunho ativo (`cronograma-discursiva-ativa-v1`) e o histórico/evolução de discursivas (`cronograma-discursivas-v1`) são salvos 100% em `localStorage`, com suporte a exportação/importação JSON e limpeza de histórico.
 
 ### De onde vêm as questões
 | Arquivo | Conteúdo | Licença |
