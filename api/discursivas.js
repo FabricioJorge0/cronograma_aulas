@@ -6,7 +6,9 @@
  */
 
 const MODELO_PADRAO = 'gemini-3.8-flash';
-const TIMEOUT_MS = 52000;
+const TIMEOUT_MS = 55000;
+const MAX_TOKENS_GERACAO = 1500;
+const MAX_TOKENS_CORRECAO = 3000;
 const CHARS_POR_LINHA = 75;
 const MAX_RESPOSTA_CHARS = 15000;
 
@@ -84,7 +86,7 @@ const SCHEMA_QUESTAO = {
     },
     textoMotivador: {
       type: 'STRING',
-      description: 'Contextualização ou estudo de caso prático realista no setor público/órgão ambiental estadual, com 1 a 2 parágrafos.'
+      description: 'Estudo de caso curto (1 parágrafo de 3 a 5 frases).'
     },
     comando: {
       type: 'STRING',
@@ -105,7 +107,7 @@ const SCHEMA_QUESTAO = {
     },
     criteriosCorrecao: {
       type: 'ARRAY',
-      description: 'Lista de 3 a 5 critérios técnicos essenciais esperados na resposta.',
+      description: '3 critérios técnicos curtos esperados na resposta.',
       items: { type: 'STRING' }
     }
   },
@@ -138,25 +140,25 @@ const SCHEMA_CORRECAO = {
     },
     pontosAcertados: {
       type: 'ARRAY',
-      description: 'Lista de conceitos e argumentos técnicos corretos apresentados.',
+      description: 'Até 4 tópicos curtos de acertos técnicos.',
       items: { type: 'STRING' }
     },
     errosELacunas: {
       type: 'ARRAY',
-      description: 'Lista de erros conceituais, omissões, imprecisões técnicas ou falta de objetividade.',
+      description: 'Até 4 tópicos curtos de erros conceituais ou lacunas.',
       items: { type: 'STRING' }
     },
     analiseGramatical: {
       type: 'STRING',
-      description: 'Análise de ortografia, acentuação, pontuação, crase, concordância nominal/verbal e regência.'
+      description: 'Análise concisa de ortografia, acentuação, pontuação, crase, concordância e regência.'
     },
     analiseCoesaoCoerencia: {
       type: 'STRING',
-      description: 'Análise de coesão, coerência, clareza, concisão, estrutura dissertativa e semântica.'
+      description: 'Análise concisa de coesão, coerência, clareza, concisão e estrutura dissertativa.'
     },
     trechosCorrigidos: {
       type: 'ARRAY',
-      description: 'Lista de trechos específicos do texto com erro e sua forma corrigida.',
+      description: 'Até 5 trechos com desvio e correção.',
       items: {
         type: 'OBJECT',
         properties: {
@@ -169,12 +171,12 @@ const SCHEMA_CORRECAO = {
     },
     guiaMelhoria: {
       type: 'ARRAY',
-      description: 'Recomendações práticas para aprimorar a argumentação técnica e a redação.',
+      description: 'Até 4 recomendações práticas curtas.',
       items: { type: 'STRING' }
     },
     espelhoCorrecao: {
       type: 'STRING',
-      description: 'Resposta modelo nota 10 completa e estruturada em parágrafos contínuos (20 a 30 linhas), respondendo todos os itens.'
+      description: 'Resposta modelo nota 10 concisa (20 a 25 linhas) em parágrafos contínuos.'
     }
   },
   required: [
@@ -344,22 +346,15 @@ function validarCorrecao(raw) {
 
 function construirPromptGeracao(eixo, subtopicoFoco) {
   const systemInstruction = [
-    'Você é membro da banca examinadora da Fundação Cesgranrio responsável pela elaboração da Prova Discursiva do concurso público da SEMA/MT (Secretaria de Estado de Meio Ambiente de Mato Grosso), Cargo: Analista de Desenvolvimento Econômico e Social — Perfil 2: Analista em Tecnologia da Informação.',
-    'Escreva exclusivamente em português brasileiro formal, padrão de concurso de nível superior.',
-    'Regras estritas de escopo:',
-    '1. A questão DEVE abordar exclusivamente o eixo e o subtópico de Tecnologia da Informação informados pelo usuário.',
-    '2. NUNCA cobre legislação ambiental específica (como Código Florestal, licenciamento ambiental ou CONAMA) como foco técnico da resposta; o contexto pode citar sistemas ou dados de um órgão público ambiental apenas como cenário realista de TI.',
-    '3. Crie uma questão discursiva INÉDITA (estudo de caso prático ou teórico-aplicada), dimensionada para ser respondida em texto dissertativo contínuo de 20 a 30 linhas, valendo exatamente 10,0 pontos.',
-    '4. Divida o comando em 2 ou 3 itens claros (a, b, c) cuja soma de pontuações seja 10,0 pontos.',
-    '5. Retorne estritamente no formato JSON do schema.'
+    'Você é examinador da Fundação Cesgranrio (SEMA/MT — Analista em Tecnologia da Informação). Escreva em português brasileiro formal.',
+    'Crie 1 questão discursiva INÉDITA (nível superior) focada EXCLUSIVAMENTE no subtópico de TI informado (nunca cobre legislação ambiental como foco técnico).',
+    'Estruture com 1 parágrafo curto de estudo de caso (máx. 90 palavras) e 2 a 3 itens (a, b, c) somando 10,0 pontos para redação de 20 a 30 linhas.',
+    'Retorne estritamente o JSON do schema.'
   ].join('\n');
 
   const input = [
-    `Elabore uma questão discursiva inédita para o Eixo ${eixo.id} — ${eixo.nome}.`,
-    `Subtópico prioritário do edital: ${subtopicoFoco}`,
-    'Todos os subtópicos permitidos neste eixo:',
-    ...eixo.subtopicos.map((s) => `- ${s}`),
-    'Lembre-se: estilo Fundação Cesgranrio, nível superior, objetiva, clara e com 2 a 3 subitens (a, b, c) totalizando 10,0 pontos.'
+    `Eixo sorteado: ${eixo.id} — ${eixo.nome}`,
+    `Subtópico sorteado: ${subtopicoFoco}`
   ].join('\n');
 
   return { systemInstruction, input };
@@ -367,15 +362,10 @@ function construirPromptGeracao(eixo, subtopicoFoco) {
 
 function construirPromptCorrecao(questao, resposta, metricas, notaAnterior) {
   const systemInstruction = [
-    'Você é avaliador oficial da Fundação Cesgranrio corrigindo a 2ª Etapa (Prova Discursiva) do concurso da SEMA/MT, Cargo: Analista de Desenvolvimento Econômico e Social — Perfil 2: Analista em Tecnologia da Informação.',
-    'Critérios oficiais do Edital SEMA/MT (item 7.1.3):',
-    '- A questão vale de 0,0 a 10,0 pontos. Aproveitamento mínimo exigido: 60% (6,0 pontos).',
-    '- Avalie a capacidade de expor com clareza, concisão, precisão e coerência, bem como o domínio objetivo dos conceitos, técnicas e atividades ligados ao Perfil 2 (TI).',
-    '- Avalie rigorosamente a norma-padrão da Língua Portuguesa (ortografia, acentuação, pontuação, crase, concordância nominal/verbal, regência), além de coesão, coerência e semântica (considere que o candidato digitou sem corretor ortográfico, simulando a prova manuscrita).',
-    '- Penalize proporcionalmente se o texto estiver muito abaixo de 20 linhas ou se ultrapassar 30 linhas (no edital, fragmentos fora do espaço apropriado de até 30 linhas são desconsiderados).',
-    '- Conforme item 7.1.3.2, atribua nota 0,0 se o texto apresentar assinatura/sinal de identificação do candidato ou não estiver articulado verbalmente em língua portuguesa.',
-    '- No campo espelhoCorrecao, redija uma resposta modelo Nota 10 completa, técnica e coesa, em parágrafos dissertativos contínuos (entre 20 e 30 linhas), cobrindo todos os itens do comando.',
-    'Retorne estritamente no formato JSON do schema.'
+    'Você é avaliador da Fundação Cesgranrio corrigindo a Prova Discursiva da SEMA/MT (Perfil 2: Analista em TI, item 7.1.3 do edital: 0,0 a 10,0; mínimo 6,0).',
+    'Avalie domínio técnico de TI, norma-padrão da Língua Portuguesa (texto digitado sem corretor), coesão/coerência e adequação a 20–30 linhas (nota 0,0 se houver identificação ou texto inarticulado).',
+    'Seja objetivo e conciso: até 4 tópicos em pontosAcertados, errosELacunas e guiaMelhoria; até 5 trechosCorrigidos; e espelhoCorrecao nota 10 direto (20 a 25 linhas).',
+    'Retorne estritamente o JSON do schema.'
   ].join('\n');
 
   const itensTxt = Array.isArray(questao.itens)
@@ -383,18 +373,17 @@ function construirPromptCorrecao(questao, resposta, metricas, notaAnterior) {
     : '';
 
   const input = [
-    `EIXO DO EDITAL: ${questao.eixoId || ''} — ${questao.eixoNome || ''}`,
-    `SUBTÓPICO: ${questao.subtopico || ''}`,
+    `EIXO: ${questao.eixoId || ''} — ${questao.eixoNome || ''} | SUBTÓPICO: ${questao.subtopico || ''}`,
     `TÍTULO: ${questao.titulo || ''}`,
     `TEXTO MOTIVADOR:\n${questao.textoMotivador || ''}`,
     `COMANDO:\n${questao.comando || ''}`,
     itensTxt ? `ITENS:\n${itensTxt}` : '',
     Array.isArray(questao.criteriosCorrecao) && questao.criteriosCorrecao.length
-      ? `CRITÉRIOS ESPERADOS:\n- ${questao.criteriosCorrecao.join('\n- ')}`
+      ? `CRITÉRIOS: ${questao.criteriosCorrecao.join('; ')}`
       : '',
-    `MÉTRICAS DO TEXTO DO CANDIDATO: ${metricas.linhas} linhas estimadas (~75 caracteres/linha), ${metricas.palavras} palavras, ${metricas.caracteres} caracteres.`,
+    `MÉTRICAS: ${metricas.linhas} linhas estimadas, ${metricas.palavras} palavras, ${metricas.caracteres} caracteres.`,
     typeof notaAnterior === 'number'
-      ? `CONTEXTO DE REESCRITA: Esta é uma reescrita; na tentativa anterior o candidato obteve nota ${notaAnterior.toFixed(1)}. Avalie o texto atual com rigor isento.`
+      ? `REESCRITA (nota anterior ${notaAnterior.toFixed(1)}): avalie com isenção.`
       : '',
     `RESPOSTA DO CANDIDATO:\n"""\n${resposta}\n"""`
   ].filter(Boolean).join('\n\n');
@@ -459,7 +448,14 @@ function extrairTextoResposta(data) {
   return '';
 }
 
-async function chamarGemini({ systemInstruction, input, schema }) {
+function construirThinkingConfig(model, thinkingBudget) {
+  if (/^gemini-2\.5/i.test(model)) {
+    return { thinkingBudget: typeof thinkingBudget === 'number' ? thinkingBudget : 0 };
+  }
+  return { thinkingLevel: 'low' };
+}
+
+async function chamarGemini({ systemInstruction, input, schema, maxOutputTokens, thinkingBudget }) {
   const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || '';
   if (!apiKey.trim()) {
     throw new ErroApi(
@@ -494,7 +490,9 @@ async function chamarGemini({ systemInstruction, input, schema }) {
         ],
         generationConfig: {
           responseMimeType: 'application/json',
-          responseSchema: schema
+          responseSchema: schema,
+          maxOutputTokens,
+          thinkingConfig: construirThinkingConfig(model, thinkingBudget)
         }
       }),
       signal: controller.signal
@@ -574,7 +572,9 @@ async function handler(req, res) {
       const bruto = await chamarGemini({
         systemInstruction,
         input,
-        schema: SCHEMA_QUESTAO
+        schema: SCHEMA_QUESTAO,
+        maxOutputTokens: MAX_TOKENS_GERACAO,
+        thinkingBudget: 0
       });
       const questao = validarQuestao(bruto, eixo);
       return enviarJson(res, 200, { questao });
@@ -598,7 +598,9 @@ async function handler(req, res) {
       const bruto = await chamarGemini({
         systemInstruction,
         input,
-        schema: SCHEMA_CORRECAO
+        schema: SCHEMA_CORRECAO,
+        maxOutputTokens: MAX_TOKENS_CORRECAO,
+        thinkingBudget: 512
       });
       const correcao = validarCorrecao(bruto);
       return enviarJson(res, 200, { correcao, metricas });
@@ -619,6 +621,7 @@ async function handler(req, res) {
 
 handler.EIXOS = EIXOS;
 handler.estimarLinhas = estimarLinhas;
+handler.construirThinkingConfig = construirThinkingConfig;
 handler.extrairTextoResposta = extrairTextoResposta;
 handler.extrairTextoInteraction = extrairTextoResposta;
 handler.validarQuestao = validarQuestao;
