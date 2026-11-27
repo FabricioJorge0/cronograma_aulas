@@ -5,14 +5,14 @@
  * Usa fetch nativo contra a REST API v1beta do Gemini (generateContent) com saída JSON estruturada.
  */
 
-const MODELO_PADRAO = 'gemini-2.5-flash';
+const MODELO_PADRAO = 'gemini-3.8-flash';
 const TIMEOUT_MS = 52000;
 const CHARS_POR_LINHA = 75;
 const MAX_RESPOSTA_CHARS = 15000;
 
 function resolverModelo() {
   const bruto = String(process.env.GEMINI_MODEL || '').trim().replace(/^models\//i, '');
-  if (!bruto || bruto === 'gemini-3.8-flash') return MODELO_PADRAO;
+  if (!bruto || bruto === 'gemini-2.5-flash') return MODELO_PADRAO;
   return bruto;
 }
 
