@@ -30,7 +30,7 @@
     const bruto = String(texto || '');
     if (!bruto.length) return { linhas: 0, palavras: 0, caracteres: 0 };
     const paragrafos = bruto.split(/\r?\n/);
-    const linhas = paragrafos.reduce((acc, p) => acc + Math.max(1, Math.ceil(p.length / CHARS_POR_LINHA)), 0);
+    const linhas = paragrafos.reduce((acc, p) => (p.trim().length === 0 ? acc : acc + Math.ceil(p.length / CHARS_POR_LINHA)), 0);
     const limpo = bruto.trim();
     const palavras = limpo ? limpo.split(/\s+/).length : 0;
     return { linhas, palavras, caracteres: bruto.length };
@@ -409,7 +409,7 @@
     const m = estimarLinhas(texto);
     const pct = Math.min(100, Math.round((m.linhas / 30) * 100));
     let cls = 'neutro';
-    let msg = 'Meta da prova: entre 20 e 30 linhas (estimativa de ~75 caracteres por linha).';
+    let msg = 'Meta da prova: entre 20 e 30 linhas (~75 caracteres por linha). Escreva em parágrafos contínuos, sem pular linhas em branco.';
     if (m.linhas > 0 && m.linhas < 20) {
       cls = 'baixo';
       const faltam = 20 - m.linhas;
@@ -732,7 +732,7 @@
             autocorrect="off"
             autocapitalize="off"
             autocomplete="off"
-            placeholder="Redija aqui seu texto dissertativo contínuo respondendo objetivamente a todos os itens (a, b, c). Procure manter entre 20 e 30 linhas..."
+            placeholder="Redija aqui seu texto dissertativo contínuo respondendo objetivamente a todos os itens (a, b, c). Procure manter entre 20 e 30 linhas, em parágrafos contínuos, sem pular linhas em branco..."
             ${bloqueado || D.carregandoCorrigir ? 'readonly' : ''}
           >${esc(D.resposta)}</textarea>
 

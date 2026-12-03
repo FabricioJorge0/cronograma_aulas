@@ -79,7 +79,7 @@ O botão **📝 Questões**, no topo, abre uma tela para praticar: filtros combi
 Dentro de **📝 Questões > ✍️ Discursivas** há um simulador completo para a 2ª Etapa do edital SEMA-MT (Fundação Cesgranrio — Analista em TI, 20 a 30 linhas, mínimo de 6,0/10,0):
 - Geração dinâmica e inédita de questões por eixo do edital (1 a 5) ou aleatório via API do Gemini (`gemini-3.8-flash`), com modo simulado (cronômetro configurável).
 - Campo de resposta sem corretor ortográfico (`spellcheck="false"`) e medidor em tempo real de caracteres, palavras e estimativa de linhas (20–30).
-- Correção estruturada com nota, status (`Aprovado`/`Eliminado`), análise técnica, análise de Língua Portuguesa (gramática, coesão, coerência e trechos corrigidos), guia de melhoria, **Espelho de Correção (Nota 10)**, modo **Reescrever e Reavaliar** com comparação de notas e histórico/média por eixo no IndexedDB.
+- Correção estruturada com nota, status (`Aprovado`/`Eliminado`), análise técnica, análise de Língua Portuguesa (gramática, coesão, coerência e trechos corrigidos), guia de melhoria, **Espelho de Correção (Nota 10)**, modo **Reescrever e Reavaliar** com comparação de notas e histórico/média por eixo no `localStorage`.
 
 **Como rodar localmente com a API do Gemini protegida:**
 1. Copie `.env.example` para `.env` na raiz do projeto e preencha `GEMINI_API_KEY=...` (nunca envie o `.env` para o Git).

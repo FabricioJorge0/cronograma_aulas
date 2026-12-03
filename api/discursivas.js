@@ -10,7 +10,7 @@ const MODELO_FALLBACK = 'gemini-3.5-flash-lite';
 const TIMEOUT_PRIMARIO_MS = 38000;
 const TIMEOUT_FALLBACK_MS = 17000;
 const MAX_TOKENS_GERACAO = 1200;
-const MAX_TOKENS_CORRECAO = 2200;
+const MAX_TOKENS_CORRECAO = 4096;
 const CHARS_POR_LINHA = 75;
 const MAX_RESPOSTA_CHARS = 15000;
 
@@ -109,7 +109,7 @@ const SCHEMA_QUESTAO = {
     },
     criteriosCorrecao: {
       type: 'ARRAY',
-      description: '3 critérios técnicos curtos esperados na resposta.',
+      description: 'Um critério técnico por item gerado, mapeado explicitamente à letra do item (ex.: "a) ...", "b) ...", "c) ..."), definindo exatamente o que o candidato precisa mencionar para pontuar naquele item.',
       items: { type: 'STRING' }
     }
   },
@@ -202,7 +202,7 @@ function estimarLinhas(texto) {
   const bruto = String(texto || '');
   if (!bruto.length) return { linhas: 0, palavras: 0, caracteres: 0 };
   const paragrafos = bruto.split(/\r?\n/);
-  const linhas = paragrafos.reduce((acc, p) => acc + Math.max(1, Math.ceil(p.length / CHARS_POR_LINHA)), 0);
+  const linhas = paragrafos.reduce((acc, p) => (p.trim().length === 0 ? acc : acc + Math.ceil(p.length / CHARS_POR_LINHA)), 0);
   const limpo = bruto.trim();
   const palavras = limpo ? limpo.split(/\s+/).length : 0;
   return { linhas, palavras, caracteres: bruto.length };
@@ -354,7 +354,8 @@ function construirPromptGeracao(eixo, subtopicoFoco) {
     'Você é examinador da Fundação Cesgranrio (SEMA/MT — Analista em Tecnologia da Informação). Escreva em português brasileiro formal.',
     'Crie 1 questão discursiva INÉDITA (nível superior) focada EXCLUSIVAMENTE no subtópico de TI informado (nunca cobre legislação ambiental como foco técnico).',
     'Estruture com 1 parágrafo curto de estudo de caso (máx. 80 palavras) e 2 a 3 itens (a, b, c) somando 10,0 pontos para redação de 20 a 30 linhas.',
-    'Retorne APENAS um JSON válido neste formato exato: {"titulo":"...","subtopico":"...","textoMotivador":"1 parágrafo curto (máx. 80 palavras)","comando":"...","itens":[{"letra":"a","descricao":"...","valor":"5,0 pontos"},{"letra":"b","descricao":"...","valor":"5,0 pontos"}],"criteriosCorrecao":["...","...","..."]}'
+    'Retorne APENAS um JSON válido neste formato exato: {"titulo":"...","subtopico":"...","textoMotivador":"1 parágrafo curto (máx. 80 palavras)","comando":"...","itens":[{"letra":"a","descricao":"...","valor":"5,0 pontos"},{"letra":"b","descricao":"...","valor":"5,0 pontos"}],"criteriosCorrecao":["a) ...","b) ..."]}',
+    'criteriosCorrecao: gere exatamente um critério técnico por item (mesma quantidade e mesmas letras de "itens"), iniciando cada um com a letra do item (ex.: "a) ...", "b) ...", "c) ..."), definindo exatamente o que o candidato precisa mencionar para pontuar naquele item.'
   ].join('\n');
 
   const input = [
@@ -365,10 +366,10 @@ function construirPromptGeracao(eixo, subtopicoFoco) {
   return { systemInstruction, input };
 }
 
-function construirPromptCorrecao(questao, resposta, metricas, notaAnterior) {
+function construirPromptCorrecao(questao, resposta, metricas) {
   const systemInstruction = [
     'Você é avaliador rigoroso, justo e realista da Fundação Cesgranrio corrigindo a Prova Discursiva da SEMA/MT (Perfil 2: Analista em TI, item 7.1.3 do edital: 0,0 a 10,0; mínimo 6,0). Nunca infle a nota por educação.',
-    '1. Avaliação Técnica (70% da nota — notaTecnica): verifique se o candidato respondeu corretamente a todos os subitens (a, b, c) conforme seus valores. Se a resposta estiver certa na direção geral, mas rasa, genérica ou incompleta em algum ponto, desconte proporcionalmente em vez de dar nota máxima; penalize erros conceituais e subitens omitidos.',
+    '1. Avaliação Técnica (70% da nota — notaTecnica): verifique se o candidato respondeu corretamente a todos os subitens (a, b, c) conforme seus valores. Use os CRITÉRIOS mapeados por item (a, b, c) informados na questão como espelho principal de pontuação da notaTecnica: pontue cada item conforme o que o critério correspondente exige. Se a resposta estiver certa na direção geral, mas rasa, genérica ou incompleta em algum ponto, desconte proporcionalmente em vez de dar nota máxima; penalize erros conceituais e subitens omitidos.',
     '2. Língua Portuguesa (30% da nota — notaPortugues): avalie norma-padrão (texto digitado sem corretor). Desconte de forma moderada e justa (~0,4 a 0,8 na notaPortugues por desvio claro, conforme gravidade e recorrência) quando houver erros de crase, concordância, regência, ortografia, acentuação, pontuação, uso inadequado de termos ou falhas de coesão e clareza.',
     '3. Calibração da Nota Final (nota = 0,7 * notaTecnica + 0,3 * notaPortugues, ajustada se fora de 20–30 linhas; nota 0,0 se houver identificação ou texto inarticulado):',
     '- 9,0 a 10,0: resposta completa em todos os subitens, tecnicamente precisa/profunda e praticamente sem erros de português.',
@@ -390,12 +391,9 @@ function construirPromptCorrecao(questao, resposta, metricas, notaAnterior) {
     `COMANDO:\n${questao.comando || ''}`,
     itensTxt ? `ITENS:\n${itensTxt}` : '',
     Array.isArray(questao.criteriosCorrecao) && questao.criteriosCorrecao.length
-      ? `CRITÉRIOS: ${questao.criteriosCorrecao.join('; ')}`
+      ? `CRITÉRIOS POR ITEM (espelho principal da notaTecnica):\n${questao.criteriosCorrecao.join('\n')}`
       : '',
     `MÉTRICAS: ${metricas.linhas} linhas estimadas, ${metricas.palavras} palavras, ${metricas.caracteres} caracteres.`,
-    typeof notaAnterior === 'number'
-      ? `REESCRITA (nota anterior ${notaAnterior.toFixed(1)}): avalie com isenção.`
-      : '',
     `RESPOSTA DO CANDIDATO:\n"""\n${resposta}\n"""`
   ].filter(Boolean).join('\n\n');
 
@@ -463,13 +461,13 @@ function construirThinkingConfig(model, thinkingBudget) {
   if (/^gemini-2\.5/i.test(model)) {
     return { thinkingBudget: typeof thinkingBudget === 'number' ? thinkingBudget : 0 };
   }
-  if (/flash-lite|gemini-3\.6-flash/i.test(model)) {
+  if (/flash-lite/i.test(model)) {
     return { thinkingLevel: 'minimal' };
   }
   return { thinkingLevel: 'low' };
 }
 
-async function executarRequisicaoGemini({ model, apiKey, systemInstruction, input, maxOutputTokens, thinkingBudget, timeoutMs }) {
+async function executarRequisicaoGemini({ model, apiKey, systemInstruction, input, maxOutputTokens, thinkingBudget, responseSchema, timeoutMs }) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -493,6 +491,7 @@ async function executarRequisicaoGemini({ model, apiKey, systemInstruction, inpu
         ],
         generationConfig: {
           responseMimeType: 'application/json',
+          ...(responseSchema ? { responseSchema } : {}),
           maxOutputTokens,
           thinkingConfig: construirThinkingConfig(model, thinkingBudget)
         }
@@ -530,7 +529,7 @@ async function executarRequisicaoGemini({ model, apiKey, systemInstruction, inpu
   }
 }
 
-async function chamarGemini({ systemInstruction, input, maxOutputTokens, thinkingBudget }) {
+async function chamarGemini({ systemInstruction, input, maxOutputTokens, thinkingBudget, responseSchema }) {
   const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || '';
   if (!apiKey.trim()) {
     throw new ErroApi(
@@ -550,6 +549,7 @@ async function chamarGemini({ systemInstruction, input, maxOutputTokens, thinkin
       input,
       maxOutputTokens,
       thinkingBudget,
+      responseSchema,
       timeoutMs: TIMEOUT_PRIMARIO_MS
     });
   } catch (err) {
@@ -569,6 +569,7 @@ async function chamarGemini({ systemInstruction, input, maxOutputTokens, thinkin
       input,
       maxOutputTokens,
       thinkingBudget: 0,
+      responseSchema,
       timeoutMs: TIMEOUT_FALLBACK_MS
     });
   }
@@ -619,7 +620,8 @@ async function handler(req, res) {
         systemInstruction,
         input,
         maxOutputTokens: MAX_TOKENS_GERACAO,
-        thinkingBudget: 0
+        thinkingBudget: 0,
+        responseSchema: SCHEMA_QUESTAO
       });
       const questao = validarQuestao(bruto, eixo);
       return enviarJson(res, 200, { questao });
@@ -638,13 +640,13 @@ async function handler(req, res) {
         throw new ErroApi('RESPOSTA_LONGA', `A resposta excedeu o limite de ${MAX_RESPOSTA_CHARS} caracteres.`, 400);
       }
       const metricas = estimarLinhas(resposta);
-      const notaAnterior = typeof body.notaAnterior === 'number' ? body.notaAnterior : undefined;
-      const { systemInstruction, input } = construirPromptCorrecao(questao, resposta, metricas, notaAnterior);
+      const { systemInstruction, input } = construirPromptCorrecao(questao, resposta, metricas);
       const bruto = await chamarGemini({
         systemInstruction,
         input,
         maxOutputTokens: MAX_TOKENS_CORRECAO,
-        thinkingBudget: 512
+        thinkingBudget: 512,
+        responseSchema: SCHEMA_CORRECAO
       });
       const correcao = validarCorrecao(bruto);
       return enviarJson(res, 200, { correcao, metricas });
